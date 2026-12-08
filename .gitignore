@@ -16,3 +16,9 @@ supabase/.env
 
 # Private credentials — never commit
 CREDENTIALS.md
+
+# Local SQLite backend data
+server/placementpro.sqlite
+server/placementpro.sqlite-wal
+server/placementpro.sqlite-shm
+server/storage/

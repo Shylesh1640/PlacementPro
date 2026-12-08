@@ -20,7 +20,8 @@ export function RoleGuard({ allowedRole, children }: RoleGuardProps) {
   }
 
   if (!user) return <Navigate to="/login" replace />
-  if (user.role !== allowedRole) return <Navigate to="/login" replace />
+  const roleDashboard: Record<string, string> = { admin: '/admin/dashboard', student: '/student/dashboard', partner: '/partner/dashboard' }
+  if (user.role !== allowedRole) return <Navigate to={roleDashboard[user.role] ?? '/login'} replace />
 
   return <>{children}</>
 }

@@ -21,7 +21,7 @@ export function AdminJobPostings() {
 
   const { data: jobs = [], isLoading } = useQuery({
     queryKey: ['adminJobs'],
-    queryFn: getAllJobsAdmin,
+    queryFn: async () => (await getAllJobsAdmin()).data,
     refetchInterval: 60000,
   })
 

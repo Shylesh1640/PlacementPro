@@ -102,7 +102,7 @@ export async function upsertStudentSkill(studentId: string, skillName: string): 
 
   const { error } = await db
     .from('student_skills')
-    .upsert({ student_id: studentId, skill_id: skill!.id })
+    .upsert({ student_id: studentId, skill_id: skill!.id }, { onConflict: 'student_id,skill_id' })
   if (error) throw error
 }
 
@@ -198,12 +198,15 @@ export async function saveAnswer(
 ) {
   const { error } = await db
     .from('attempt_answers')
-    .upsert({
-      attempt_id: attemptId,
-      question_id: questionId,
-      selected_answer: selectedAnswer,
-      is_correct: isCorrect,
-    })
+    .upsert(
+      {
+        attempt_id: attemptId,
+        question_id: questionId,
+        selected_answer: selectedAnswer,
+        is_correct: isCorrect,
+      },
+      { onConflict: 'attempt_id,question_id' }
+    )
   if (error) throw error
 }
 
@@ -217,6 +220,39 @@ export async function submitAttempt(attemptId: string, score: number, percentage
       submitted_at: new Date().toISOString(),
     })
     .eq('id', attemptId)
+    .select()
+    .single()
+  if (error) throw error
+  return data
+}
+
+export async function saveAssessmentResult(payload: {
+  attemptId: string
+  studentId: string
+  assessmentId: string
+  category: string
+  percentage: number
+}): Promise<any> {
+  const scoreField =
+    payload.category === 'programming'
+      ? 'programming_score'
+      : payload.category === 'communication'
+        ? 'communication_score'
+        : 'aptitude_score'
+  const percentage = Math.round(payload.percentage)
+  const grade = percentage >= 90 ? 'A+' : percentage >= 80 ? 'A' : percentage >= 70 ? 'B' : percentage >= 60 ? 'C' : percentage >= 50 ? 'D' : 'F'
+
+  const { data, error } = await db
+    .from('assessment_results')
+    .insert({
+      attempt_id: payload.attemptId,
+      student_id: payload.studentId,
+      assessment_id: payload.assessmentId,
+      [scoreField]: percentage,
+      total_score: percentage,
+      percentage,
+      grade,
+    })
     .select()
     .single()
   if (error) throw error
@@ -270,7 +306,10 @@ export async function getJobMatches(studentId: string): Promise<any> {
 export async function applyToJob(studentId: string, jobId: string): Promise<any> {
   const { data, error } = await db
     .from('applications')
-    .upsert({ student_id: studentId, job_id: jobId, status: 'applied' })
+    .upsert(
+      { student_id: studentId, job_id: jobId, status: 'applied' },
+      { onConflict: 'student_id,job_id' }
+    )
     .select()
     .single()
   if (error) throw error
@@ -390,7 +429,9 @@ export async function getAdminStats(): Promise<any> {
   const results = await Promise.allSettled([
     db.from('students').select('count', { count: 'exact', head: true }),
     db.from('companies').select('count', { count: 'exact', head: true }),
-    db.from('interviews').select('count', { count: 'exact', head: true }).eq('status', 'scheduled'),
+    db.from('interviews').select('count', { count: 'exact', head: true })
+      .eq('status', 'scheduled')
+      .gte('scheduled_at', new Date().toISOString()),
     db.from('assessments').select('count', { count: 'exact', head: true }).eq('is_active', true),
   ])
   return {
@@ -540,7 +581,7 @@ export async function upsertCompany(profileId: string, payload: {
 }) {
   const { data, error } = await db
     .from('companies')
-    .upsert({ profile_id: profileId, ...payload })
+    .upsert({ profile_id: profileId, ...payload }, { onConflict: 'profile_id' })
     .select()
     .single()
   if (error) throw error
@@ -601,6 +642,13 @@ export async function toggleJobOpen(id: string, isOpen: boolean): Promise<any> {
 // ─── Applications ─────────────────────────────────────────────────────────
 
 export async function getApplicationsForCompany(companyId: string): Promise<any> {
+  const { data: companyJobs } = await db
+    .from('jobs')
+    .select('id')
+    .eq('company_id', companyId)
+  const jobIds = (companyJobs ?? []).map((j: any) => j.id)
+  if (jobIds.length === 0) return []
+
   const { data, error } = await db
     .from('applications')
     .select(`
@@ -611,7 +659,7 @@ export async function getApplicationsForCompany(companyId: string): Promise<any>
         profiles(full_name, email)
       )
     `)
-    .eq('jobs.company_id', companyId)
+    .in('job_id', jobIds)
     .order('applied_at', { ascending: false })
   if (error && !tableMissing(error)) throw error
   return data ?? []
@@ -752,11 +800,30 @@ export async function getReadinessWeights(): Promise<any> {
   }
 }
 
-export async function updateReadinessWeights(weights: Record<string, number>): Promise<any> {
-  const { error } = await db
+export async function updateReadinessWeights(weights: Record<string, any>): Promise<any> {
+  const { id, updated_at: _updatedAt, updated_by: _updatedBy, ...values } = weights
+  const payload = { ...values, updated_at: new Date().toISOString() }
+
+  if (id) {
+    const { error } = await db.from('readiness_weights').update(payload).eq('id', id)
+    if (error) throw error
+    return
+  }
+
+  const { data: existing } = await db
     .from('readiness_weights')
-    .insert({ ...weights, updated_at: new Date().toISOString() })
-  if (error) throw error
+    .select('id')
+    .order('updated_at', { ascending: false })
+    .limit(1)
+    .maybeSingle()
+
+  if (existing?.id) {
+    const { error } = await db.from('readiness_weights').update(payload).eq('id', existing.id)
+    if (error) throw error
+  } else {
+    const { error } = await db.from('readiness_weights').insert(payload)
+    if (error) throw error
+  }
 }
 
 // ─── Assessment Questions ─────────────────────────────────────────────────
@@ -774,7 +841,10 @@ export async function getAssessmentQuestionIds(assessmentId: string): Promise<an
 export async function addQuestionToAssessment(assessmentId: string, questionId: string, orderIndex: number): Promise<any> {
   const { error } = await db
     .from('assessment_questions')
-    .upsert({ assessment_id: assessmentId, question_id: questionId, order_index: orderIndex })
+    .upsert(
+      { assessment_id: assessmentId, question_id: questionId, order_index: orderIndex },
+      { onConflict: 'assessment_id,question_id' }
+    )
   if (error) throw error
 }
 

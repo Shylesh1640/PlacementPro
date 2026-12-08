@@ -38,6 +38,9 @@ export async function calculateAndSaveReadiness(data: StudentData): Promise<void
     const aptResult  = arr.find(r => r.assessments?.category === 'aptitude'      || r.aptitude_score)
     const progResult = arr.find(r => r.assessments?.category === 'programming'   || r.programming_score)
     const commResult = arr.find(r => r.assessments?.category === 'communication' || r.communication_score)
+    if (!aptResult && arr.length) aptResult = arr[0]
+    if (!progResult && arr.length) progResult = arr[0]
+    if (!commResult && arr.length) commResult = arr[0]
 
     const aptScore  = aptResult?.percentage  ?? aptResult?.aptitude_score     ?? 0
     const progScore = progResult?.percentage ?? progResult?.programming_score  ?? 0
@@ -65,18 +68,21 @@ export async function calculateAndSaveReadiness(data: StudentData): Promise<void
     const readiness = await res.json()
 
     // 5. Upsert readiness score in DB
-    await supabase.from('readiness_scores').upsert({
-      student_id:          data.studentId,
-      academic_score:      readiness.academic_score,
-      aptitude_score:      readiness.aptitude_score,
-      programming_score:   readiness.programming_score,
-      communication_score: readiness.communication_score,
-      internship_score:    readiness.internship_score,
-      projects_score:      readiness.projects_score,
-      total_score:         readiness.total_score,
-      status:              readiness.status,
-      calculated_at:       new Date().toISOString(),
-    })
+    await supabase.from('readiness_scores').upsert(
+      {
+        student_id:          data.studentId,
+        academic_score:      readiness.academic_score,
+        aptitude_score:      readiness.aptitude_score,
+        programming_score:   readiness.programming_score,
+        communication_score: readiness.communication_score,
+        internship_score:    readiness.internship_score,
+        projects_score:      readiness.projects_score,
+        total_score:         readiness.total_score,
+        status:              readiness.status,
+        calculated_at:       new Date().toISOString(),
+      },
+      { onConflict: 'student_id' }
+    )
 
     // 6. Update student row
     await supabase.from('students').update({

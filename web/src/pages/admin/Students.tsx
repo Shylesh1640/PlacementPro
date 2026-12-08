@@ -37,11 +37,12 @@ export function AdminStudents() {
   const [selected, setSelected] = useState<any | null>(null)
   const [statusFilter, setStatusFilter] = useState('all')
 
-  const { data: students = [], isLoading } = useQuery({
+  const { data: pageData = {}, isLoading } = useQuery({
     queryKey: ['allStudents'],
-    queryFn: getAllStudentsAdmin,
+    queryFn: async () => (await getAllStudentsAdmin()).data,
     refetchInterval: 60000,
   })
+  const students = pageData.data ?? []
 
   const displayStudents = students.length > 0 ? students : DEMO_STUDENTS
 

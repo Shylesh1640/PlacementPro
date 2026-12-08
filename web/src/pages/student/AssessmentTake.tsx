@@ -60,7 +60,11 @@ export function AssessmentTake() {
   const [camGranted,         setCamGranted]         = useState(false)
   const [faceCount,          setFaceCount]          = useState<number | null>(null)
   const [events,             setEvents]             = useState<ProcEvent[]>([])
-  const [highCount,          setHighCount]          = useState(0)
+   const [highCount, setHighCount] = useState(0)
+   const [assessmentCategory, setAssessmentCategory] = useState<string | null>(null)
+   useEffect(() => {
+     ;(async () => { const { data } = await (supabase as any).from('assessments').select('category').eq('id', assessmentId).single(); setAssessmentCategory(data?.category ?? null) })()
+   }, [assessmentId])
 
   const videoRef      = useRef<HTMLVideoElement>(null)
   const overlayRef    = useRef<HTMLCanvasElement>(null)
@@ -256,17 +260,28 @@ export function AssessmentTake() {
     const aid=attemptIdRef.current, sid=studentIdRef.current
     const qs=questionsRef.current.length>0?questionsRef.current:FALLBACK_QUESTIONS, ans=answersRef.current
     if(aid&&qs.length>0){
-      let correct=0; qs.forEach((q,i)=>{if(getLetter(ans[i]??-1)===q.correct_answer)correct++})
+      let correct=0; qs.forEach((q,i)=>{if(ans[i]!==undefined && getLetter(ans[i])===q.correct_answer)correct++})
       const score=Math.round((correct/qs.length)*100)
       const status=isTerminated?'auto_submitted':auto?'auto_submitted':'submitted'
       await submitAttempt(aid,score,score,status).catch(()=>{})
+      if(aid&&qs.length>0){
+        await (supabase as any).from('assessment_results').insert({
+          attempt_id: aid,
+          student_id: sid || '',
+          assessment_id: assessmentId,
+          category: assessmentCategory ?? 'aptitude',
+          total_score: score,
+          percentage: score,
+          grade: score >= 90 ? 'A+' : score >= 80 ? 'A' : score >= 70 ? 'B' : score >= 60 ? 'C' : score >= 50 ? 'D' : 'F',
+        }).catch(()=>{})
+      }
       if(sid){
         const qr=await (supabase as any).from('students').select('id,profile_id,cgpa,tenth_percent,twelfth_percent,backlogs').eq('id',sid).single().then((r:any)=>r,()=>({data:null}))
         if(qr?.data) calculateAndSaveReadiness({studentId:qr.data.id,profileId:qr.data.profile_id,cgpa:qr.data.cgpa??0,tenthPercent:qr.data.tenth_percent??0,twelfthPercent:qr.data.twelfth_percent??0,backlogs:qr.data.backlogs??0}).catch(()=>{})
       }
     }
     navigate('/student/results')
-  },[navigate])
+  },[navigate, assessmentCategory, assessmentId])
 
   const q=questions[currentQ], totalQ=questions.length||FALLBACK_QUESTIONS.length
   const sevColor=(s:string)=>s==='high'?'#EF4444':s==='medium'?'#F59E0B':'#16A34A'
