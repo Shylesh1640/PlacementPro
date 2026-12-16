@@ -4,6 +4,7 @@ import { useAuth } from '../../lib/auth'
 import { splitList } from '../../lib/utils'
 import { Button, Card, CardTitle, Input, ProgressBar, Textarea } from '../../components/ui'
 import { Loaded, Notice, Page, useAction, useLoad } from '../../components/common'
+import { ReadinessCard } from './ReadinessCard'
 
 type Item = Record<string, string>
 
@@ -169,12 +170,14 @@ export function ScoreCard({ score }: { score: { score: number; breakdown: any[] 
 export function Profile() {
   const state = useLoad('/student/onboarding')
   const score = useLoad('/student/profile-score')
+  const summary = useLoad('/student/dashboard')
   useEffect(() => {
     const timer = setInterval(score.reload, 8000) // reflect saves made in the editor
     return () => clearInterval(timer)
   }, [score.reload])
   return (
     <Page title="My profile">
+      <Loaded {...summary}>{(data) => <ReadinessCard data={data} />}</Loaded>
       <Loaded {...score}>{(data) => <ScoreCard score={data} />}</Loaded>
       <Loaded {...state}>{(data) => <Editor initial={data} wizard={false} />}</Loaded>
     </Page>

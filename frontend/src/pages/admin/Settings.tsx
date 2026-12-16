@@ -61,11 +61,100 @@ function Section({ name, initial }: { name: string; initial: any }) {
   )
 }
 
+/** Asks what to remove and what to keep before anything is erased. */
+function EraseData() {
+  const state = useLoad('/admin/data/choices')
+  const action = useAction()
+  const [picked, setPicked] = useState<string[]>([])
+  const [confirm, setConfirm] = useState('')
+  const [password, setPassword] = useState('')
+  const [result, setResult] = useState('')
+  return (
+    <Card className="border-red-200">
+      <CardTitle className="mb-2 text-danger">Erase data</CardTitle>
+      <p className="mb-3 text-sm text-body">
+        Tick what to remove. Anything unticked is kept. Your admin account and the training videos are always kept.
+        A copy of the database is saved in backend/data/backups first; resume files are not in that copy.
+      </p>
+      <Notice error={action.error} message={result} />
+      <Loaded {...state}>{(d) => {
+        const all: any[] = d.choices
+        const toggle = (item: any, on: boolean) => {
+          setResult('')
+          if (on) setPicked([...new Set([...picked, item.key, ...item.needs])])
+          else setPicked(picked.filter((k) => k !== item.key && !all.find((c) => c.key === k)?.needs.includes(item.key)))
+        }
+        const names = (ticked: boolean) => all.filter((c) => picked.includes(c.key) === ticked).map((c) => c.label)
+        return (
+          <form onSubmit={(e) => {
+            e.preventDefault()
+            if (!window.confirm(`Erase: ${names(true).join(', ')}?\n\nKeep: ${names(false).join(', ') || 'nothing else'}`)) return
+            action.run(async () => {
+              const r = await api.post('/admin/data/erase', { items: picked, confirm, password })
+              setResult(`Erased: ${r.erased.join(', ')}. Backup: ${r.backup}`)
+              setPicked([])
+              setConfirm('')
+              setPassword('')
+              await state.reload()
+            })
+          }}>
+            <div className="mb-2 flex gap-2">
+              <Button type="button" size="sm" variant="secondary" onClick={() => setPicked(all.map((c) => c.key))}>Select all</Button>
+              <Button type="button" size="sm" variant="secondary" onClick={() => setPicked([])}>Clear</Button>
+            </div>
+            <ul className="mb-4 divide-y divide-border rounded-btn border border-border">
+              {all.map((c) => (
+                <li key={c.key}>
+                  <label className="flex cursor-pointer items-start gap-3 px-3 py-2">
+                    <input type="checkbox" className="mt-1" checked={picked.includes(c.key)} onChange={(e) => toggle(c, e.target.checked)} />
+                    <span className="flex-1">
+                      <span className="block text-sm font-medium text-heading">{c.label}{c.count !== null && <span className="text-muted"> ({c.count})</span>}</span>
+                      <span className="block text-xs text-muted">{c.detail}</span>
+                    </span>
+                    <Badge variant={picked.includes(c.key) ? 'danger' : 'success'}>{picked.includes(c.key) ? 'Remove' : 'Keep'}</Badge>
+                  </label>
+                </li>
+              ))}
+            </ul>
+            <div className="flex flex-wrap items-end gap-3">
+              <div className="w-48"><Input label="Type ERASE" value={confirm} onChange={(e) => setConfirm(e.target.value)} /></div>
+              <div className="w-56"><Input label="Your password" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} /></div>
+              <Button type="submit" variant="danger" loading={action.busy} disabled={!picked.length || confirm !== 'ERASE' || !password}>
+                Erase selected
+              </Button>
+            </div>
+          </form>
+        )
+      }}</Loaded>
+    </Card>
+  )
+}
+
+function DataTools() {
+  const sample = useAction()
+  const [added, setAdded] = useState('')
+  return (
+    <>
+      <Card>
+        <CardTitle className="mb-2">Sample companies and jobs</CardTitle>
+        <p className="mb-3 text-sm text-body">Adds fictional companies with 2 to 3 active jobs each. Companies already there are skipped.</p>
+        <Notice error={sample.error} message={added} />
+        <Button variant="secondary" loading={sample.busy} onClick={() => sample.run(async () => {
+          const r = await api.post('/admin/data/sample-companies')
+          setAdded(r.companies ? `Added ${r.companies} companies and ${r.jobs} jobs.` : 'The sample companies are already there.')
+        })}>Add sample companies</Button>
+      </Card>
+      <EraseData />
+    </>
+  )
+}
+
 export function Settings() {
   const state = useLoad('/admin/settings')
   return (
     <Page title="Settings" subtitle="Criteria, weightings and thresholds">
       <Loaded {...state}>{(d) => Object.keys(TITLES).map((name) => <Section key={name} name={name} initial={d[name]} />)}</Loaded>
+      <DataTools />
     </Page>
   )
 }

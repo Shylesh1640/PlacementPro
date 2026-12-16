@@ -6,14 +6,14 @@ import re
 from datetime import date, time
 
 from flask import Blueprint, g, request, send_file, send_from_directory
-from werkzeug.security import generate_password_hash
+from werkzeug.security import check_password_hash, generate_password_hash
 
 from ml import readiness_model
 
 from .. import config
 from ..auth import check_password_strength, roles
 from ..db import DEFAULT_SETTINGS, execute, get_db, get_setting, one, query, set_setting
-from ..services import matching, pipeline, reports
+from ..services import data_tools, matching, pipeline, reports
 from ..services.notify import notify
 from ..util import ApiError, body, loads, number, require, string_list, valid_email
 
@@ -38,6 +38,28 @@ def student_or_404(user_id):
     if not profile:
         raise ApiError("Student not found.", 404)
     return profile, onboarding
+
+
+# ── Data tools ──────────────────────────────────────────────────────────────
+
+@bp.get("/data/choices")
+def erase_choices():
+    return {"choices": data_tools.choices()}
+
+
+@bp.post("/data/erase")
+def erase_data():
+    data = body()
+    if require(data, "confirm") != "ERASE":
+        raise ApiError("Type ERASE to confirm.")
+    if not check_password_hash(g.user["password_hash"], require(data, "password", strip=False)):
+        raise ApiError("Your password is incorrect.", 403)
+    return data_tools.erase(g.user["id"], string_list(data.get("items") or []))
+
+
+@bp.post("/data/sample-companies")
+def sample_companies():
+    return data_tools.add_sample_companies(g.user["id"])
 
 
 # ── Dashboard ───────────────────────────────────────────────────────────────

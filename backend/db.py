@@ -104,6 +104,18 @@ def load_json(name):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
+def seed_questions(conn):
+    for q in load_json("questions.json") + load_json("questions_added.json"):
+        conn.execute(
+            "INSERT INTO questions(category,topic,difficulty,question,option_a,option_b,"
+            "option_c,option_d,answer,source,active) VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+            (q["category"], TOPIC_ALIASES.get(q["topic"], q["topic"]), q["difficulty"],
+             q["question"], *q["options"], q["answer"], q["source"],
+             # The old offline fallback list carries "Q1." numbering in its text. It is
+             # kept word for word, but left out of papers until an admin activates it.
+             0 if FALLBACK_NUMBERING.match(q["question"]) else 1))
+
+
 def init_db(verbose=True) -> bool:
     """Create the database if needed and seed it. Returns True when the admin was created."""
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -123,15 +135,7 @@ def init_db(verbose=True) -> bool:
             conn.execute("INSERT OR IGNORE INTO assessments(category,title,duration_min,num_questions) "
                          "VALUES(?,?,?,?)", row)
         if not conn.execute("SELECT 1 FROM questions LIMIT 1").fetchone():
-            for q in load_json("questions.json") + load_json("questions_added.json"):
-                conn.execute(
-                    "INSERT INTO questions(category,topic,difficulty,question,option_a,option_b,"
-                    "option_c,option_d,answer,source,active) VALUES(?,?,?,?,?,?,?,?,?,?,?)",
-                    (q["category"], TOPIC_ALIASES.get(q["topic"], q["topic"]), q["difficulty"],
-                     q["question"], *q["options"], q["answer"], q["source"],
-                     # The old offline fallback list carries "Q1." numbering in its text. It is
-                     # kept word for word, but left out of papers until an admin activates it.
-                     0 if FALLBACK_NUMBERING.match(q["question"]) else 1))
+            seed_questions(conn)
         for r in load_json("resources.json"):
             conn.execute(
                 "INSERT OR IGNORE INTO learning_resources(category,topic,band,title,channel,youtube_id) "

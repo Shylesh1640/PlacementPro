@@ -1,0 +1,276 @@
+[
+ {
+  "name": "Nimbus Byte Labs",
+  "industry": "Software products",
+  "location": "Chennai",
+  "website": "https://nimbusbyte.example",
+  "description": "Fictional sample company building web and mobile products.",
+  "jobs": [
+   {
+    "title": "Junior Software Developer",
+    "description": "Build and test backend features in Python with a SQL database.",
+    "required_skills": [
+     "Python",
+     "SQL",
+     "Git",
+     "Data Structures"
+    ],
+    "min_readiness": 65,
+    "min_cgpa": 6.5,
+    "openings": 4
+   },
+   {
+    "title": "Web Developer",
+    "description": "Create responsive web pages and reusable React components.",
+    "required_skills": [
+     "HTML",
+     "CSS",
+     "JavaScript",
+     "React"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 3
+   },
+   {
+    "title": "Software Test Engineer",
+    "description": "Write test cases, report defects and verify fixes.",
+    "required_skills": [
+     "Manual Testing",
+     "SQL",
+     "Communication"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 3
+   }
+  ]
+ },
+ {
+  "name": "Kaveri Data Insights",
+  "industry": "Data analytics",
+  "location": "Coimbatore",
+  "website": "https://kaveridata.example",
+  "description": "Fictional sample company offering analytics services.",
+  "jobs": [
+   {
+    "title": "Data Analyst Trainee",
+    "description": "Clean data, run queries and prepare dashboards.",
+    "required_skills": [
+     "Python",
+     "SQL",
+     "Excel",
+     "Statistics"
+    ],
+    "min_readiness": 65,
+    "min_cgpa": 6.5,
+    "openings": 3
+   },
+   {
+    "title": "Machine Learning Intern",
+    "description": "Prepare datasets and evaluate simple prediction models.",
+    "required_skills": [
+     "Python",
+     "Machine Learning",
+     "Pandas",
+     "Statistics"
+    ],
+    "min_readiness": 70,
+    "min_cgpa": 7.0,
+    "openings": 2
+   }
+  ]
+ },
+ {
+  "name": "Marina Cloud Networks",
+  "industry": "IT infrastructure",
+  "location": "Chennai",
+  "website": "https://marinacloud.example",
+  "description": "Fictional sample company managing networks and cloud servers.",
+  "jobs": [
+   {
+    "title": "Network Support Engineer",
+    "description": "Configure routers and switches and resolve network faults.",
+    "required_skills": [
+     "Networking",
+     "Linux",
+     "Troubleshooting"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 3
+   },
+   {
+    "title": "Cloud Operations Trainee",
+    "description": "Monitor servers, automate routine tasks and handle incidents.",
+    "required_skills": [
+     "Linux",
+     "AWS",
+     "Python",
+     "Git"
+    ],
+    "min_readiness": 65,
+    "min_cgpa": 6.5,
+    "openings": 2
+   },
+   {
+    "title": "Cyber Security Associate",
+    "description": "Review logs, apply patches and escalate security alerts.",
+    "required_skills": [
+     "Networking",
+     "Linux",
+     "Cyber Security"
+    ],
+    "min_readiness": 70,
+    "min_cgpa": 7.0,
+    "openings": 2
+   }
+  ]
+ },
+ {
+  "name": "Palm Leaf Design Studio",
+  "industry": "Digital design",
+  "location": "Bengaluru",
+  "website": "https://palmleaf.example",
+  "description": "Fictional sample company designing apps and brands.",
+  "jobs": [
+   {
+    "title": "UI/UX Designer Trainee",
+    "description": "Sketch screens, build prototypes and run simple user tests.",
+    "required_skills": [
+     "Figma",
+     "HTML",
+     "CSS",
+     "Communication"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 2
+   },
+   {
+    "title": "Digital Marketing Associate",
+    "description": "Plan posts, write content and report campaign results.",
+    "required_skills": [
+     "Communication",
+     "SEO",
+     "Excel",
+     "Content Writing"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 2
+   }
+  ]
+ },
+ {
+  "name": "Ashoka Embedded Systems",
+  "industry": "Electronics",
+  "location": "Hosur",
+  "website": "https://ashokaembedded.example",
+  "description": "Fictional sample company making industrial controllers.",
+  "jobs": [
+   {
+    "title": "Embedded Programmer",
+    "description": "Write and debug firmware for controller boards.",
+    "required_skills": [
+     "C",
+     "Microcontrollers",
+     "Electronics"
+    ],
+    "min_readiness": 65,
+    "min_cgpa": 6.5,
+    "openings": 2
+   },
+   {
+    "title": "IoT Support Technician",
+    "description": "Install sensors, check connectivity and support customers.",
+    "required_skills": [
+     "Electronics",
+     "Python",
+     "Networking"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 3
+   }
+  ]
+ },
+ {
+  "name": "Sahyadri Engineering Works",
+  "industry": "Manufacturing",
+  "location": "Sriperumbudur",
+  "website": "https://sahyadri.example",
+  "description": "Fictional sample company in precision manufacturing.",
+  "jobs": [
+   {
+    "title": "CAD Design Trainee",
+    "description": "Prepare 2D drawings and 3D models for machine parts.",
+    "required_skills": [
+     "AutoCAD",
+     "SolidWorks",
+     "Engineering Drawing"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 3
+   },
+   {
+    "title": "Quality Control Technician",
+    "description": "Inspect parts, record measurements and report deviations.",
+    "required_skills": [
+     "Quality Control",
+     "Excel",
+     "Engineering Drawing"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 3
+   },
+   {
+    "title": "Production Supervisor Trainee",
+    "description": "Track daily targets and coordinate shop floor teams.",
+    "required_skills": [
+     "Communication",
+     "Excel",
+     "Production Planning"
+    ],
+    "min_readiness": 65,
+    "min_cgpa": 6.5,
+    "openings": 2
+   }
+  ]
+ },
+ {
+  "name": "Coral Bay Support Services",
+  "industry": "IT services",
+  "location": "Madurai",
+  "website": "https://coralbay.example",
+  "description": "Fictional sample company running helpdesks for clients.",
+  "jobs": [
+   {
+    "title": "Technical Support Executive",
+    "description": "Help users by phone and chat and record each ticket.",
+    "required_skills": [
+     "Communication",
+     "Troubleshooting",
+     "Windows"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 6
+   },
+   {
+    "title": "Business Operations Associate",
+    "description": "Maintain records, prepare reports and follow up with clients.",
+    "required_skills": [
+     "Communication",
+     "Excel",
+     "Aptitude"
+    ],
+    "min_readiness": 60,
+    "min_cgpa": 6.0,
+    "openings": 3
+   }
+  ]
+ }
+]

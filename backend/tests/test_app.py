@@ -240,3 +240,36 @@ def test_admin_manages_students_and_access(client, admin):
     assert sign_in(client, "bala@example.test", "Other@5678").get("/api/auth/me").json["user"]["must_change_password"]
     assert admin.delete(f"/api/admin/students/{uid}").status_code == 200
     assert count("users") == 1 and count("student_profiles") == 0
+
+
+def test_sample_companies_and_erase(admin, student):
+    added = admin.post("/api/admin/data/sample-companies").json
+    assert added == {"companies": 7, "jobs": 17}
+    assert admin.post("/api/admin/data/sample-companies").json == {"companies": 0, "jobs": 0}
+    take(student, "aptitude")
+    url = "/api/admin/data/erase"
+    everything = [c["key"] for c in admin.get("/api/admin/data/choices").json["choices"]]
+    good = {"confirm": "ERASE", "password": config.ADMIN_PASSWORD}
+    assert student.post(url, json={**good, "items": everything}).status_code == 403
+    assert admin.post(url, json={**good, "items": everything, "confirm": "yes"}).status_code == 400
+    assert admin.post(url, json={**good, "items": everything, "password": "wrong"}).status_code == 403
+    assert admin.post(url, json={**good, "items": []}).status_code == 400
+    assert admin.post(url, json={**good, "items": ["questions"]}).status_code == 400
+    assert count("companies") == 7 and count("attempts") == 1
+
+    # Only what is ticked goes.
+    result = admin.post(url, json={**good, "items": ["companies"]})
+    assert result.status_code == 200, result.json
+    assert count("companies") == 0 and count("job_descriptions") == 0
+    assert count("student_profiles") == 1 and count("attempts") == 1
+    assert (config.DATA_DIR / "backups" / result.json["backup"]).exists()
+
+    admin.post("/api/admin/data/sample-companies")
+    admin.post(url, json={**good, "items": ["results", "questions"]})
+    assert count("attempts") == 0 and count("student_profiles") == 1 and count("companies") == 7
+
+    assert admin.post(url, json={**good, "items": everything}).status_code == 200
+    for table in ("student_profiles", "companies", "job_descriptions", "attempts", "job_matches", "notifications"):
+        assert count(table) == 0, table
+    assert count("users") == 1 and count("questions") == 587 and count("learning_resources") >= 50
+    assert count("settings") == 5

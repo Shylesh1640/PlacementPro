@@ -1,8 +1,9 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { api, download } from '../../lib/api'
-import { formatDateTime, label, readinessVariant } from '../../lib/utils'
-import { Badge, Button, Card, CardTitle, ProgressBar } from '../../components/ui'
+import { formatDateTime, label } from '../../lib/utils'
+import { Badge, Button, Card, CardTitle } from '../../components/ui'
 import { Chips, Empty, Loaded, Notice, Page, Table, useAction, useLoad } from '../../components/common'
+import { ReadinessCard } from './ReadinessCard'
 
 export function StudentDashboard() {
   const state = useLoad('/student/dashboard')
@@ -22,38 +23,14 @@ export function StudentDashboard() {
               <Link to="/student/training" className="font-medium underline">Retrain and re-assess</Link>
             </div>
           ))}
-          <div className="grid gap-4 lg:grid-cols-3">
-            <Card>
-              <CardTitle>Placement readiness</CardTitle>
-              {d.readiness ? (
-                <div className="mt-2">
-                  <p className="text-4xl font-bold text-heading">{d.readiness.final_score}</p>
-                  <Badge variant={readinessVariant(d.readiness.category)}>{d.readiness.category}</Badge>
-                  <p className="mt-2 text-xs text-muted">
-                    Rule score {d.readiness.rule_score}
-                    {d.readiness.ml_probability !== null && ` · model estimate ${Math.round(d.readiness.ml_probability * 100)}%`}
-                  </p>
-                </div>
-              ) : <p className="mt-2 text-sm text-muted">Appears after you take all three assessments.</p>}
-            </Card>
-            <Card>
-              <CardTitle>Scores</CardTitle>
-              <div className="mt-2 space-y-2">
-                <ProgressBar value={d.profile_score.score} label="Profile" />
-                {['aptitude', 'programming', 'communication'].map((c) => d.category_scores[c] !== undefined
-                  ? <ProgressBar key={c} value={d.category_scores[c]} label={label(c)} />
-                  : <p key={c} className="text-sm text-muted">{label(c)}: not taken</p>)}
-              </div>
-              <Link to="/student/profile" className="mt-2 inline-block text-xs text-primary">Profile score breakdown</Link>
-            </Card>
-            <Card>
-              <CardTitle>Next steps</CardTitle>
-              <ul className="mt-2 space-y-2 text-sm">
-                {d.next_steps.length === 0 && <li className="text-muted">You are up to date.</li>}
-                {d.next_steps.map((s: any) => <li key={s.text}><Link className="text-primary" to={s.link}>{s.text} →</Link></li>)}
-              </ul>
-            </Card>
-          </div>
+          <ReadinessCard data={d} />
+          <Card>
+            <CardTitle>Next steps</CardTitle>
+            <ul className="mt-2 space-y-2 text-sm">
+              {d.next_steps.length === 0 && <li className="text-muted">You are up to date.</li>}
+              {d.next_steps.map((s: any) => <li key={s.text}><Link className="text-primary" to={s.link}>{s.text} →</Link></li>)}
+            </ul>
+          </Card>
           <div className="grid gap-4 md:grid-cols-2">
             <Card>
               <CardTitle>Strengths</CardTitle>
