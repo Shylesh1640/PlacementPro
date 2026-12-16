@@ -1,0 +1,6246 @@
+[
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "If a train travels 120 km in 2 hours, what is its average speed?",
+  "options": [
+   "50 km/h",
+   "60 km/h",
+   "70 km/h",
+   "80 km/h"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "A man buys a TV for Rs.15,000 and sells it for Rs.18,000. What is his profit percentage?",
+  "options": [
+   "15%",
+   "18%",
+   "20%",
+   "25%"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Work & Time",
+  "difficulty": "medium",
+  "question": "If 8 workers can complete a job in 12 days, how many days will 6 workers take?",
+  "options": [
+   "14 days",
+   "16 days",
+   "18 days",
+   "20 days"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "What is the next number in the series: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "40",
+   "42",
+   "44",
+   "46"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Pipes & Cisterns",
+  "difficulty": "hard",
+  "question": "A pipe can fill a tank in 4 hours. Another pipe can empty it in 6 hours. If both are open together, when will the tank be full?",
+  "options": [
+   "8 hours",
+   "10 hours",
+   "12 hours",
+   "14 hours"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple Interest",
+  "difficulty": "easy",
+  "question": "The simple interest on Rs.5000 at 8% per annum for 3 years is?",
+  "options": [
+   "Rs.1000",
+   "Rs.1200",
+   "Rs.1400",
+   "Rs.1600"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Races",
+  "difficulty": "medium",
+  "question": "In a 100m race, A beats B by 10m and B beats C by 10m. By how much does A beat C?",
+  "options": [
+   "18m",
+   "19m",
+   "20m",
+   "21m"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Find the missing term: 1, 4, 9, 16, 25, ?",
+  "options": [
+   "30",
+   "35",
+   "36",
+   "40"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Algorithms",
+  "difficulty": "easy",
+  "question": "What is the time complexity of binary search?",
+  "options": [
+   "O(n)",
+   "O(n log n)",
+   "O(log n)",
+   "O(1)"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Data Structures",
+  "difficulty": "easy",
+  "question": "Which data structure uses LIFO principle?",
+  "options": [
+   "Queue",
+   "Stack",
+   "Linked List",
+   "Tree"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "What does OOP stand for?",
+  "options": [
+   "Object Oriented Processing",
+   "Object Oriented Programming",
+   "Oriented Object Programming",
+   "None of the above"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting",
+  "difficulty": "medium",
+  "question": "Which sorting algorithm has best average case complexity?",
+  "options": [
+   "Bubble Sort",
+   "Selection Sort",
+   "Merge Sort",
+   "Insertion Sort"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OS Concepts",
+  "difficulty": "medium",
+  "question": "What is a deadlock in operating systems?",
+  "options": [
+   "A process waiting for CPU",
+   "Two processes waiting for each other indefinitely",
+   "A process that crashes",
+   "Memory overflow"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "easy",
+  "question": "Which sentence is grammatically correct?",
+  "options": [
+   "He go to school every day.",
+   "He goes to school every day.",
+   "He going to school every day.",
+   "He gone to school every day."
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "medium",
+  "question": "What is the synonym of \"Eloquent\"?",
+  "options": [
+   "Silent",
+   "Articulate",
+   "Confused",
+   "Hesitant"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "easy",
+  "question": "The passage says the company was founded in 1990. What type of question is this?",
+  "options": [
+   "Inference question",
+   "Fact-based question",
+   "Opinion question",
+   "Analysis question"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "A train travels 360 km in 4 hours. What is its speed in km/h?",
+  "options": [
+   "80",
+   "90",
+   "85",
+   "95"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "A car covers 150 km in 2.5 hours. What is its average speed?",
+  "options": [
+   "55 km/h",
+   "60 km/h",
+   "65 km/h",
+   "70 km/h"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "Two trains start simultaneously from stations A and B, 300 km apart, towards each other. Their speeds are 60 km/h and 40 km/h. After how many hours do they meet?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "A man walks at 5 km/h and reaches his destination in 3 hours. If he walks at 6 km/h, how much time does he save?",
+  "options": [
+   "20 min",
+   "30 min",
+   "25 min",
+   "15 min"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A train 200 m long passes a pole in 10 seconds. What is the speed of the train in km/h?",
+  "options": [
+   "60",
+   "72",
+   "80",
+   "54"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A train 400 m long passes a platform 600 m long in 50 seconds. What is the speed of the train?",
+  "options": [
+   "72 km/h",
+   "60 km/h",
+   "80 km/h",
+   "66 km/h"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "Two cyclists start at the same time from opposite ends of a track 180 km long. One travels at 40 km/h and the other at 50 km/h. After how long do they meet?",
+  "options": [
+   "2 hours",
+   "3 hours",
+   "2.5 hours",
+   "1.8 hours"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "hard",
+  "question": "A boat travels 24 km upstream in 6 hours and 20 km downstream in 4 hours. What is the speed of the boat in still water?",
+  "options": [
+   "4.5 km/h",
+   "5 km/h",
+   "4 km/h",
+   "5.5 km/h"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "hard",
+  "question": "A person covers a certain distance at 7/5 of his usual speed and reaches 40 minutes early. What is his usual time?",
+  "options": [
+   "2h 20min",
+   "2h 00min",
+   "2h 40min",
+   "3h 00min"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "hard",
+  "question": "A train passes a 240 m bridge in 24 seconds and a 120 m bridge in 16 seconds. What is the length of the train?",
+  "options": [
+   "120 m",
+   "60 m",
+   "80 m",
+   "100 m"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "hard",
+  "question": "If a man runs at 9 km/h, he misses a bus by 5 minutes. If he runs at 10 km/h, he reaches 4 minutes before the bus. What is the distance to the bus stop?",
+  "options": [
+   "7.5 km",
+   "9 km",
+   "6 km",
+   "8 km"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A and B start from points X and Y respectively, 300 km apart, at the same time. A drives at 60 km/h and B at 90 km/h. They meet at a point. How far from X is the meeting point?",
+  "options": [
+   "120 km",
+   "180 km",
+   "150 km",
+   "200 km"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A motorist travels from A to B at 60 km/h and returns at 40 km/h. What is the average speed for the whole journey?",
+  "options": [
+   "50 km/h",
+   "48 km/h",
+   "52 km/h",
+   "46 km/h"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A thief is spotted 200 m ahead of a police officer. The police officer runs at 8 km/h and the thief runs at 6 km/h. How long does it take to catch the thief?",
+  "options": [
+   "6 min",
+   "8 min",
+   "10 min",
+   "12 min"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "A train covers a distance of 540 km at 90 km/h. If the speed is increased by 30 km/h, how much time is saved?",
+  "options": [
+   "1.5 hours",
+   "1 hour",
+   "2 hours",
+   "0.5 hours"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "hard",
+  "question": "A person walking at 4 km/h reaches office 6 minutes late. At 5 km/h, he reaches 4 minutes early. How far is his office?",
+  "options": [
+   "3.33 km",
+   "4 km",
+   "5 km",
+   "2.5 km"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "Two trains of lengths 110 m and 90 m run in opposite directions at 40 km/h and 50 km/h. How long do they take to cross each other?",
+  "options": [
+   "8 sec",
+   "10 sec",
+   "12 sec",
+   "9 sec"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A bus travels at 60 km/h for the first half of the journey and at 40 km/h for the rest. What is the average speed?",
+  "options": [
+   "48 km/h",
+   "50 km/h",
+   "45 km/h",
+   "52 km/h"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "Sound travels at 330 m/s. A gun is fired and the echo is heard after 6 seconds. What is the distance of the reflecting surface?",
+  "options": [
+   "990 m",
+   "1980 m",
+   "660 m",
+   "1320 m"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "hard",
+  "question": "A stream flows at 3 km/h. A boat goes 12 km upstream in the same time it takes to go 18 km downstream. What is the boat speed in still water?",
+  "options": [
+   "12 km/h",
+   "15 km/h",
+   "10 km/h",
+   "8 km/h"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A runner completes a lap of 400 m in 50 seconds. Another runner completes the same lap in 40 seconds. If they start together, after how long will the faster runner lap the slower?",
+  "options": [
+   "200 sec",
+   "150 sec",
+   "100 sec",
+   "250 sec"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "A cyclist rides at 15 km/h for 2 hours then at 10 km/h for 3 hours. What is his average speed?",
+  "options": [
+   "12 km/h",
+   "12.5 km/h",
+   "11.5 km/h",
+   "13 km/h"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "hard",
+  "question": "A train 100 m long traveling at 60 km/h overtakes another train 200 m long traveling at 40 km/h in the same direction. How long does the overtaking take?",
+  "options": [
+   "54 sec",
+   "45 sec",
+   "36 sec",
+   "60 sec"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "A car at 50 km/h takes 20 minutes more than at 60 km/h for the same distance. What is the distance?",
+  "options": [
+   "100 km",
+   "80 km",
+   "120 km",
+   "60 km"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "medium",
+  "question": "Walking at 3/4 of his usual speed, a man reaches work 20 minutes late. What is his usual time?",
+  "options": [
+   "60 min",
+   "50 min",
+   "40 min",
+   "55 min"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "A shopkeeper buys an article for ₹800 and sells it for ₹1000. What is the profit percentage?",
+  "options": [
+   "20%",
+   "25%",
+   "15%",
+   "30%"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "An item is bought for ₹500 and sold at a 20% loss. What is the selling price?",
+  "options": [
+   "₹400",
+   "₹350",
+   "₹450",
+   "₹380"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "medium",
+  "question": "A merchant marks goods 40% above cost price and offers a 20% discount. What is the profit percentage?",
+  "options": [
+   "12%",
+   "10%",
+   "8%",
+   "15%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "hard",
+  "question": "By selling 12 oranges for ₹10, a fruit seller gains 20%. How many should he sell for ₹10 to gain 25%?",
+  "options": [
+   "9.6",
+   "11",
+   "10",
+   "8"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "A trader sells goods at a 10% loss. If cost price is ₹2000, what is the selling price?",
+  "options": [
+   "₹1800",
+   "₹1600",
+   "₹2200",
+   "₹1900"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "An article is bought for ₹1200 and sold for ₹1500. What is the profit percentage?",
+  "options": [
+   "20%",
+   "25%",
+   "15%",
+   "30%"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "medium",
+  "question": "A person sells a chair at ₹880 gaining 10%. At what price should he sell it to gain 20%?",
+  "options": [
+   "₹960",
+   "₹970",
+   "₹940",
+   "₹990"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "If cost price is ₹800 and selling price is ₹720, find the loss percentage.",
+  "options": [
+   "10%",
+   "8%",
+   "12%",
+   "9%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "medium",
+  "question": "A shopkeeper offers two successive discounts of 20% and 10%. What is the equivalent single discount?",
+  "options": [
+   "28%",
+   "30%",
+   "25%",
+   "32%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "medium",
+  "question": "A car is sold for ₹4,50,000 at a 10% profit. What was the cost price?",
+  "options": [
+   "₹4,09,090",
+   "₹4,00,000",
+   "₹4,05,000",
+   "₹4,20,000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "medium",
+  "question": "By selling 100 pens for ₹1200, a shopkeeper gains 20%. How many pens were bought for ₹1200?",
+  "options": [
+   "150",
+   "100",
+   "120",
+   "140"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "hard",
+  "question": "A man sells two watches for ₹1955 each. On one he gains 15% and on the other he loses 15%. What is the net result?",
+  "options": [
+   "2.25% loss",
+   "2.25% gain",
+   "No loss no gain",
+   "1.5% loss"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "Marked price is ₹1500 and a 15% discount is given. What is the selling price?",
+  "options": [
+   "₹1275",
+   "₹1300",
+   "₹1250",
+   "₹1350"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "A bicycle is sold at a 25% profit. If cost price was ₹2400, what is the selling price?",
+  "options": [
+   "₹3000",
+   "₹2800",
+   "₹3200",
+   "₹2600"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "hard",
+  "question": "A shopkeeper buys goods at ₹9 per kg and sells at ₹10 per kg. Additionally, he uses a 900g weight instead of 1 kg. Find actual profit %",
+  "options": [
+   "21.1%",
+   "11.1%",
+   "10.0%",
+   "20.0%"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "hard",
+  "question": "Cost price of 10 articles = selling price of 8 articles. Find profit or loss %",
+  "options": [
+   "25% profit",
+   "20% profit",
+   "20% loss",
+   "25% loss"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "hard",
+  "question": "A sells goods to B at 10% profit. B sells to C at 20% profit. If C pays ₹1320, what did A pay?",
+  "options": [
+   "₹1000",
+   "₹1100",
+   "₹900",
+   "₹1200"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "If SP = ₹840 at 5% loss, what is CP?",
+  "options": [
+   "₹883",
+   "₹900",
+   "₹840",
+   "₹800"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "hard",
+  "question": "A trader claims 20% profit but uses weights 20% less. Find actual profit %",
+  "options": [
+   "50%",
+   "40%",
+   "45%",
+   "55%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "medium",
+  "question": "A television set is listed at ₹12,000 with a 20% discount. After a 10% service charge, what is the final price?",
+  "options": [
+   "₹10,560",
+   "₹9,600",
+   "₹10,000",
+   "₹11,000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "easy",
+  "question": "A can do a job in 10 days and B in 15 days. Working together, how long do they take?",
+  "options": [
+   "6 days",
+   "5 days",
+   "7 days",
+   "8 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "A can do a work in 12 days, B in 18 days. If they work alternately starting with A, how many days to complete?",
+  "options": [
+   "14 days",
+   "15 days",
+   "13 days",
+   "16 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "A does half of a work in 70 days. Together with B they complete it in 52.5 days. How long does B take alone?",
+  "options": [
+   "105 days",
+   "100 days",
+   "112 days",
+   "120 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "easy",
+  "question": "10 workers can build a wall in 6 days. How many workers are needed to build it in 4 days?",
+  "options": [
+   "15",
+   "12",
+   "18",
+   "20"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "A pipe fills a tank in 3 hours, another drains it in 5 hours. If both are open, when is the tank full?",
+  "options": [
+   "7.5 hours",
+   "8 hours",
+   "6 hours",
+   "9 hours"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "A and B together can do a piece of work in 15 days. A alone can do it in 20 days. How long will B take alone?",
+  "options": [
+   "60 days",
+   "50 days",
+   "45 days",
+   "40 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "20 men can do a job in 30 days working 8 hours/day. How many men are needed to finish it in 12 days at 10 hours/day?",
+  "options": [
+   "40",
+   "35",
+   "45",
+   "50"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "A is twice as efficient as B. Together they complete work in 18 days. How long does A take alone?",
+  "options": [
+   "27 days",
+   "24 days",
+   "30 days",
+   "36 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "If 6 men and 8 boys can do a job in 10 days while 26 men and 48 boys do it in 2 days, how long for 15 men and 20 boys?",
+  "options": [
+   "4 days",
+   "5 days",
+   "3 days",
+   "6 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "A tap can fill a cistern in 8 hours and another can empty it in 12 hours. If both are open simultaneously, when is the cistern full?",
+  "options": [
+   "24 hours",
+   "20 hours",
+   "16 hours",
+   "18 hours"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "A does 1/3 of work in 5 days. B does 2/5 of work in 10 days. Together they finish in?",
+  "options": [
+   "9.375 days",
+   "10 days",
+   "8 days",
+   "12 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "12 people can complete a project in 25 days. After 10 days, 4 more people join. How many more days to complete?",
+  "options": [
+   "9 days",
+   "10 days",
+   "11 days",
+   "12 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "Three taps A, B, C fill a tank in 12, 15, and 20 hours. If all are opened, how long to fill?",
+  "options": [
+   "5 hours",
+   "4 hours",
+   "6 hours",
+   "7 hours"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "A is 30% more efficient than B. Together they take 13 days. How long does B take alone?",
+  "options": [
+   "23 days",
+   "30 days",
+   "26 days",
+   "20 days"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "X can do a job in 40 days. With help from Y, it's done in 28 days. Y works alone for how many days after X leaves, to finish?",
+  "options": [
+   "17.5 days",
+   "20 days",
+   "14 days",
+   "15 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "5 men and 9 women can do a piece of work in 19 days; 3 men and 6 women can do it in 22 days. How long for 1 man alone?",
+  "options": [
+   "110 days",
+   "100 days",
+   "120 days",
+   "90 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "A tank is 7/8 full. Pipe A fills 3/4 of a full tank in 8 hours. Pipe B empties in 10 hours. Time to empty?",
+  "options": [
+   "100 hours",
+   "80 hours",
+   "90 hours",
+   "70 hours"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "easy",
+  "question": "Worker A earns ₹200/day and completes work in 10 days. Worker B earns ₹150/day and completes in 15 days. What is the combined daily wage when working together?",
+  "options": [
+   "₹350",
+   "₹300",
+   "₹400",
+   "₹250"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "A alone completes work in 16 days. B is 60% as efficient as A. How long does B take alone?",
+  "options": [
+   "25.6 days",
+   "26 days",
+   "24 days",
+   "28 days"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "hard",
+  "question": "A and B together do a work in 20 days. B and C do it in 24 days. A and C do it in 30 days. How long does A take alone?",
+  "options": [
+   "48 days",
+   "40 days",
+   "36 days",
+   "60 days"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "What is 35% of 240?",
+  "options": [
+   "84",
+   "80",
+   "88",
+   "76"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "If 60% of a number is 90, what is the number?",
+  "options": [
+   "150",
+   "120",
+   "180",
+   "160"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "A number increases from 200 to 250. What is the percentage increase?",
+  "options": [
+   "25%",
+   "20%",
+   "30%",
+   "15%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "In an election, candidate A got 55% of total valid votes. If invalid votes were 2000 and total votes were 50000, how many valid votes did A get?",
+  "options": [
+   "26400",
+   "27500",
+   "25000",
+   "28000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "A student scored 70% in Math and 80% in Science. If total marks for each subject is 150, what is the combined percentage?",
+  "options": [
+   "75%",
+   "70%",
+   "80%",
+   "77%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "A salary is first increased by 10% and then decreased by 10%. What is the net percentage change?",
+  "options": [
+   "-1%",
+   "0%",
+   "+1%",
+   "-2%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "What is 15% of 80% of 500?",
+  "options": [
+   "60",
+   "50",
+   "70",
+   "40"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "If the population of a city increases by 5% per year, what will be the population after 2 years if currently 4,00,000?",
+  "options": [
+   "4,41,000",
+   "4,40,000",
+   "4,20,000",
+   "4,50,000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "A price rises by 25% and then falls by 20%. What is the net change?",
+  "options": [
+   "0%",
+   "+5%",
+   "-5%",
+   "+10%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "hard",
+  "question": "If 20% of (x - y) = 15% of (x + y), then x:y = ?",
+  "options": [
+   "7:1",
+   "5:1",
+   "3:1",
+   "9:1"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "hard",
+  "question": "In a mixture of milk and water, milk is 80%. If 10 litres of water is added, milk becomes 75%. Find initial mixture.",
+  "options": [
+   "120 L",
+   "150 L",
+   "100 L",
+   "80 L"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "What percentage is 45 minutes of 3 hours?",
+  "options": [
+   "25%",
+   "20%",
+   "33.3%",
+   "15%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "A shopkeeper reduces prices by 30%. To get original price back, by what % must he increase?",
+  "options": [
+   "42.86%",
+   "30%",
+   "43.75%",
+   "40%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "If 40% of a number added to 40 equals the number, find the number.",
+  "options": [
+   "66.67",
+   "80",
+   "60",
+   "70"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "Deepak's income is 25% more than Neha's. By what % is Neha's income less than Deepak's?",
+  "options": [
+   "20%",
+   "25%",
+   "22%",
+   "18%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "A number is increased by 20% and then decreased by 20%. The net effect on the number is?",
+  "options": [
+   "-4%",
+   "0%",
+   "+4%",
+   "-2%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "If 120% of a number is 84, what is 65% of that number?",
+  "options": [
+   "45.5",
+   "42",
+   "48",
+   "52"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "In a class of 50 students, 40% are girls. How many boys are there?",
+  "options": [
+   "30",
+   "20",
+   "25",
+   "35"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "hard",
+  "question": "Rohit spends 75% of his income. If his income increases by 20% and expenditure by 10%, what is the % increase in savings?",
+  "options": [
+   "50%",
+   "40%",
+   "45%",
+   "60%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "Two numbers A and B are 35% and 65% of a third number C. What percentage is A of B?",
+  "options": [
+   "53.85%",
+   "50%",
+   "55%",
+   "60%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "easy",
+  "question": "Find SI on ₹5000 at 8% per annum for 3 years.",
+  "options": [
+   "₹1200",
+   "₹1000",
+   "₹1400",
+   "₹1600"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "easy",
+  "question": "A sum of ₹2000 is invested at 10% CI for 2 years. Find the amount.",
+  "options": [
+   "₹2420",
+   "₹2400",
+   "₹2200",
+   "₹2500"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "The difference between SI and CI for 2 years at 10% on ₹5000 is?",
+  "options": [
+   "₹50",
+   "₹100",
+   "₹500",
+   "₹250"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "At what rate of SI does a sum double in 12.5 years?",
+  "options": [
+   "8%",
+   "6%",
+   "10%",
+   "12%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "A sum of ₹800 amounts to ₹920 in 3 years at SI. What does it amount to in 5 years?",
+  "options": [
+   "₹1000",
+   "₹1200",
+   "₹1100",
+   "₹950"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "₹4000 becomes ₹4800 in 4 years at SI. What will ₹7000 become in 5 years at same rate?",
+  "options": [
+   "₹8750",
+   "₹8400",
+   "₹9000",
+   "₹8500"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "hard",
+  "question": "Find the CI on ₹10000 at 12% for 18 months compounded semi-annually.",
+  "options": [
+   "₹1910.16",
+   "₹1800",
+   "₹2000",
+   "₹1850"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "hard",
+  "question": "The CI on a certain sum for 2 years at 10% is ₹630. Find the principal.",
+  "options": [
+   "₹3000",
+   "₹2500",
+   "₹2000",
+   "₹4000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "hard",
+  "question": "A sum of money doubles at CI in 10 years. In how many years will it become 8 times?",
+  "options": [
+   "30",
+   "20",
+   "25",
+   "40"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "hard",
+  "question": "The ratio of CI for 3rd year to 2nd year at 10% is?",
+  "options": [
+   "1.1:1",
+   "1.2:1",
+   "1:1.1",
+   "1.21:1"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "A man takes a loan at 8% SI per annum and pays ₹12480 after 3 years. How much did he borrow?",
+  "options": [
+   "₹10000",
+   "₹9000",
+   "₹11000",
+   "₹8000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "hard",
+  "question": "Simple interest on a sum is 9/16 of the principal. If rate = time, find the rate.",
+  "options": [
+   "7.5%",
+   "6%",
+   "9%",
+   "8%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "hard",
+  "question": "Find the effective annual rate if nominal rate is 12% compounded quarterly.",
+  "options": [
+   "12.55%",
+   "12%",
+   "13%",
+   "11.5%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "hard",
+  "question": "₹1200 is lent in two parts, one at 5% and other at 6% SI per annum. If total SI is ₹62, what is amount lent at 5%?",
+  "options": [
+   "₹800",
+   "₹600",
+   "₹1000",
+   "₹700"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "easy",
+  "question": "How much time will ₹8000 take to amount ₹9200 at 5% SI?",
+  "options": [
+   "3 years",
+   "2 years",
+   "4 years",
+   "2.5 years"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Find the next number: 2, 6, 18, 54, ___",
+  "options": [
+   "162",
+   "108",
+   "144",
+   "216"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Find the missing number: 1, 4, 9, 16, ___",
+  "options": [
+   "25",
+   "20",
+   "36",
+   "30"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Complete the series: 5, 11, 23, 47, ___",
+  "options": [
+   "95",
+   "96",
+   "94",
+   "93"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Find the odd one out: 8, 27, 64, 100, 125",
+  "options": [
+   "100",
+   "8",
+   "27",
+   "125"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "What comes next: 2, 3, 5, 8, 13, 21, ___",
+  "options": [
+   "34",
+   "30",
+   "35",
+   "32"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Series: 1, 2, 4, 8, 16. What is the 10th term?",
+  "options": [
+   "512",
+   "256",
+   "1024",
+   "128"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Find missing: 3, 7, 15, 31, 63, ___",
+  "options": [
+   "127",
+   "125",
+   "128",
+   "126"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Which term does not fit: 1, 4, 9, 16, 25, 35, 49",
+  "options": [
+   "35",
+   "25",
+   "16",
+   "49"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Series: 0.5, 1.5, 4.5, 13.5, ___",
+  "options": [
+   "40.5",
+   "39.5",
+   "41",
+   "42"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "hard",
+  "question": "Next term: 6, 11, 21, 36, 56, ___",
+  "options": [
+   "81",
+   "76",
+   "91",
+   "86"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Pattern: 2, 5, 10, 17, 26, ___",
+  "options": [
+   "37",
+   "35",
+   "36",
+   "38"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Find x in: 3, 6, 10, 15, x, 28",
+  "options": [
+   "21",
+   "20",
+   "22",
+   "23"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Series: 1, 8, 27, 64, 125. Find 6th term.",
+  "options": [
+   "216",
+   "196",
+   "225",
+   "256"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "What next? 1, 3, 6, 10, 15, ___",
+  "options": [
+   "21",
+   "18",
+   "20",
+   "24"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Series: 100, 90, 81, 73, ___",
+  "options": [
+   "66",
+   "65",
+   "67",
+   "68"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Find the missing: 2, 4, 12, 48, ___",
+  "options": [
+   "240",
+   "192",
+   "200",
+   "120"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Pattern: 1, 2, 6, 24, 120, ___",
+  "options": [
+   "720",
+   "600",
+   "840",
+   "960"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Odd one out: 2, 4, 8, 16, 24, 32",
+  "options": [
+   "24",
+   "4",
+   "32",
+   "16"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Find next: 7, 14, 21, 28, 35, ___",
+  "options": [
+   "42",
+   "43",
+   "40",
+   "44"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Arithmetic series: 3, 9, 15, 21, ___",
+  "options": [
+   "27",
+   "25",
+   "28",
+   "30"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "A:B = 3:4 and B:C = 5:6. Find A:C.",
+  "options": [
+   "5:8",
+   "3:6",
+   "15:24",
+   "1:2"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "If 4 men can earn ₹3200 in 8 days, what can 6 men earn in 10 days?",
+  "options": [
+   "₹6000",
+   "₹5000",
+   "₹4800",
+   "₹7200"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "Two numbers are in ratio 3:7 and their sum is 210. Find the larger number.",
+  "options": [
+   "147",
+   "63",
+   "140",
+   "150"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "If 15 kg of sugar cost ₹375, what do 20 kg cost?",
+  "options": [
+   "₹500",
+   "₹450",
+   "₹400",
+   "₹550"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "A bag has coins in ratio 2:3:5 (1p, 5p, 10p). Total = 1040 coins. Find 10p coins.",
+  "options": [
+   "520",
+   "312",
+   "208",
+   "400"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "hard",
+  "question": "Ratio of ages of father to son is 4:1. After 20 years it will be 2:1. Find current ages.",
+  "options": [
+   "40 & 10",
+   "30 & 8",
+   "36 & 9",
+   "44 & 11"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "hard",
+  "question": "Milk to water ratio in a mixture is 5:3. If 4 litres of water is added, ratio becomes 5:4. Find original quantity.",
+  "options": [
+   "40 litres",
+   "32 litres",
+   "20 litres",
+   "36 litres"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "A:B:C = 2:3:5. If A's share in ₹2000 is what?",
+  "options": [
+   "₹400",
+   "₹600",
+   "₹1000",
+   "₹800"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "hard",
+  "question": "If x:y = 5:3, find (4x + 3y):(4x - 3y)",
+  "options": [
+   "29:11",
+   "11:29",
+   "20:11",
+   "23:11"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "Three partners invest ₹5000, ₹6000, and ₹9000. They earn ₹4000 profit. What is the third partner's share?",
+  "options": [
+   "₹1800",
+   "₹1000",
+   "₹1200",
+   "₹2000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "If 7 men and 5 women work in same ratio and man earns ₹210/day, total wage is ₹2100. Woman earns?",
+  "options": [
+   "₹150",
+   "₹175",
+   "₹100",
+   "₹200"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "hard",
+  "question": "Gold and silver in ratio 7:2. If 7g gold and 2g silver are removed, ratio becomes 3:1. Find original gold.",
+  "options": [
+   "77g",
+   "49g",
+   "63g",
+   "70g"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "Mean proportion of 4 and 9 is?",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "36"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "The third proportional to 12 and 18 is?",
+  "options": [
+   "27",
+   "24",
+   "36",
+   "30"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "Divide ₹1200 in ratio 1:2:3 among A, B, C. B's share is?",
+  "options": [
+   "₹400",
+   "₹200",
+   "₹600",
+   "₹300"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "Average of 5 numbers is 30. If a 6th number is added and average becomes 28, what is the 6th number?",
+  "options": [
+   "18",
+   "20",
+   "16",
+   "22"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "medium",
+  "question": "Average marks of 40 students is 60. If top 5 have average 80, what is average of remaining 35?",
+  "options": [
+   "57.14",
+   "55",
+   "58",
+   "56"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "Find the average of first 50 natural numbers.",
+  "options": [
+   "25.5",
+   "25",
+   "26",
+   "24.5"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "medium",
+  "question": "In a class, average weight is 60 kg. When a new student of 90 kg joins, average becomes 62 kg. How many students were there originally?",
+  "options": [
+   "14",
+   "12",
+   "16",
+   "10"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "A shopkeeper mixes 20 kg of rice at ₹40/kg with 30 kg at ₹50/kg. Cost per kg of mixture is?",
+  "options": [
+   "₹46",
+   "₹45",
+   "₹44",
+   "₹48"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "medium",
+  "question": "In what proportion should tea at ₹75/kg be mixed with tea at ₹100/kg to get a mixture worth ₹90/kg?",
+  "options": [
+   "2:3",
+   "3:2",
+   "1:2",
+   "2:1"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "The average of 10 numbers is 15. If each number is multiplied by 2, the new average is?",
+  "options": [
+   "30",
+   "15",
+   "25",
+   "20"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "Average of x, y, z is 18. Average of x, y is 16. Find z.",
+  "options": [
+   "22",
+   "20",
+   "24",
+   "18"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "hard",
+  "question": "A vessel has 60 litres milk. 20 litres taken out and replaced with water. Repeated 3 times. Milk left?",
+  "options": [
+   "26.67 L",
+   "27 L",
+   "30 L",
+   "25 L"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "Average income of A, B, C is ₹12000. Average of A, B is ₹10000. C's income is?",
+  "options": [
+   "₹16000",
+   "₹14000",
+   "₹18000",
+   "₹12000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "medium",
+  "question": "Alloy A has 60% gold and alloy B has 30% gold. In what ratio should they be mixed to get 45% gold alloy?",
+  "options": [
+   "1:1",
+   "2:1",
+   "1:2",
+   "3:2"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "Average of 9 observations is 45. If 10th observation is 56, new average is?",
+  "options": [
+   "46.1",
+   "45.5",
+   "46.5",
+   "47"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "hard",
+  "question": "A container has 100 L of mixture (40% milk). How much mixture to replace with milk to make it 60% milk?",
+  "options": [
+   "50 L",
+   "40 L",
+   "33.33 L",
+   "25 L"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "medium",
+  "question": "Average of 6 consecutive even numbers is 15. Find smallest.",
+  "options": [
+   "10",
+   "12",
+   "8",
+   "14"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "medium",
+  "question": "Find weighted average: 10 students score 80 and 20 students score 70.",
+  "options": [
+   "73.33",
+   "75",
+   "72",
+   "74"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "easy",
+  "question": "How many ways can 4 students sit in a row?",
+  "options": [
+   "24",
+   "12",
+   "16",
+   "32"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "easy",
+  "question": "In how many ways can a committee of 3 be selected from 8 people?",
+  "options": [
+   "56",
+   "48",
+   "336",
+   "24"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "easy",
+  "question": "How many 3-digit numbers can be formed from 1,2,3,4,5 without repetition?",
+  "options": [
+   "60",
+   "120",
+   "125",
+   "24"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "In how many ways can letters of \"PROGRAM\" be arranged?",
+  "options": [
+   "5040",
+   "2520",
+   "1260",
+   "10080"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "A team of 11 is to be selected from 15 players. How many ways?",
+  "options": [
+   "1365",
+   "3003",
+   "1001",
+   "5005"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "How many ways can 5 persons sit around a circular table?",
+  "options": [
+   "24",
+   "120",
+   "60",
+   "48"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "Number of ways to choose 2 boys and 3 girls from 4 boys and 5 girls?",
+  "options": [
+   "60",
+   "120",
+   "30",
+   "180"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "How many 4-letter words can be formed from LOGIC (letters not repeating)?",
+  "options": [
+   "120",
+   "60",
+   "24",
+   "240"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "hard",
+  "question": "In how many ways can 2 red, 3 blue, 4 green balls be arranged in a row?",
+  "options": [
+   "1260",
+   "5040",
+   "2520",
+   "840"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "A die is thrown twice. What is probability of getting sum = 9?",
+  "options": [
+   "1/9",
+   "1/6",
+   "4/36",
+   "1/12"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "hard",
+  "question": "In how many ways can 8 books be arranged on a shelf if 3 specific books must be together?",
+  "options": [
+   "4320",
+   "720",
+   "2160",
+   "8640"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "How many words can be formed from BANANA?",
+  "options": [
+   "60",
+   "120",
+   "180",
+   "30"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "hard",
+  "question": "In how many ways can 5 red and 4 blue beads be arranged in a necklace?",
+  "options": [
+   "2016",
+   "1008",
+   "504",
+   "4032"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "A bag has 4 white and 6 black balls. Probability of drawing 2 white balls?",
+  "options": [
+   "2/15",
+   "1/15",
+   "4/15",
+   "8/45"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "hard",
+  "question": "How many 4-digit even numbers can be formed from digits 1-9 without repetition?",
+  "options": [
+   "1344",
+   "1200",
+   "1400",
+   "1500"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?",
+  "options": [
+   "Granddaughter",
+   "Daughter",
+   "Grand-granddaughter",
+   "Niece"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "If CLOUD is BDMVB in a code, what is RAIN?",
+  "options": [
+   "PBGL",
+   "ODGL",
+   "PBGM",
+   "QCHL"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "hard",
+  "question": "Pointing to a woman, a man says \"She is the daughter of the only child of my father.\" How is he related to her?",
+  "options": [
+   "Father",
+   "Uncle",
+   "Brother",
+   "Grandfather"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "hard",
+  "question": "All A are B. No B is C. Some C are D. Which conclusion follows? (1) No A is C (2) Some D are not B",
+  "options": [
+   "Both 1 and 2",
+   "Only 1",
+   "Only 2",
+   "Neither"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "You are facing North-East. Turn 90° clockwise, then 180° anti-clockwise. Which direction are you facing?",
+  "options": [
+   "South-East",
+   "South-West",
+   "North-West",
+   "North-East"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "A man starts walking North, turns right, then turns right again, then turns left. Which direction is he facing?",
+  "options": [
+   "East",
+   "West",
+   "South",
+   "North"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "If \"HAND\" is coded as \"SZMW\", how is \"GLOW\" coded?",
+  "options": [
+   "TILD",
+   "TLOV",
+   "TILW",
+   "TILD"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "hard",
+  "question": "A clock shows 3:15. What is the angle between the minute and hour hands?",
+  "options": [
+   "7.5°",
+   "0°",
+   "15°",
+   "30°"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "In a row of 40 students, Ravi is 11th from the left. Priya is 20th from the right. How many students are between them?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "8"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "easy",
+  "question": "Complete the analogy: Doctor : Hospital :: Teacher : ___",
+  "options": [
+   "School",
+   "Library",
+   "Book",
+   "Student"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "If 1st Jan 2023 is Sunday, what day is 1st April 2023?",
+  "options": [
+   "Saturday",
+   "Sunday",
+   "Monday",
+   "Friday"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "easy",
+  "question": "In a queue, A is 16th from the front and 16th from the back. How many are in the queue?",
+  "options": [
+   "31",
+   "32",
+   "33",
+   "30"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "If TREE is coded as UQFF, then PLANT is coded as?",
+  "options": [
+   "QMBOU",
+   "QMBPU",
+   "RNCOU",
+   "QNCOU"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "easy",
+  "question": "All flowers are beautiful. All beautiful things are expensive. Are all flowers expensive?",
+  "options": [
+   "Yes",
+   "No",
+   "Cannot determine",
+   "Only some"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "hard",
+  "question": "A cube is painted red on all faces and cut into 27 equal smaller cubes. How many have exactly 2 red faces?",
+  "options": [
+   "12",
+   "8",
+   "6",
+   "24"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "easy",
+  "question": "Find the odd one out: Mercury, Venus, Earth, Moon, Mars",
+  "options": [
+   "Moon",
+   "Mercury",
+   "Mars",
+   "Venus"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "hard",
+  "question": "If TODAY is VRGCA, what is TOMORROW?",
+  "options": [
+   "VRPRRQZ",
+   "VWPRQRZ",
+   "VRPRQRZ",
+   "UQPRQRZ"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "easy",
+  "question": "Suresh is taller than Ravi. Ravi is taller than Mohan. Mohan is taller than Arun. Who is tallest?",
+  "options": [
+   "Suresh",
+   "Ravi",
+   "Mohan",
+   "Arun"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "A number when divided by 6 leaves remainder 3. What is the remainder when divided by 3?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "hard",
+  "question": "Statement: All pens are pencils. Some pencils are erasers. Conclusion: Some pens are erasers.",
+  "options": [
+   "Definitely false",
+   "Definitely true",
+   "Possibly true",
+   "None"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "A bar chart shows sales of 100, 150, 120, 200, 180 for Jan-May. What is the average monthly sales?",
+  "options": [
+   "150",
+   "130",
+   "170",
+   "140"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "In a pie chart, 30% is for food, 25% transport, 20% rent, 15% entertainment, 10% savings. If income is ₹40,000, how much goes to food?",
+  "options": [
+   "₹12,000",
+   "₹10,000",
+   "₹8,000",
+   "₹6,000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "From a table: Year 2020 profit=20L, 2021=25L, 2022=30L, 2023=35L. What is % increase from 2020 to 2023?",
+  "options": [
+   "75%",
+   "50%",
+   "100%",
+   "65%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "A line graph shows enrollment: 2018=500, 2019=600, 2020=550, 2021=700. What is the ratio of 2021 to 2018?",
+  "options": [
+   "7:5",
+   "6:5",
+   "5:7",
+   "4:5"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "From a table, Company A revenue: Q1=100, Q2=120, Q3=110, Q4=130 crore. What is total annual revenue?",
+  "options": [
+   "460 crore",
+   "440 crore",
+   "420 crore",
+   "480 crore"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "medium",
+  "question": "Pie chart: Product A = 120°, B = 90°, C = 60°, D = 90°. What fraction of total does B represent?",
+  "options": [
+   "1/4",
+   "1/3",
+   "1/6",
+   "1/8"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "A table shows: Boys 300, Girls 200 in 2020; Boys 350, Girls 250 in 2021. What is % increase in girls?",
+  "options": [
+   "25%",
+   "20%",
+   "30%",
+   "15%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "medium",
+  "question": "Sales data: Jan 200, Feb 250, Mar 300. If Apr must maintain 20% growth over Mar, target is?",
+  "options": [
+   "360",
+   "300",
+   "320",
+   "340"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "medium",
+  "question": "From a bar chart: Group A=30, B=40, C=50, D=20, E=60. What % does E form of total?",
+  "options": [
+   "30%",
+   "25%",
+   "20%",
+   "35%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "Table: City A pop 10L, B=15L, C=8L, D=12L. If City B grows 10%, new population is?",
+  "options": [
+   "16.5 L",
+   "16 L",
+   "17 L",
+   "15.5 L"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "Graph shows production cost ₹80/unit, selling price ₹120/unit. If 500 units sold, profit is?",
+  "options": [
+   "₹20,000",
+   "₹15,000",
+   "₹25,000",
+   "₹10,000"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "medium",
+  "question": "A table shows runs scored per over: 4, 6, 3, 8, 5, 7, 6, 4, 9, 8. Average runs per over?",
+  "options": [
+   "6",
+   "5.5",
+   "6.5",
+   "7"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "medium",
+  "question": "Exports in 2020: ₹200 crore; 2021: ₹260 crore. Imports 2020: ₹180; 2021: ₹220. Trade balance improved by?",
+  "options": [
+   "₹20 crore",
+   "₹40 crore",
+   "₹60 crore",
+   "₹10 crore"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "easy",
+  "question": "A table shows error rate: Team A 5%, B 3%, C 7%, D 2%. If total work is 10000 units, which team makes most errors?",
+  "options": [
+   "Team C",
+   "Team A",
+   "Team B",
+   "Team D"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Data Interpretation",
+  "difficulty": "hard",
+  "question": "Revenue grew from ₹500 crore (2019) to ₹800 crore (2023) in 4 years. What is CAGR approximately?",
+  "options": [
+   "12.47%",
+   "15%",
+   "10%",
+   "8%"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "What is the time complexity of accessing an element by index in an array?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "Which sorting algorithm has worst-case O(n²) but best-case O(n)?",
+  "options": [
+   "Insertion Sort",
+   "Merge Sort",
+   "Quick Sort",
+   "Heap Sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "What is the output of reversing array [1,2,3,4,5]?",
+  "options": [
+   "[5,4,3,2,1]",
+   "[1,2,3,4,5]",
+   "[5,4,3,2,1,0]",
+   "[2,4,1,3,5]"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "Which data structure is used for BFS traversal?",
+  "options": [
+   "Queue",
+   "Stack",
+   "Heap",
+   "Tree"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "What is the time complexity of merging two sorted arrays of size n?",
+  "options": [
+   "O(n)",
+   "O(n log n)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "For array [5,3,1,4,2], after one pass of bubble sort (ascending), the array is?",
+  "options": [
+   "[3,1,4,2,5]",
+   "[1,2,3,4,5]",
+   "[3,5,1,4,2]",
+   "[1,3,5,4,2]"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "What is the maximum number of elements that can be stored in an array declared as int arr[5][4]?",
+  "options": [
+   "20",
+   "9",
+   "25",
+   "16"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Finding the second largest element in an unsorted array of n elements takes at best?",
+  "options": [
+   "O(n)",
+   "O(n log n)",
+   "O(n²)",
+   "O(1)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "A circular array of size n uses modulo to wrap around. The next index after (n-1) is?",
+  "options": [
+   "0",
+   "n",
+   "n-1",
+   "1"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Two sum problem: find pair summing to target in O(n) uses which data structure?",
+  "options": [
+   "Hash Map",
+   "Stack",
+   "Queue",
+   "Linked List"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "In-place array reversal requires additional space of?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Kadane's algorithm is used to solve which array problem?",
+  "options": [
+   "Maximum Subarray Sum",
+   "Sorted Search",
+   "Two Sum",
+   "Rotation Detection"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "hard",
+  "question": "A sorted and rotated array is searched in O(log n) using?",
+  "options": [
+   "Modified Binary Search",
+   "Linear Search",
+   "Jump Search",
+   "Exponential Search"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "What is the space complexity of storing a sparse matrix as a 2D array of size n×n?",
+  "options": [
+   "O(n²)",
+   "O(n)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Prefix sum array is built in O(n) and used to answer range sum queries in?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "hard",
+  "question": "Which algorithm finds majority element (>n/2) in O(n) time and O(1) space?",
+  "options": [
+   "Boyer-Moore Voting",
+   "Quickselect",
+   "Bitwise XOR",
+   "Merge Count"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Dutch National Flag algorithm sorts an array containing how many distinct values?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "any"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "What is the index of last element in a 1D array of 10 elements (0-indexed)?",
+  "options": [
+   "9",
+   "10",
+   "8",
+   "11"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Floyd's cycle detection algorithm uses how many pointers?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "Given array [1, 0, -1, 3, -2], counting the number of positive elements takes?",
+  "options": [
+   "O(n)",
+   "O(1)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "Which operation on a sorted array can be done in O(log n)?",
+  "options": [
+   "Search",
+   "Insertion",
+   "Deletion",
+   "All of the above"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "In row-major order, element [i][j] of m×n matrix is stored at position?",
+  "options": [
+   "i*n + j",
+   "i*m + j",
+   "j*m + i",
+   "j*n + i"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Rearranging array so even elements come before odd elements in O(n) is done with?",
+  "options": [
+   "Two-pointer technique",
+   "Quicksort",
+   "Heapsort",
+   "Merge sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "What does array slicing [2:5] return in Python for [0,1,2,3,4,5,6]?",
+  "options": [
+   "[2,3,4]",
+   "[2,3,4,5]",
+   "[3,4,5]",
+   "[2,4]"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "The sliding window technique is most useful for?",
+  "options": [
+   "Finding max sum subarray of size k",
+   "Binary search",
+   "Topological sort",
+   "Finding LCA"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "hard",
+  "question": "What is the time complexity of counting inversions in an array using merge sort?",
+  "options": [
+   "O(n log n)",
+   "O(n)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "hard",
+  "question": "Trapping rainwater problem is solved optimally in?",
+  "options": [
+   "O(n) time, O(1) space",
+   "O(n²) time",
+   "O(n log n)",
+   "O(n) time, O(n) space only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "In a sorted array, number of unique elements can be found by removing duplicates in?",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(log n)",
+   "O(1)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "Which approach solves the \"buy and sell stock\" problem to maximize profit in O(n)?",
+  "options": [
+   "Track min price so far",
+   "Brute force all pairs",
+   "Sort the array",
+   "Dynamic programming O(n²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "hard",
+  "question": "Longest increasing subsequence of [10,9,2,5,3,7,101,18] has length?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "What is the height of a complete binary tree with n nodes?",
+  "options": [
+   "floor(log₂n)",
+   "n",
+   "n/2",
+   "log₂n + 1"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "In a Binary Search Tree, in-order traversal gives?",
+  "options": [
+   "Sorted ascending output",
+   "Sorted descending output",
+   "Level order",
+   "Random order"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "DFS on a graph uses which data structure internally?",
+  "options": [
+   "Stack",
+   "Queue",
+   "Priority Queue",
+   "Deque"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Dijkstra's algorithm finds the shortest path in a graph with?",
+  "options": [
+   "Non-negative weights",
+   "Negative weights only",
+   "Any weights",
+   "Unweighted graphs only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "A tree with n nodes has exactly how many edges?",
+  "options": [
+   "n-1",
+   "n",
+   "n+1",
+   "n/2"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "Which traversal visits root, then left subtree, then right subtree?",
+  "options": [
+   "Pre-order",
+   "In-order",
+   "Post-order",
+   "Level-order"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Minimum spanning tree of a graph is found using which algorithm?",
+  "options": [
+   "Kruskal's or Prim's",
+   "Dijkstra's",
+   "Bellman-Ford",
+   "Floyd-Warshall"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Cycle detection in an undirected graph can be done using?",
+  "options": [
+   "Union-Find (Disjoint Set)",
+   "Dijkstra's",
+   "Topological Sort",
+   "DFS count"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "A balanced BST with n nodes has search complexity?",
+  "options": [
+   "O(log n)",
+   "O(n)",
+   "O(1)",
+   "O(n log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "AVL trees maintain balance by ensuring height difference between left and right subtrees is?",
+  "options": [
+   "At most 1",
+   "Exactly 0",
+   "At most 2",
+   "At most 3"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "In a max-heap, the root always contains?",
+  "options": [
+   "Maximum element",
+   "Minimum element",
+   "Median element",
+   "Second largest"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Topological sort can only be applied to?",
+  "options": [
+   "Directed Acyclic Graphs (DAG)",
+   "Undirected graphs",
+   "Weighted graphs",
+   "Complete graphs"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Time complexity of BFS on a graph with V vertices and E edges is?",
+  "options": [
+   "O(V + E)",
+   "O(V)",
+   "O(E log V)",
+   "O(V²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Bellman-Ford algorithm handles?",
+  "options": [
+   "Negative weight edges",
+   "Only positive weights",
+   "Only unweighted graphs",
+   "Graphs with cycles only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "Number of leaf nodes in a full binary tree with n internal nodes is?",
+  "options": [
+   "n+1",
+   "n",
+   "n-1",
+   "2n"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "Red-Black tree is self-balancing. Its worst-case height is at most?",
+  "options": [
+   "2 log₂(n+1)",
+   "log₂n",
+   "n",
+   "n/2"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Floyd-Warshall algorithm finds?",
+  "options": [
+   "All-pairs shortest paths",
+   "Single source shortest path",
+   "MST",
+   "Euler path"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "A graph is bipartite if and only if it has no?",
+  "options": [
+   "Odd-length cycle",
+   "Even-length cycle",
+   "Negative cycle",
+   "Self-loop"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Lowest Common Ancestor (LCA) of two nodes in a BST can be found in?",
+  "options": [
+   "O(h) where h is height",
+   "O(n)",
+   "O(1)",
+   "O(n²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Trie data structure is commonly used for?",
+  "options": [
+   "Prefix search in strings",
+   "Shortest path",
+   "Heap operations",
+   "Sorting numbers"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "Which graph algorithm detects strongly connected components?",
+  "options": [
+   "Kosaraju's / Tarjan's",
+   "Kruskal's",
+   "Prim's",
+   "Dijkstra's"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "Serialize and deserialize a binary tree requires?",
+  "options": [
+   "Pre-order traversal with null markers",
+   "In-order only",
+   "Post-order only",
+   "Level-order only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "In segment tree, each query and update takes?",
+  "options": [
+   "O(log n)",
+   "O(n)",
+   "O(1)",
+   "O(n log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Number of edges in a complete graph with n vertices is?",
+  "options": [
+   "n(n-1)/2",
+   "n²",
+   "n-1",
+   "n(n+1)/2"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "A B-tree of order m has at most how many children per node?",
+  "options": [
+   "m",
+   "m-1",
+   "m+1",
+   "2m"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "easy",
+  "question": "What is the best-case time complexity of Quick Sort?",
+  "options": [
+   "O(n log n)",
+   "O(n²)",
+   "O(n)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "easy",
+  "question": "Which sorting algorithm is stable and runs in O(n log n) worst case?",
+  "options": [
+   "Merge Sort",
+   "Quick Sort",
+   "Heap Sort",
+   "Shell Sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "easy",
+  "question": "Binary search requires the array to be?",
+  "options": [
+   "Sorted",
+   "Unsorted",
+   "Partially sorted",
+   "Unique elements only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Counting Sort works in O(n+k) where k is?",
+  "options": [
+   "Range of input values",
+   "Number of elements",
+   "Number of comparisons",
+   "Stack depth"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Which sort is most efficient for nearly-sorted arrays?",
+  "options": [
+   "Insertion Sort",
+   "Quick Sort",
+   "Merge Sort",
+   "Radix Sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Heap Sort builds a heap in O(n) then extracts elements in?",
+  "options": [
+   "O(n log n)",
+   "O(n)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Interpolation Search works better than binary search when data is?",
+  "options": [
+   "Uniformly distributed",
+   "Skewed",
+   "Partially sorted",
+   "Random"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Radix Sort is a non-comparison sort with time complexity?",
+  "options": [
+   "O(d*(n+k))",
+   "O(n log n)",
+   "O(n²)",
+   "O(n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "easy",
+  "question": "What is the worst-case comparisons in binary search for n elements?",
+  "options": [
+   "floor(log₂n) + 1",
+   "n",
+   "n/2",
+   "n²"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Bucket Sort works well when input is?",
+  "options": [
+   "Uniformly distributed over a range",
+   "Sorted",
+   "In reverse order",
+   "Random integers only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Shell Sort is an extension of which algorithm?",
+  "options": [
+   "Insertion Sort",
+   "Bubble Sort",
+   "Selection Sort",
+   "Merge Sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Quickselect algorithm finds the kth smallest element in?",
+  "options": [
+   "O(n) average",
+   "O(n log n)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Stable sort maintains the relative order of equal elements. Which of these is NOT stable?",
+  "options": [
+   "Heap Sort",
+   "Merge Sort",
+   "Insertion Sort",
+   "Bubble Sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "easy",
+  "question": "External sorting is used when?",
+  "options": [
+   "Data doesn't fit in RAM",
+   "Data is sorted",
+   "Fast sorting needed",
+   "Small datasets"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Timsort (used in Python) combines which two algorithms?",
+  "options": [
+   "Merge Sort + Insertion Sort",
+   "Quick Sort + Bubble Sort",
+   "Heap Sort + Merge Sort",
+   "Counting + Radix Sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Jump Search divides the array into blocks of size?",
+  "options": [
+   "√n",
+   "n/2",
+   "log n",
+   "n/3"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "In Quick Sort, choosing a bad pivot leads to worst case. An example of bad pivot is?",
+  "options": [
+   "Smallest or largest element always",
+   "Middle element",
+   "Random element",
+   "Median element"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Merge Sort on linked list is preferred over Quick Sort because?",
+  "options": [
+   "No random access needed",
+   "It's faster",
+   "Less space used",
+   "Easier to implement"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Ternary search works on monotonically increasing/decreasing arrays and is of complexity?",
+  "options": [
+   "O(log₃n)",
+   "O(log₂n)",
+   "O(n)",
+   "O(n log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "easy",
+  "question": "Average case time complexity of Quick Sort is?",
+  "options": [
+   "O(n log n)",
+   "O(n²)",
+   "O(n)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Finding a peak element in an array can be done in O(log n) using?",
+  "options": [
+   "Modified Binary Search",
+   "Linear Scan",
+   "Merge Sort",
+   "Two-pointer"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Which search is used in spell checkers (finds words within edit distance)?",
+  "options": [
+   "BK-tree search",
+   "Binary search",
+   "Linear search",
+   "Hash search"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Cycle sort minimizes the number of?",
+  "options": [
+   "Write operations",
+   "Comparisons",
+   "Swaps",
+   "Iterations"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "hard",
+  "question": "Fibonacci search reduces the search space using?",
+  "options": [
+   "Fibonacci numbers as indices",
+   "Golden ratio",
+   "Modular arithmetic",
+   "Binary splits"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "For sorting 1 million integers between 0-999, the most efficient algorithm is?",
+  "options": [
+   "Counting Sort",
+   "Merge Sort",
+   "Quick Sort",
+   "Heap Sort"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "The 0/1 Knapsack problem has time complexity?",
+  "options": [
+   "O(n*W)",
+   "O(n²)",
+   "O(n log n)",
+   "O(2ⁿ) only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "easy",
+  "question": "Fibonacci sequence computed using memoization has time complexity?",
+  "options": [
+   "O(n)",
+   "O(2ⁿ)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Longest Common Subsequence of two strings of length m and n takes?",
+  "options": [
+   "O(m*n)",
+   "O(m+n)",
+   "O(m²)",
+   "O(n log m)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Edit distance (Levenshtein distance) problem has how many subproblems?",
+  "options": [
+   "O(m*n)",
+   "O(m+n)",
+   "O(m²+n²)",
+   "O(min(m,n))"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Matrix Chain Multiplication (MCM) uses DP with time complexity?",
+  "options": [
+   "O(n³)",
+   "O(n²)",
+   "O(n)",
+   "O(n⁴)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "The coin change problem (minimum coins) is best solved by?",
+  "options": [
+   "Bottom-up DP",
+   "Greedy always",
+   "BFS",
+   "DFS backtracking"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Longest Palindromic Subsequence of string \"BBABCBCAB\" has length?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "8"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "easy",
+  "question": "DP problem requires two properties: overlapping subproblems and?",
+  "options": [
+   "Optimal substructure",
+   "Greedy choice",
+   "Divide and conquer",
+   "Memoization"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Egg dropping problem with n eggs and k floors has DP complexity?",
+  "options": [
+   "O(n*k²)",
+   "O(n*k)",
+   "O(n²*k)",
+   "O(k!)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Rod cutting problem: rod of length n with price list. Max revenue is found in?",
+  "options": [
+   "O(n²)",
+   "O(n)",
+   "O(n³)",
+   "O(n log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Catalan numbers (used in balanced parentheses, BST counting) follow what recurrence?",
+  "options": [
+   "C(n) = sum of C(i)*C(n-i-1)",
+   "C(n) = C(n-1) + C(n-2)",
+   "C(n) = 2*C(n-1)",
+   "C(n) = C(n/2)²"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Maximum profit from stock prices, allowed to buy/sell multiple times is solved in?",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(n log n)",
+   "O(2ⁿ)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Subset sum problem checks if any subset sums to target. Its complexity is?",
+  "options": [
+   "O(n*target)",
+   "O(n²)",
+   "O(2ⁿ) only",
+   "O(n log target)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Interleaving Strings problem checks if S3 is an interleaving of S1 and S2 in?",
+  "options": [
+   "O(m*n)",
+   "O(m+n)",
+   "O(m²+n²)",
+   "O(m*n²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Palindrome Partitioning (min cuts) has DP complexity?",
+  "options": [
+   "O(n²)",
+   "O(n)",
+   "O(n³)",
+   "O(n log n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "easy",
+  "question": "Number of ways to climb n stairs (1 or 2 at a time) is given by?",
+  "options": [
+   "Fibonacci(n+1)",
+   "n!",
+   "2ⁿ",
+   "n²"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Optimal BST problem has time complexity?",
+  "options": [
+   "O(n³)",
+   "O(n²)",
+   "O(n log n)",
+   "O(n)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Word break problem (check if string can be segmented using dictionary) uses?",
+  "options": [
+   "DP + Hashing",
+   "Greedy",
+   "Pure recursion only",
+   "Sorting"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "easy",
+  "question": "Minimum path sum in a grid from top-left to bottom-right uses DP with complexity?",
+  "options": [
+   "O(m*n)",
+   "O(m+n)",
+   "O(m²)",
+   "O(n log m)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "hard",
+  "question": "Weighted Job Scheduling problem (max profit non-overlapping jobs) uses?",
+  "options": [
+   "DP + Binary Search",
+   "Greedy only",
+   "BFS",
+   "Pure DP only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "Which OOP concept wraps data and methods into a single unit?",
+  "options": [
+   "Encapsulation",
+   "Inheritance",
+   "Polymorphism",
+   "Abstraction"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "Method overriding is an example of?",
+  "options": [
+   "Runtime polymorphism",
+   "Compile-time polymorphism",
+   "Encapsulation",
+   "Abstraction"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "Which keyword prevents a class from being inherited in Java?",
+  "options": [
+   "final",
+   "static",
+   "abstract",
+   "private"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "In Python, which method is called when an object is created?",
+  "options": [
+   "__init__",
+   "__new__",
+   "__create__",
+   "__start__"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Which design pattern ensures only one instance of a class exists?",
+  "options": [
+   "Singleton",
+   "Factory",
+   "Observer",
+   "Decorator"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Abstract class vs Interface: in Java, an interface can have?",
+  "options": [
+   "Multiple inheritance",
+   "Concrete methods only",
+   "Instance variables",
+   "Constructors"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Liskov Substitution Principle states?",
+  "options": [
+   "Subclass should be substitutable for its superclass",
+   "Classes should be open for modification",
+   "Functions depend on concrete implementations",
+   "One class one responsibility"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "Method overloading is resolved at?",
+  "options": [
+   "Compile time",
+   "Runtime",
+   "Link time",
+   "Load time"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "In C++, virtual functions enable?",
+  "options": [
+   "Dynamic dispatch",
+   "Static binding",
+   "Multiple inheritance only",
+   "Memory sharing"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "Which access modifier makes a member accessible within the same class only?",
+  "options": [
+   "private",
+   "public",
+   "protected",
+   "default"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Observer design pattern is used for?",
+  "options": [
+   "Event handling / publish-subscribe",
+   "Object creation",
+   "Structural composition",
+   "Algorithm selection"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Composition over Inheritance principle recommends?",
+  "options": [
+   "Using \"has-a\" over \"is-a\" relationship",
+   "Always using inheritance",
+   "Avoiding objects",
+   "Using static methods"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Which of SOLID principles states a class should have only one reason to change?",
+  "options": [
+   "Single Responsibility",
+   "Open/Closed",
+   "Dependency Inversion",
+   "Interface Segregation"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "hard",
+  "question": "Diamond problem in multiple inheritance is resolved in Python using?",
+  "options": [
+   "MRO (C3 linearization)",
+   "Interfaces only",
+   "Abstract classes",
+   "Virtual functions"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "A deep copy duplicates?",
+  "options": [
+   "The object and all objects it references",
+   "Only the reference",
+   "Only primitive fields",
+   "Only the class structure"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Factory Method pattern defers object creation to?",
+  "options": [
+   "Subclasses",
+   "The calling client",
+   "A static method",
+   "A configuration file"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "In Java, String is?",
+  "options": [
+   "Immutable",
+   "Mutable",
+   "Abstract",
+   "Final class without immutability"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Duck typing is a concept in?",
+  "options": [
+   "Dynamically typed languages",
+   "Statically typed languages only",
+   "Compiled languages",
+   "SQL databases"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "Which OOP principle hides implementation complexity from the user?",
+  "options": [
+   "Abstraction",
+   "Encapsulation",
+   "Polymorphism",
+   "Inheritance"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "In Python, @classmethod receives which parameter as first argument?",
+  "options": [
+   "cls (class itself)",
+   "self (instance)",
+   "None",
+   "super()"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Strategy design pattern allows?",
+  "options": [
+   "Swapping algorithms at runtime",
+   "Creating families of objects",
+   "Adding responsibilities dynamically",
+   "Controlling object access"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "hard",
+  "question": "Covariance in Java allows a method in subclass to have a?",
+  "options": [
+   "More specific return type",
+   "More general return type",
+   "Different parameter types",
+   "Same return type only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "hard",
+  "question": "GRASP pattern \"High Cohesion\" means?",
+  "options": [
+   "A class has clearly related responsibilities",
+   "Classes are loosely connected",
+   "All methods are static",
+   "Few dependencies between classes"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "hard",
+  "question": "In Python, __slots__ is used to?",
+  "options": [
+   "Restrict instance attributes and save memory",
+   "Enable multiple inheritance",
+   "Create abstract methods",
+   "Override operators"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Template Method pattern defines the skeleton of an algorithm, deferring some steps to?",
+  "options": [
+   "Subclasses",
+   "Interfaces",
+   "External configuration",
+   "The client"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which SQL command retrieves data from a table?",
+  "options": [
+   "SELECT",
+   "GET",
+   "FETCH",
+   "READ"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which clause filters rows after aggregation?",
+  "options": [
+   "HAVING",
+   "WHERE",
+   "GROUP BY",
+   "ORDER BY"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "Which JOIN returns all rows from both tables, matching where possible?",
+  "options": [
+   "FULL OUTER JOIN",
+   "INNER JOIN",
+   "LEFT JOIN",
+   "CROSS JOIN"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Normalization removes?",
+  "options": [
+   "Data redundancy and anomalies",
+   "Indexes",
+   "Foreign keys",
+   "Stored procedures"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "ACID stands for?",
+  "options": [
+   "Atomicity, Consistency, Isolation, Durability",
+   "Access, Control, Index, Data",
+   "Atomic, Consistent, Incremental, Durable",
+   "Auto, Commit, Isolate, Define"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which SQL command creates a virtual table based on a query?",
+  "options": [
+   "CREATE VIEW",
+   "CREATE TABLE",
+   "CREATE INDEX",
+   "CREATE SCHEMA"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "A primary key constraint enforces?",
+  "options": [
+   "Uniqueness + Not Null",
+   "Uniqueness only",
+   "Not Null only",
+   "Foreign reference"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which SQL function returns the number of rows in a group?",
+  "options": [
+   "COUNT()",
+   "SUM()",
+   "AVG()",
+   "MAX()"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "What does a clustered index do?",
+  "options": [
+   "Physically orders the table data by the index key",
+   "Creates a separate sorted structure",
+   "Applies to multiple columns only",
+   "Only works on primary keys"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "Window functions like ROW_NUMBER() use which clause?",
+  "options": [
+   "OVER(PARTITION BY)",
+   "GROUP BY",
+   "HAVING",
+   "WHERE"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "hard",
+  "question": "Which isolation level prevents dirty reads but allows non-repeatable reads?",
+  "options": [
+   "READ COMMITTED",
+   "READ UNCOMMITTED",
+   "REPEATABLE READ",
+   "SERIALIZABLE"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "Deadlock in a database occurs when?",
+  "options": [
+   "Two transactions wait for each other's locks",
+   "A transaction runs too long",
+   "Index gets corrupted",
+   "Too many connections open"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which command permanently removes a table and its structure?",
+  "options": [
+   "DROP TABLE",
+   "DELETE FROM",
+   "TRUNCATE TABLE",
+   "REMOVE TABLE"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "Difference between DELETE and TRUNCATE?",
+  "options": [
+   "DELETE is DML (logged), TRUNCATE is DDL (faster)",
+   "Both are identical",
+   "TRUNCATE allows WHERE clause",
+   "DELETE cannot be rolled back"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "hard",
+  "question": "3NF (Third Normal Form) requires?",
+  "options": [
+   "No transitive dependencies",
+   "No partial dependencies only",
+   "No multi-valued dependencies",
+   "All keys to be composite"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "hard",
+  "question": "B+ trees are used in database indexes because?",
+  "options": [
+   "All data in leaf nodes, good range queries",
+   "Faster than hash indexes always",
+   "Less storage than B-trees",
+   "Support only equality searches"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "EXPLAIN statement in SQL is used for?",
+  "options": [
+   "Analyzing query execution plan",
+   "Documenting a stored procedure",
+   "Creating a new user",
+   "Checking database version"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which statement is used to modify an existing table structure?",
+  "options": [
+   "ALTER TABLE",
+   "MODIFY TABLE",
+   "UPDATE TABLE",
+   "CHANGE TABLE"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "hard",
+  "question": "CAP theorem states a distributed system can guarantee at most?",
+  "options": [
+   "2 of Consistency, Availability, Partition tolerance",
+   "All 3 properties simultaneously",
+   "Only consistency always",
+   "Only availability and partition"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "Which aggregate function ignores NULL values?",
+  "options": [
+   "All aggregate functions (SUM, AVG, COUNT)",
+   "Only COUNT(*)",
+   "Only SUM",
+   "None - all include NULLs"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Round Robin scheduling uses a?",
+  "options": [
+   "Fixed time quantum",
+   "Variable time quantum",
+   "Priority queue",
+   "FIFO only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Deadlock prevention technique that breaks circular wait is?",
+  "options": [
+   "Resource ordering",
+   "Banker's algorithm",
+   "Kill all processes",
+   "Preemption only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Thrashing occurs when?",
+  "options": [
+   "Excessive page swapping reduces CPU utilization",
+   "CPU is overloaded with processes",
+   "Memory is completely full",
+   "All processes are idle"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Which page replacement algorithm has minimum page faults theoretically?",
+  "options": [
+   "Optimal (OPT)",
+   "LRU",
+   "FIFO",
+   "Clock"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Context switching overhead includes saving/restoring?",
+  "options": [
+   "CPU registers and process state",
+   "Only program counter",
+   "Only stack pointer",
+   "Disk state"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Semaphore is used to solve?",
+  "options": [
+   "Critical section and synchronization",
+   "Deadlock detection",
+   "Memory allocation",
+   "File operations"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Virtual memory allows a process to?",
+  "options": [
+   "Use more memory than physically available",
+   "Access all physical RAM",
+   "Share registers with other processes",
+   "Execute without a CPU"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Banker's algorithm is used for?",
+  "options": [
+   "Deadlock avoidance",
+   "Memory allocation only",
+   "Scheduling",
+   "File system management"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "hard",
+  "question": "In a 32-bit system with 4KB pages, the page table has how many entries?",
+  "options": [
+   "2²⁰ (1M entries)",
+   "2¹² entries",
+   "2¹⁶ entries",
+   "2³² entries"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "hard",
+  "question": "Priority inversion problem is solved using?",
+  "options": [
+   "Priority inheritance",
+   "Deadlock detection",
+   "Semaphores",
+   "Mutual exclusion"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Fork() system call creates?",
+  "options": [
+   "An exact copy of the current process",
+   "A new thread",
+   "A new kernel process",
+   "A new file descriptor"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Which scheduling algorithm is best for I/O-bound processes?",
+  "options": [
+   "Shortest Job First (SJF)",
+   "FCFS",
+   "Round Robin",
+   "LIFO"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Copy-on-Write (COW) optimization is used in?",
+  "options": [
+   "fork() to delay actual memory copy",
+   "file read operations",
+   "network transfers",
+   "swap space management"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "An inode in Unix/Linux stores?",
+  "options": [
+   "File metadata (not filename)",
+   "File content only",
+   "Directory structure",
+   "Filename and path"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "TLB (Translation Lookaside Buffer) is a cache for?",
+  "options": [
+   "Page table entries",
+   "Disk blocks",
+   "CPU instructions",
+   "Network packets"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Which mutex problem can occur if a thread dies while holding a lock?",
+  "options": [
+   "Deadlock",
+   "Starvation",
+   "Race condition",
+   "Livelock"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Demand paging loads pages into memory?",
+  "options": [
+   "Only when needed (on page fault)",
+   "All at program start",
+   "Randomly",
+   "Based on priority"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Pipes in Unix allow?",
+  "options": [
+   "IPC between parent and child processes",
+   "Network communication",
+   "Shared memory access",
+   "Device I/O"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "The difference between process and thread is?",
+  "options": [
+   "Threads share process memory; processes don't",
+   "Processes are faster",
+   "Threads need separate OS resources",
+   "No difference"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Which memory allocation strategy avoids external fragmentation?",
+  "options": [
+   "Paging",
+   "Contiguous allocation",
+   "Segmentation",
+   "Fixed partitioning"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "TCP provides which type of service?",
+  "options": [
+   "Reliable, connection-oriented",
+   "Unreliable, connectionless",
+   "Fast, unreliable",
+   "Broadcast only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "Which layer of OSI model handles routing?",
+  "options": [
+   "Network Layer (Layer 3)",
+   "Transport Layer",
+   "Data Link Layer",
+   "Session Layer"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "HTTP is a stateless protocol. State can be maintained using?",
+  "options": [
+   "Cookies and sessions",
+   "IP addresses only",
+   "TCP connections",
+   "DNS"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "DNS converts?",
+  "options": [
+   "Domain names to IP addresses",
+   "IP to MAC addresses",
+   "Ports to protocols",
+   "HTTP to HTTPS"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "Which protocol assigns IP addresses dynamically?",
+  "options": [
+   "DHCP",
+   "ARP",
+   "ICMP",
+   "SMTP"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "HTTPS uses port?",
+  "options": [
+   "443",
+   "80",
+   "8080",
+   "22"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "Three-way handshake in TCP consists of?",
+  "options": [
+   "SYN, SYN-ACK, ACK",
+   "SYN, ACK, FIN",
+   "SYN, SYN, ACK",
+   "CONNECT, ACK, GO"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "Subnetting divides a network to?",
+  "options": [
+   "Reduce broadcast domain and improve routing",
+   "Increase bandwidth",
+   "Remove firewalls",
+   "Connect to internet"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "Which protocol is used for email retrieval from server?",
+  "options": [
+   "IMAP/POP3",
+   "SMTP",
+   "FTP",
+   "HTTP"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "ARP resolves?",
+  "options": [
+   "IP address to MAC address",
+   "MAC to IP",
+   "IP to domain name",
+   "Port to service"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "NAT (Network Address Translation) allows?",
+  "options": [
+   "Multiple private IPs to share one public IP",
+   "Filtering of packets",
+   "Encryption of data",
+   "Load balancing"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "Which algorithm is used in distance-vector routing?",
+  "options": [
+   "Bellman-Ford",
+   "Dijkstra",
+   "Floyd-Warshall",
+   "A*"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "hard",
+  "question": "Classless Inter-Domain Routing (CIDR) notation 192.168.1.0/24 represents?",
+  "options": [
+   "256 host addresses (254 usable)",
+   "24 host addresses",
+   "192 hosts",
+   "Class C with 16 hosts"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "hard",
+  "question": "SSL/TLS handshake uses which cryptography for key exchange?",
+  "options": [
+   "Asymmetric (public-key)",
+   "Symmetric only",
+   "Hash functions only",
+   "No encryption"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "hard",
+  "question": "Congestion control in TCP is handled by?",
+  "options": [
+   "Slow start, congestion avoidance, fast retransmit",
+   "UDP handshakes",
+   "Router queuing only",
+   "Application layer only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "What does list.append() do in Python?",
+  "options": [
+   "Adds an element to the end of the list",
+   "Adds to beginning",
+   "Sorts the list",
+   "Removes last element"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "What is the output of: print(type([]))",
+  "options": [
+   "<class 'list'>",
+   "<class 'tuple'>",
+   "<class 'set'>",
+   "<class 'array'>"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "Python uses which memory management technique?",
+  "options": [
+   "Reference counting + Garbage collection",
+   "Manual memory management",
+   "Stack-only allocation",
+   "OS-managed only"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "What is a generator in Python?",
+  "options": [
+   "A function that yields values lazily",
+   "A class that creates objects",
+   "A built-in module",
+   "A list comprehension"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "The GIL (Global Interpreter Lock) in CPython prevents?",
+  "options": [
+   "True parallel execution of multiple threads",
+   "Multiprocessing",
+   "Async I/O",
+   "File operations"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "What does *args and **kwargs allow in a function?",
+  "options": [
+   "Variable positional and keyword arguments",
+   "Only keyword arguments",
+   "Only positional arguments",
+   "Fixed argument count"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "List comprehension [x*2 for x in range(5)] produces?",
+  "options": [
+   "[0, 2, 4, 6, 8]",
+   "[1, 2, 3, 4, 5]",
+   "[0, 1, 2, 3, 4]",
+   "[2, 4, 6, 8, 10]"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "What is the time complexity of dict lookup in Python (average)?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "Python decorators are used to?",
+  "options": [
+   "Modify function behavior without changing source code",
+   "Create class instances",
+   "Handle exceptions",
+   "Manage memory"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "What does \"with\" statement ensure in Python?",
+  "options": [
+   "Proper resource cleanup (context manager)",
+   "Loop execution",
+   "Conditional execution",
+   "Exception suppression"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "What is the output of: print(2**10)?",
+  "options": [
+   "1024",
+   "20",
+   "1000",
+   "512"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "Lambda function in Python is?",
+  "options": [
+   "An anonymous single-expression function",
+   "A named multi-line function",
+   "A class method",
+   "A module import"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "Python's \"is\" operator checks?",
+  "options": [
+   "Object identity (same memory address)",
+   "Value equality",
+   "Type equality",
+   "Size equality"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "The @property decorator in Python creates?",
+  "options": [
+   "A getter method accessed like an attribute",
+   "A class attribute",
+   "A static method",
+   "An abstract method"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "Which module is used for async programming in Python?",
+  "options": [
+   "asyncio",
+   "threading",
+   "multiprocessing",
+   "concurrent"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "What does enumerate() do in Python?",
+  "options": [
+   "Returns index-value pairs from an iterable",
+   "Sorts elements",
+   "Filters elements",
+   "Maps a function"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "Python's \"collections.defaultdict\" vs regular dict?",
+  "options": [
+   "Returns default value for missing keys",
+   "Faster for all operations",
+   "Sorted by default",
+   "Thread-safe"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "What is the output of: [1,2,3] + [4,5]?",
+  "options": [
+   "[1, 2, 3, 4, 5]",
+   "Error",
+   "[1, 2, 3, [4, 5]]",
+   "[[1,2,3], [4,5]]"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "hard",
+  "question": "Python metaclass is used to?",
+  "options": [
+   "Control class creation",
+   "Speed up execution",
+   "Handle I/O",
+   "Manage threads"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "The zip() function in Python?",
+  "options": [
+   "Combines iterables element-wise",
+   "Compresses files",
+   "Joins strings",
+   "Flattens nested lists"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "easy",
+  "question": "Java is platform-independent because of?",
+  "options": [
+   "JVM (Java Virtual Machine)",
+   "JDK (Java Development Kit)",
+   "JRE only",
+   "Byte code without JVM"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "easy",
+  "question": "What is autoboxing in Java?",
+  "options": [
+   "Automatic conversion between primitives and wrapper classes",
+   "Memory optimization",
+   "Type casting",
+   "Object serialization"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "In Java, String pool stores?",
+  "options": [
+   "Interned string literals for reuse",
+   "All String objects",
+   "Only string constants > 10 chars",
+   "Encrypted strings"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "Java Collections: which is thread-safe?",
+  "options": [
+   "ConcurrentHashMap",
+   "HashMap",
+   "ArrayList",
+   "LinkedList"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "What does \"synchronized\" keyword do in Java?",
+  "options": [
+   "Allows only one thread to access the block at a time",
+   "Speeds up execution",
+   "Prevents inheritance",
+   "Forces garbage collection"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "What is the output of: System.out.println(1 + 2 + \"3\")?",
+  "options": [
+   "\"33\"",
+   "\"123\"",
+   "6",
+   "\"6\""
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "easy",
+  "question": "Which Java 8 feature allows passing functions as arguments?",
+  "options": [
+   "Lambda expressions",
+   "Generics",
+   "Annotations",
+   "Reflection"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "Java's Optional class is used to?",
+  "options": [
+   "Handle potentially null values explicitly",
+   "Create optional parameters",
+   "Make variables optional",
+   "Store optional configurations"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "easy",
+  "question": "What is the difference between == and equals() in Java?",
+  "options": [
+   "== compares references, equals() compares content",
+   "Both compare references",
+   "Both compare content",
+   "== compares content, equals() compares references"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "Java Stream API allows?",
+  "options": [
+   "Functional-style operations on collections",
+   "Network streaming",
+   "File I/O only",
+   "Thread management"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "What is a checked exception in Java?",
+  "options": [
+   "Must be caught or declared in method signature",
+   "Caught at runtime only",
+   "Never needs to be caught",
+   "A RuntimeException subclass"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "Java's garbage collector uses primarily?",
+  "options": [
+   "Mark-and-sweep algorithm",
+   "Reference counting",
+   "Manual freeing",
+   "Stack-based deallocation"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "hard",
+  "question": "Which keyword makes a variable's value visible across threads immediately?",
+  "options": [
+   "volatile",
+   "synchronized",
+   "final",
+   "static"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "Functional interface in Java has?",
+  "options": [
+   "Exactly one abstract method",
+   "No methods",
+   "Only default methods",
+   "Multiple abstract methods"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "The try-with-resources statement in Java?",
+  "options": [
+   "Automatically closes resources implementing AutoCloseable",
+   "Retries failed operations",
+   "Catches all exceptions",
+   "Prevents deadlocks"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "hard",
+  "question": "What does static inner class mean in Java?",
+  "options": [
+   "Does not hold reference to outer class",
+   "Can only have static methods",
+   "Cannot be instantiated",
+   "Is loaded at JVM start"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "hard",
+  "question": "Java's CompletableFuture is used for?",
+  "options": [
+   "Asynchronous programming",
+   "File operations",
+   "Database access",
+   "GUI rendering"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "easy",
+  "question": "Which Java collection maintains insertion order and allows duplicates?",
+  "options": [
+   "ArrayList",
+   "HashSet",
+   "TreeSet",
+   "HashMap"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "hard",
+  "question": "Covariant return type in Java means?",
+  "options": [
+   "Overriding method can return a subtype",
+   "Same return type always required",
+   "Methods share return types",
+   "Return types are cast automatically"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "What does the transient keyword do in Java?",
+  "options": [
+   "Excludes a field from serialization",
+   "Makes field thread-safe",
+   "Prevents inheritance",
+   "Makes field mutable"
+  ],
+  "answer": "A",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "Q1.  If a train travels 120 km in 2 hours, what is its average speed?",
+  "options": [
+   "50 km/h",
+   "60 km/h",
+   "70 km/h",
+   "80 km/h"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "Q2.  A man buys a TV for ₹15,000 and sells it for ₹18,000. Profit %?",
+  "options": [
+   "15%",
+   "18%",
+   "20%",
+   "25%"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "easy",
+  "question": "Q3.  If 8 workers complete a job in 12 days, how many days will 6 workers take?",
+  "options": [
+   "14 days",
+   "16 days",
+   "18 days",
+   "20 days"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "Q4.  Next in series: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "40",
+   "42",
+   "44",
+   "46"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Pipes & Cisterns",
+  "difficulty": "easy",
+  "question": "Q5.  A pipe fills a tank in 4h; another empties it in 6h. Both open: full in?",
+  "options": [
+   "8h",
+   "10h",
+   "12h",
+   "14h"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple Interest",
+  "difficulty": "easy",
+  "question": "Q6.  Simple interest on ₹5,000 at 8% p.a. for 3 years?",
+  "options": [
+   "₹1,000",
+   "₹1,200",
+   "₹1,400",
+   "₹1,600"
+  ],
+  "answer": "B",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "Q7.  Shopkeeper gives 20% discount on ₹500. Selling price?",
+  "options": [
+   "₹350",
+   "₹380",
+   "₹400",
+   "₹420"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "Q8.  In a class of 60 students, 40% are girls. How many boys?",
+  "options": [
+   "24",
+   "32",
+   "36",
+   "40"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "programming",
+  "topic": "Algorithms",
+  "difficulty": "easy",
+  "question": "Q9.  Time complexity of binary search?",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(log n)",
+   "O(1)"
+  ],
+  "answer": "C",
+  "source": "original"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "Q10. Two numbers in ratio 3:5; sum is 96. Larger number?",
+  "options": [
+   "36",
+   "48",
+   "60",
+   "72"
+  ],
+  "answer": "C",
+  "source": "original"
+ }
+]

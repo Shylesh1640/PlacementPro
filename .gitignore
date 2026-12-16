@@ -1,24 +1,18 @@
 node_modules/
+dist/
 .env
 .env.local
-*.env
-dist/
 __pycache__/
 *.pyc
-*.pyo
 .venv/
-venv/
-*.egg-info/
+.pytest_cache/
+*.log
 .DS_Store
 Thumbs.db
-*.log
-supabase/.env
 
-# Private credentials — never commit
-CREDENTIALS.md
-
-# Local SQLite backend data
-server/placementpro.sqlite
-server/placementpro.sqlite-wal
-server/placementpro.sqlite-shm
-server/storage/
+# Created on each machine by setup
+backend/data/
+models/*
+!models/MANIFEST.md
+frontend/public/models/*.tflite
+frontend/public/models/wasm/

@@ -1,0 +1,1976 @@
+[
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "18 is what percent of 72?",
+  "options": [
+   "35%",
+   "20%",
+   "29%",
+   "25%"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "easy",
+  "question": "45 is what percent of 180?",
+  "options": [
+   "29%",
+   "20%",
+   "35%",
+   "25%"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "84 is what percent of 350?",
+  "options": [
+   "34%",
+   "24%",
+   "19%",
+   "28%"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "A value of 500 is increased by 20% and then decreased by 10%. What is the final value?",
+  "options": [
+   "557",
+   "540",
+   "516",
+   "570"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "A value of 1200 is increased by 25% and then decreased by 20%. What is the final value?",
+  "options": [
+   "1267",
+   "1230",
+   "1176",
+   "1200"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Percentages",
+  "difficulty": "medium",
+  "question": "A value of 800 is increased by 15% and then decreased by 15%. What is the final value?",
+  "options": [
+   "758",
+   "807",
+   "812",
+   "782"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "An item costing Rs.640 is sold for Rs.800. What is the result?",
+  "options": [
+   "22% profit",
+   "30% profit",
+   "25% profit",
+   "25% loss"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "An item costing Rs.1500 is sold for Rs.1725. What is the result?",
+  "options": [
+   "15% loss",
+   "20% profit",
+   "12% profit",
+   "15% profit"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Profit & Loss",
+  "difficulty": "easy",
+  "question": "An item costing Rs.2400 is sold for Rs.2040. What is the result?",
+  "options": [
+   "15% profit",
+   "20% loss",
+   "12% loss",
+   "15% loss"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "easy",
+  "question": "Find the simple interest on Rs.4000 at 9% per annum for 2 years.",
+  "options": [
+   "Rs.870",
+   "Rs.360",
+   "Rs.1080",
+   "Rs.720"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "easy",
+  "question": "Find the simple interest on Rs.7500 at 6% per annum for 4 years.",
+  "options": [
+   "Rs.1350",
+   "Rs.1950",
+   "Rs.1800",
+   "Rs.2250"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "easy",
+  "question": "Find the simple interest on Rs.12000 at 7.5% per annum for 3 years.",
+  "options": [
+   "Rs.2850",
+   "Rs.1800",
+   "Rs.3600",
+   "Rs.2700"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "easy",
+  "question": "Find the simple interest on Rs.9000 at 11% per annum for 5 years.",
+  "options": [
+   "Rs.4950",
+   "Rs.5100",
+   "Rs.3960",
+   "Rs.5940"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "Find the compound interest on Rs.5000 at 10% per annum for 2 years, compounded annually.",
+  "options": [
+   "Rs.1025",
+   "Rs.1550",
+   "Rs.1050",
+   "Rs.1000"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "Find the compound interest on Rs.8000 at 5% per annum for 2 years, compounded annually.",
+  "options": [
+   "Rs.800",
+   "Rs.820",
+   "Rs.1220",
+   "Rs.795"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Simple & Compound Interest",
+  "difficulty": "medium",
+  "question": "Find the compound interest on Rs.15000 at 8% per annum for 2 years, compounded annually.",
+  "options": [
+   "Rs.2400",
+   "Rs.2496",
+   "Rs.2471",
+   "Rs.3696"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "Rs.630 is divided between two people in the ratio 2:7. What is the larger share?",
+  "options": [
+   "Rs.315",
+   "Rs.490",
+   "Rs.140",
+   "Rs.560"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "Rs.960 is divided between two people in the ratio 5:3. What is the larger share?",
+  "options": [
+   "Rs.600",
+   "Rs.480",
+   "Rs.720",
+   "Rs.360"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "easy",
+  "question": "Rs.1170 is divided between two people in the ratio 4:9. What is the larger share?",
+  "options": [
+   "Rs.900",
+   "Rs.810",
+   "Rs.585",
+   "Rs.360"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "If 6 : 9 = 24 : x, what is x?",
+  "options": [
+   "16",
+   "42",
+   "36",
+   "39"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "If 7 : 21 = 45 : x, what is x?",
+  "options": [
+   "135",
+   "149",
+   "141",
+   "15"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "medium",
+  "question": "If 12 : 15 = 40 : x, what is x?",
+  "options": [
+   "56",
+   "50",
+   "53",
+   "32"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "What comes next in the series: 3, 10, 17, 24, 31, ?",
+  "options": [
+   "40",
+   "38",
+   "45",
+   "35"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "What comes next in the series: 50, 44, 38, 32, 26, ?",
+  "options": [
+   "26",
+   "17",
+   "22",
+   "20"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "easy",
+  "question": "What comes next in the series: 11, 24, 37, 50, 63, ?",
+  "options": [
+   "76",
+   "78",
+   "89",
+   "73"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Find the next term: 3, 9, 27, 81, ?",
+  "options": [
+   "243",
+   "240",
+   "135",
+   "246"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Find the next term: 5, 10, 20, 40, ?",
+  "options": [
+   "60",
+   "80",
+   "82",
+   "75"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Number Series",
+  "difficulty": "medium",
+  "question": "Find the next term: 2, 8, 32, 128, ?",
+  "options": [
+   "224",
+   "512",
+   "510",
+   "516"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "What is the average of 24, 36, 48, 52?",
+  "options": [
+   "45",
+   "37",
+   "42",
+   "40"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "What is the average of 15, 25, 35, 45, 55?",
+  "options": [
+   "37",
+   "32",
+   "35",
+   "40"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "easy",
+  "question": "What is the average of 62, 71, 83, 90, 94?",
+  "options": [
+   "80",
+   "85",
+   "82",
+   "77"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "hard",
+  "question": "The average of 8 numbers is 30. After adding one more number the average becomes 32. What number was added?",
+  "options": [
+   "48",
+   "40",
+   "34",
+   "56"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "hard",
+  "question": "The average of 11 numbers is 45. After adding one more number the average becomes 47. What number was added?",
+  "options": [
+   "69",
+   "80",
+   "58",
+   "49"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Averages & Mixtures",
+  "difficulty": "hard",
+  "question": "The average of 19 numbers is 20. After adding one more number the average becomes 21. What number was added?",
+  "options": [
+   "23",
+   "40",
+   "21",
+   "59"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "In how many ways can the letters of the word TRAIN be arranged?",
+  "options": [
+   "120",
+   "240",
+   "60",
+   "24"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "In how many ways can the letters of the word MOBILE be arranged?",
+  "options": [
+   "360",
+   "120",
+   "720",
+   "1440"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "In how many ways can a team of 3 be chosen from 10 students?",
+  "options": [
+   "117",
+   "130",
+   "120",
+   "720"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "In how many ways can a team of 2 be chosen from 8 students?",
+  "options": [
+   "26",
+   "28",
+   "36",
+   "56"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Permutations & Combinations",
+  "difficulty": "medium",
+  "question": "In how many ways can a team of 4 be chosen from 12 students?",
+  "options": [
+   "491",
+   "495",
+   "507",
+   "11880"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "Ravi finishes a task in 12 days and Meena in 24 days. Working together, how many days do they need?",
+  "options": [
+   "18 days",
+   "11 days",
+   "8 days",
+   "6 days"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "Ravi finishes a task in 20 days and Meena in 30 days. Working together, how many days do they need?",
+  "options": [
+   "15 days",
+   "10 days",
+   "12 days",
+   "25 days"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Time & Work",
+  "difficulty": "medium",
+  "question": "Ravi finishes a task in 18 days and Meena in 36 days. Working together, how many days do they need?",
+  "options": [
+   "12 days",
+   "15 days",
+   "27 days",
+   "10 days"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "A bus covers 270 km in 4.5 hours. What is its speed?",
+  "options": [
+   "72 km/h",
+   "65 km/h",
+   "60 km/h",
+   "50 km/h"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Speed & Distance",
+  "difficulty": "easy",
+  "question": "A bus covers 315 km in 7 hours. What is its speed?",
+  "options": [
+   "57 km/h",
+   "50 km/h",
+   "35 km/h",
+   "45 km/h"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "easy",
+  "question": "If all roses are flowers and some flowers fade quickly, which statement must be true?",
+  "options": [
+   "Some roses fade quickly",
+   "No rose fades quickly",
+   "All roses fade quickly",
+   "All roses are flowers"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "In a code, CAT is written as DBU. How is DOG written?",
+  "options": [
+   "EOH",
+   "CNF",
+   "FQI",
+   "EPH"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "A is the brother of B. B is the sister of C. C is the son of D. How is A related to D?",
+  "options": [
+   "Nephew",
+   "Daughter",
+   "Brother",
+   "Son"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "medium",
+  "question": "Kumar walks 3 km north, then 4 km east. How far is Kumar from the starting point?",
+  "options": [
+   "5 km",
+   "7 km",
+   "6 km",
+   "1 km"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "aptitude",
+  "topic": "Logical Reasoning",
+  "difficulty": "hard",
+  "question": "If 1 January of a non-leap year is a Monday, what day is 1 January of the next year?",
+  "options": [
+   "Wednesday",
+   "Sunday",
+   "Tuesday",
+   "Monday"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "easy",
+  "question": "Which operation on an array of n elements takes O(1) time?",
+  "options": [
+   "Reading the element at a given index",
+   "Deleting the first element and shifting the rest",
+   "Searching an unsorted array for a value",
+   "Inserting at the beginning"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "What is the best time complexity for finding the maximum in an unsorted array?",
+  "options": [
+   "O(1)",
+   "O(log n)",
+   "O(n)",
+   "O(n log n)"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Arrays",
+  "difficulty": "medium",
+  "question": "In a 0-indexed row-major array with 5 columns, what is the linear position of element [2][3]?",
+  "options": [
+   "13",
+   "11",
+   "17",
+   "10"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Data Structures",
+  "difficulty": "easy",
+  "question": "Which data structure processes elements in first-in, first-out order?",
+  "options": [
+   "Hash table",
+   "Queue",
+   "Binary heap",
+   "Stack"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Data Structures",
+  "difficulty": "medium",
+  "question": "What is the average time to look up a key in a well-sized hash table?",
+  "options": [
+   "O(n)",
+   "O(log n)",
+   "O(n log n)",
+   "O(1)"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Data Structures",
+  "difficulty": "medium",
+  "question": "Which structure is most suitable for implementing a priority queue?",
+  "options": [
+   "Plain array queue",
+   "Heap",
+   "Singly linked list",
+   "Stack"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Data Structures",
+  "difficulty": "easy",
+  "question": "Which structure does a function call stack follow?",
+  "options": [
+   "First in, first out",
+   "Last in, first out",
+   "Priority order",
+   "Random access"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "easy",
+  "question": "Binary search requires the input to be:",
+  "options": [
+   "Free of duplicates",
+   "Of even length",
+   "Sorted",
+   "Stored in a linked list"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "Which of these sorting algorithms is stable in its standard form?",
+  "options": [
+   "Selection sort",
+   "Heap sort",
+   "Merge sort",
+   "Quick sort"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Sorting & Searching",
+  "difficulty": "medium",
+  "question": "What is the worst-case time complexity of quick sort?",
+  "options": [
+   "O(log n)",
+   "O(n log n)",
+   "O(n^2)",
+   "O(n)"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "easy",
+  "question": "Which traversal of a binary search tree visits keys in ascending order?",
+  "options": [
+   "Post-order",
+   "In-order",
+   "Pre-order",
+   "Level-order"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "Which algorithm explores a graph level by level?",
+  "options": [
+   "Breadth-first search",
+   "Kruskal's algorithm",
+   "Binary search",
+   "Depth-first search"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "medium",
+  "question": "What is the maximum number of nodes in a binary tree of height 3 (root at height 0)?",
+  "options": [
+   "7",
+   "16",
+   "15",
+   "8"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Trees & Graphs",
+  "difficulty": "hard",
+  "question": "Dijkstra's algorithm may give wrong results when the graph has:",
+  "options": [
+   "More than one path between nodes",
+   "Cycles",
+   "Undirected edges",
+   "Negative edge weights"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Which two properties make a problem suitable for dynamic programming?",
+  "options": [
+   "Overlapping subproblems and optimal substructure",
+   "Sorted input and random access",
+   "Constant space and linear time",
+   "Greedy choice and no recursion"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Dynamic Programming",
+  "difficulty": "medium",
+  "question": "Storing the results of recursive calls to avoid recomputation is called:",
+  "options": [
+   "Inlining",
+   "Memoisation",
+   "Backtracking",
+   "Hashing"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "easy",
+  "question": "Hiding internal state behind methods is known as:",
+  "options": [
+   "Inheritance",
+   "Polymorphism",
+   "Overloading",
+   "Encapsulation"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "A subclass providing its own version of a parent method is called:",
+  "options": [
+   "Composition",
+   "Method overloading",
+   "Method overriding",
+   "Encapsulation"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "OOP Concepts",
+  "difficulty": "medium",
+  "question": "Which statement about an abstract class is correct?",
+  "options": [
+   "It must have no fields",
+   "It cannot have any implemented methods",
+   "It cannot be instantiated directly",
+   "It cannot be inherited"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which SQL clause filters rows before grouping?",
+  "options": [
+   "WHERE",
+   "HAVING",
+   "ORDER BY",
+   "LIMIT"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "easy",
+  "question": "Which key uniquely identifies each row of a table?",
+  "options": [
+   "Composite view",
+   "Candidate index",
+   "Foreign key",
+   "Primary key"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "Which join returns every row from the left table even without a match?",
+  "options": [
+   "INNER JOIN",
+   "LEFT OUTER JOIN",
+   "CROSS JOIN",
+   "SELF JOIN"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "medium",
+  "question": "Which clause filters groups produced by GROUP BY?",
+  "options": [
+   "WHERE",
+   "HAVING",
+   "UNION",
+   "DISTINCT"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Database SQL",
+  "difficulty": "hard",
+  "question": "Removing transitive dependencies brings a table into which normal form?",
+  "options": [
+   "Second normal form",
+   "Fifth normal form",
+   "First normal form",
+   "Third normal form"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "easy",
+  "question": "Which part of an operating system manages hardware resources directly?",
+  "options": [
+   "Compiler",
+   "Kernel",
+   "Text editor",
+   "Shell"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Which scheduling algorithm gives each process a fixed time slice in turn?",
+  "options": [
+   "Shortest job first",
+   "Round robin",
+   "Priority without preemption",
+   "First come, first served"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "medium",
+  "question": "Moving pages between RAM and disk so programs can exceed physical memory is called:",
+  "options": [
+   "Spooling",
+   "Virtual memory",
+   "Caching in registers",
+   "Defragmentation"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Operating Systems",
+  "difficulty": "hard",
+  "question": "Which is NOT one of the four necessary conditions for deadlock?",
+  "options": [
+   "Preemption",
+   "Mutual exclusion",
+   "Hold and wait",
+   "Circular wait"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "Which protocol translates domain names into IP addresses?",
+  "options": [
+   "DNS",
+   "FTP",
+   "ARP",
+   "SMTP"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "easy",
+  "question": "What is the default port of HTTPS?",
+  "options": [
+   "25",
+   "443",
+   "80",
+   "21"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "Which transport protocol guarantees ordered, reliable delivery?",
+  "options": [
+   "UDP",
+   "IP",
+   "ICMP",
+   "TCP"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "At which OSI layer does a router mainly operate?",
+  "options": [
+   "Network layer",
+   "Transport layer",
+   "Session layer",
+   "Data link layer"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Computer Networks",
+  "difficulty": "medium",
+  "question": "How many bits are in an IPv4 address?",
+  "options": [
+   "16",
+   "128",
+   "64",
+   "32"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "What does len([1, 2, [3, 4]]) return in Python?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "easy",
+  "question": "Which Python type is immutable?",
+  "options": [
+   "list",
+   "set",
+   "tuple",
+   "dict"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "What is the value of [x*x for x in range(4)]?",
+  "options": [
+   "[0, 1, 2, 3]",
+   "[1, 4, 9, 16]",
+   "[0, 1, 4, 9]",
+   "[0, 2, 4, 6]"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "medium",
+  "question": "What does 7 // 2 evaluate to in Python?",
+  "options": [
+   "3.5",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Python Programming",
+  "difficulty": "hard",
+  "question": "Why is a list a poor default argument value in Python?",
+  "options": [
+   "Lists cannot be default values",
+   "It raises a SyntaxError",
+   "The list is copied on every call, which is slow",
+   "The same list object is shared between calls"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "easy",
+  "question": "Which keyword creates a subclass in Java?",
+  "options": [
+   "super",
+   "implements",
+   "inherits",
+   "extends"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "easy",
+  "question": "What is the entry point of a standalone Java program?",
+  "options": [
+   "static int main()",
+   "public static void run(String args)",
+   "public static void main(String[] args)",
+   "public void start()"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "In Java, what does == compare for two String objects?",
+  "options": [
+   "Their lengths",
+   "Whether their characters are equal",
+   "Their hash codes only",
+   "Whether they are the same object reference"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Java Programming",
+  "difficulty": "medium",
+  "question": "Which block runs whether or not an exception is thrown?",
+  "options": [
+   "throw",
+   "catch",
+   "throws",
+   "finally"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Algorithms",
+  "difficulty": "easy",
+  "question": "Which complexity grows the slowest as n increases?",
+  "options": [
+   "O(log n)",
+   "O(n)",
+   "O(n log n)",
+   "O(n^2)"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Algorithms",
+  "difficulty": "medium",
+  "question": "What is the time complexity of two nested loops that each run n times?",
+  "options": [
+   "O(n)",
+   "O(log n)",
+   "O(2n)",
+   "O(n^2)"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Algorithms",
+  "difficulty": "medium",
+  "question": "A recursive function without a base case will most likely cause:",
+  "options": [
+   "A stack overflow",
+   "A memory alignment fault",
+   "Faster execution",
+   "A compile-time type error"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "programming",
+  "topic": "Algorithms",
+  "difficulty": "medium",
+  "question": "Which technique does merge sort use?",
+  "options": [
+   "Greedy selection",
+   "Backtracking",
+   "Divide and conquer",
+   "Brute force"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "easy",
+  "question": "Choose the correct form: \"She ___ in Chennai since 2022.\"",
+  "options": [
+   "was live",
+   "is living",
+   "lives",
+   "has lived"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "easy",
+  "question": "Fill in the blank: \"Neither of the answers ___ correct.\"",
+  "options": [
+   "are",
+   "were being",
+   "is",
+   "have been"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "easy",
+  "question": "Choose the correct article: \"He is ___ honest man.\"",
+  "options": [
+   "the few",
+   "an",
+   "no article",
+   "a"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "medium",
+  "question": "Fill in the blank: \"If I ___ more time, I would learn a new language.\"",
+  "options": [
+   "will have",
+   "had",
+   "have",
+   "having"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "medium",
+  "question": "Choose the correct preposition: \"She is good ___ solving problems.\"",
+  "options": [
+   "on",
+   "at",
+   "with to",
+   "in to"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "medium",
+  "question": "Fill in the blank: \"The team ___ finished the project before the deadline arrived.\"",
+  "options": [
+   "was",
+   "have been",
+   "has been",
+   "had"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence uses the passive voice?",
+  "options": [
+   "The report was submitted by Arun.",
+   "Arun is submitting the report.",
+   "Arun will submit the report.",
+   "Arun submitted the report."
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Grammar",
+  "difficulty": "hard",
+  "question": "Fill in the blank: \"Hardly had the meeting begun ___ the power failed.\"",
+  "options": [
+   "that",
+   "then",
+   "than",
+   "when"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "easy",
+  "question": "Choose the synonym of \"rapid\".",
+  "options": [
+   "Quick",
+   "Slow",
+   "Narrow",
+   "Heavy"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "easy",
+  "question": "Choose the antonym of \"expand\".",
+  "options": [
+   "Enlarge",
+   "Increase",
+   "Extend",
+   "Contract"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "easy",
+  "question": "Choose the synonym of \"assist\".",
+  "options": [
+   "Delay",
+   "Refuse",
+   "Observe",
+   "Help"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "medium",
+  "question": "Choose the word that means \"able to be trusted\".",
+  "options": [
+   "Remote",
+   "Reliable",
+   "Redundant",
+   "Reluctant"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "medium",
+  "question": "Choose the antonym of \"transparent\".",
+  "options": [
+   "Obvious",
+   "Thin",
+   "Opaque",
+   "Clear"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "medium",
+  "question": "What does the idiom \"on the same page\" mean?",
+  "options": [
+   "Working in the same room",
+   "Having a shared understanding",
+   "Reading the same book",
+   "Being equally tired"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "medium",
+  "question": "Choose the synonym of \"concise\".",
+  "options": [
+   "Polite",
+   "Confusing",
+   "Detailed",
+   "Brief"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Vocabulary",
+  "difficulty": "hard",
+  "question": "Choose the word closest in meaning to \"meticulous\".",
+  "options": [
+   "Very careful",
+   "Very generous",
+   "Very loud",
+   "Very fast"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "easy",
+  "question": "Read: \"Our college library now stays open until 8 pm. Since the change, the number of students borrowing books has risen by a third, although the number of new books bought has not changed.\" What changed at the library?",
+  "options": [
+   "The number of new books bought",
+   "Its borrowing fee",
+   "Its closing time",
+   "Its location"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "medium",
+  "question": "Read: \"Our college library now stays open until 8 pm. Since the change, the number of students borrowing books has risen by a third, although the number of new books bought has not changed.\" Which conclusion is best supported?",
+  "options": [
+   "Longer hours are associated with more borrowing",
+   "The library has a third more books",
+   "Buying books caused more borrowing",
+   "Students read a third faster"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "easy",
+  "question": "Read: \"Meera tested her program with the sample inputs and it passed. When the examiner entered an empty list, the program crashed.\" When did the program crash?",
+  "options": [
+   "When it received an empty list",
+   "Before it was tested",
+   "When the examiner closed it",
+   "When tested with the sample inputs"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "medium",
+  "question": "Read: \"Meera tested her program with the sample inputs and it passed. When the examiner entered an empty list, the program crashed.\" What is the main lesson?",
+  "options": [
+   "Sample inputs are always wrong",
+   "Examiners should not test programs",
+   "Test unusual inputs as well as normal ones",
+   "Empty lists cannot be processed"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "medium",
+  "question": "Read: \"Remote interviews save travel time for candidates. However, a weak internet connection can leave a strong candidate looking unprepared.\" What does the writer say is a drawback?",
+  "options": [
+   "Strong candidates avoid them",
+   "Connection problems can create a poor impression",
+   "Interviews take longer to arrange",
+   "Candidates must travel further"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "easy",
+  "question": "Read: \"Remote interviews save travel time for candidates. However, a weak internet connection can leave a strong candidate looking unprepared.\" Which word signals a contrast?",
+  "options": [
+   "Remote",
+   "Save",
+   "Strong",
+   "However"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Reading Comprehension",
+  "difficulty": "hard",
+  "question": "Read: \"Remote interviews save travel time for candidates. However, a weak internet connection can leave a strong candidate looking unprepared.\" The writer's attitude to remote interviews is best described as:",
+  "options": [
+   "Completely enthusiastic",
+   "Completely opposed",
+   "Balanced",
+   "Indifferent to candidates"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Which sentence is correct?",
+  "options": [
+   "They are going to the market.",
+   "Their going to the market.",
+   "There going to the market.",
+   "They is going to the market."
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Which sentence is correct?",
+  "options": [
+   "I have completed my assignment.",
+   "I am completed my assignment.",
+   "I have complete my assignment.",
+   "I has completed my assignment."
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "medium",
+  "question": "Which sentence is correct?",
+  "options": [
+   "Each of the students have a laptop.",
+   "Each of the students has a laptop.",
+   "Each of the student has a laptop.",
+   "Each students has a laptop."
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "medium",
+  "question": "Which sentence is correct?",
+  "options": [
+   "She is senior from me in the department.",
+   "She is more senior than me in the department.",
+   "She is senior than me in the department.",
+   "She is senior to me in the department."
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "medium",
+  "question": "Which sentence is correct?",
+  "options": [
+   "Please reply back your availability to.",
+   "Please return back with your availability.",
+   "Please revert back with your availability.",
+   "Please revert with your availability."
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "medium",
+  "question": "Which sentence is punctuated correctly?",
+  "options": [
+   "After the interview we went, home.",
+   "After the interview, we went home.",
+   "After the interview we, went home.",
+   "After, the interview we went home."
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "hard",
+  "question": "Which sentence is correct?",
+  "options": [
+   "One of my friends work at a software company.",
+   "One of my friend works at a software company.",
+   "One of my friend work at a software company.",
+   "One of my friends works at a software company."
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Sentence Correction",
+  "difficulty": "hard",
+  "question": "Which sentence is correct?",
+  "options": [
+   "A number of applicant has increased.",
+   "The numbers of applicants has increased.",
+   "The number of applicants has increased.",
+   "The number of applicants have increased."
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Workplace Communication",
+  "difficulty": "easy",
+  "question": "In an interview you do not understand a question. What is the best response?",
+  "options": [
+   "Say the question is wrong",
+   "Stay silent until the next question",
+   "Politely ask the interviewer to clarify it",
+   "Answer a different question"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Workplace Communication",
+  "difficulty": "easy",
+  "question": "Which is the best way to show active listening?",
+  "options": [
+   "Plan your reply and ignore the rest",
+   "Check your phone while nodding",
+   "Interrupt with your own story",
+   "Summarise what the speaker said before replying"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Workplace Communication",
+  "difficulty": "medium",
+  "question": "You will miss a deadline. What should you do?",
+  "options": [
+   "Blame a teammate",
+   "Inform your lead early with a revised date",
+   "Submit unfinished work without saying so",
+   "Wait until someone asks"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Workplace Communication",
+  "difficulty": "medium",
+  "question": "In a group discussion, a member has not spoken. What shows good communication?",
+  "options": [
+   "Point out that they are quiet and move on",
+   "Invite them to share their view",
+   "Decide on their behalf",
+   "Speak over them to save time"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Workplace Communication",
+  "difficulty": "medium",
+  "question": "Which is the most constructive feedback?",
+  "options": [
+   "\"I would never write this.\"",
+   "\"This code is bad.\"",
+   "\"The function works; splitting it would make it easier to test.\"",
+   "\"Fine, whatever.\""
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Workplace Communication",
+  "difficulty": "medium",
+  "question": "What is the best opening for \"Tell me about yourself\"?",
+  "options": [
+   "\"It is all in my resume.\"",
+   "A detailed account of your childhood",
+   "A short summary of your studies, skills and goals",
+   "A list of your salary expectations"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Workplace Communication",
+  "difficulty": "hard",
+  "question": "A client is angry about a delay. What should you say first?",
+  "options": [
+   "End the call politely",
+   "Acknowledge the problem and explain the next step",
+   "Tell them delays are normal",
+   "Ask them to calm down"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "easy",
+  "question": "Which is the best subject line for a job application email?",
+  "options": [
+   "Please see",
+   "Urgent!!!",
+   "Application for Junior Developer - Priya R",
+   "Hi"
+  ],
+  "answer": "C",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "easy",
+  "question": "Which is the most suitable formal greeting when you do not know the recipient's name?",
+  "options": [
+   "Hi buddy,",
+   "Hey there,",
+   "Yo,",
+   "Dear Sir or Madam,"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "easy",
+  "question": "Which closing suits a formal email?",
+  "options": [
+   "Cheers, mate",
+   "Later,",
+   "Bye bye",
+   "Yours sincerely,"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "medium",
+  "question": "What should you do before sending an email with an attachment?",
+  "options": [
+   "Check that the correct file is attached and named clearly",
+   "Delete the message body",
+   "Send first and attach later",
+   "Copy everyone you know"
+  ],
+  "answer": "A",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "medium",
+  "question": "When should you use \"Reply all\"?",
+  "options": [
+   "Whenever you are annoyed",
+   "Only when every recipient needs the reply",
+   "Never, under any circumstances",
+   "Always, to be safe"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "medium",
+  "question": "Writing an email entirely in capital letters is usually read as:",
+  "options": [
+   "Formality",
+   "Shouting",
+   "Urgent and approved",
+   "Politeness"
+  ],
+  "answer": "B",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "medium",
+  "question": "How should you confirm an interview invitation?",
+  "options": [
+   "Do not reply and simply attend",
+   "Reply \"ok\"",
+   "Ask what the salary is before confirming",
+   "Thank them and confirm the date, time and mode"
+  ],
+  "answer": "D",
+  "source": "added"
+ },
+ {
+  "category": "communication",
+  "topic": "Email Etiquette",
+  "difficulty": "hard",
+  "question": "You sent the wrong file to a recruiter. What is best?",
+  "options": [
+   "Ask them to delete your application",
+   "Hope they do not notice",
+   "Send a short apology with the correct file promptly",
+   "Send many emails explaining why"
+  ],
+  "answer": "C",
+  "source": "added"
+ }
+]
