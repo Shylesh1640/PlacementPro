@@ -224,7 +224,7 @@ def test_admin_manages_students_and_access(client, admin):
             "Bad Row,bad@example.test,R101,Civil,3,17,70,68,0,,Temp@1234\n")
     result = admin.post("/api/admin/students/csv",
                         data={"file": (io.BytesIO((header + rows).encode()), "students.csv")}).json
-    assert result["created"] == 1 and "Row 3" in result["errors"][0]
+    assert result["created"] == 1 and result["failed"][0]["row"] == 3
     uid = admin.get("/api/admin/students").json["students"][0]["id"]
     profile = admin.get(f"/api/admin/students/{uid}").json["profile"]
     assert admin.put(f"/api/admin/students/{uid}", json={**profile, "cgpa": 9.1}).status_code == 200
@@ -272,4 +272,4 @@ def test_sample_companies_and_erase(admin, student):
     for table in ("student_profiles", "companies", "job_descriptions", "attempts", "job_matches", "notifications"):
         assert count(table) == 0, table
     assert count("users") == 1 and count("questions") == 587 and count("learning_resources") >= 50
-    assert count("settings") == 5
+    assert count("settings") == 6

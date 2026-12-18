@@ -15,16 +15,19 @@ CREATE TABLE IF NOT EXISTS users (
 -- Exactly one administrator account can exist.
 CREATE UNIQUE INDEX IF NOT EXISTS one_admin ON users(role) WHERE role = 'admin';
 
+-- Academic columns are NULL for a student who registered themselves until they fill them in during onboarding.
 CREATE TABLE IF NOT EXISTS student_profiles (
-  user_id       INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
-  register_no   TEXT NOT NULL UNIQUE,
-  department    TEXT NOT NULL,
-  semester      INTEGER NOT NULL,
-  cgpa          REAL NOT NULL,
-  tenth_pct     REAL NOT NULL,
-  twelfth_pct   REAL NOT NULL,
-  backlogs      INTEGER NOT NULL DEFAULT 0,
-  phone         TEXT
+  user_id         INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+  register_no     TEXT UNIQUE,
+  department      TEXT,
+  semester        INTEGER,
+  cgpa            REAL,
+  tenth_pct       REAL,
+  twelfth_pct     REAL,
+  backlogs        INTEGER NOT NULL DEFAULT 0,
+  phone           TEXT,
+  age             INTEGER,
+  self_registered INTEGER NOT NULL DEFAULT 0
 );
 
 CREATE TABLE IF NOT EXISTS student_onboarding (
@@ -143,7 +146,9 @@ CREATE TABLE IF NOT EXISTS proctor_events (
   reviewed      INTEGER NOT NULL DEFAULT 0,
   reviewer_note TEXT,
   reviewed_by   INTEGER REFERENCES users(id),
-  reviewed_at   TEXT
+  reviewed_at   TEXT,
+  deleted_at    TEXT,                                -- archived by the admin; the row is kept
+  deleted_by    INTEGER REFERENCES users(id)
 );
 
 CREATE TABLE IF NOT EXISTS learning_resources (
@@ -213,7 +218,14 @@ CREATE TABLE IF NOT EXISTS job_matches (
   reviewed_by         INTEGER REFERENCES users(id),
   reviewed_at         TEXT,
   review_note         TEXT,
-  connected_at        TEXT,
+  connected_at        TEXT,                          -- set when the recruiter accepts
+  connection_status   TEXT NOT NULL DEFAULT 'none'
+                      CHECK (connection_status IN ('none','requested','accepted','rejected')),
+  connection_note     TEXT,
+  connection_at       TEXT,
+  interview_status    TEXT CHECK (interview_status IN ('Selected','Rejected')),
+  interview_status_by INTEGER REFERENCES users(id),
+  interview_status_at TEXT,
   updated_at          TEXT NOT NULL DEFAULT (datetime('now')),
   UNIQUE (user_id, job_id)
 );
@@ -228,6 +240,8 @@ CREATE TABLE IF NOT EXISTS interviews (
   venue      TEXT,
   status     TEXT NOT NULL DEFAULT 'Scheduled' CHECK (status IN ('Scheduled','Completed','Selected','Rejected','Withdrawn')),
   outcome    TEXT,
+  instructions TEXT,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   updated_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
@@ -245,4 +259,46 @@ CREATE TABLE IF NOT EXISTS notifications (
 CREATE TABLE IF NOT EXISTS settings (
   key   TEXT PRIMARY KEY,
   value TEXT NOT NULL
+);
+
+-- Password reset codes. Only a hash of the code is stored.
+CREATE TABLE IF NOT EXISTS password_resets (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  code_hash  TEXT NOT NULL,
+  expires_at TEXT NOT NULL,
+  attempts   INTEGER NOT NULL DEFAULT 0,
+  used       INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- Every email or SMS the system tries to send, with its outcome.
+CREATE TABLE IF NOT EXISTS notification_deliveries (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  dedupe_key  TEXT UNIQUE,                           -- one delivery per event and channel
+  kind        TEXT NOT NULL,
+  channel     TEXT NOT NULL CHECK (channel IN ('email','sms')),
+  user_id     INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  interview_id INTEGER REFERENCES interviews(id) ON DELETE SET NULL,
+  recipient   TEXT,
+  subject     TEXT,
+  body        TEXT NOT NULL,
+  status      TEXT NOT NULL DEFAULT 'queued' CHECK (status IN ('queued','sent','failed','skipped')),
+  error       TEXT,
+  attempts    INTEGER NOT NULL DEFAULT 0,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+  sent_at     TEXT
+);
+
+-- History of interview and connection status changes.
+CREATE TABLE IF NOT EXISTS status_history (
+  id           INTEGER PRIMARY KEY AUTOINCREMENT,
+  match_id     INTEGER NOT NULL REFERENCES job_matches(id) ON DELETE CASCADE,
+  interview_id INTEGER REFERENCES interviews(id) ON DELETE SET NULL,
+  kind         TEXT NOT NULL CHECK (kind IN ('connection','interview')),
+  old_status   TEXT,
+  new_status   TEXT NOT NULL,
+  note         TEXT,
+  changed_by   INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  changed_at   TEXT NOT NULL DEFAULT (datetime('now'))
 );

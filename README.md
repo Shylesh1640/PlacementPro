@@ -36,8 +36,10 @@ the first run** (or use Change password). They are only read when the database i
 
 ## Accounts
 
-- **Students** cannot register. The admin creates them (Students, or CSV import). They must change the
-  temporary password, then complete a mandatory profile wizard.
+- **Students** can create their own account (**Create account** on the login page: name, age, email, password), or
+  the admin creates them (Students, or CSV import). Admin-created students change the temporary password first.
+  Everyone then completes a mandatory profile wizard. Forgotten passwords are reset with a code sent by email;
+  **Forgot email ID** shows a masked hint after the student confirms their name and registered mobile number.
 - **Recruiters** register at `/register` and can do nothing until approved under Recruiters.
 
 ## Folder structure
@@ -84,11 +86,20 @@ To go back to the public-data-only model:
 node scripts/py.mjs scripts/download_models.py --retrain
 ```
 
+## Email and SMS
+
+Interview details are sent to the student by email and SMS. Add the Gmail **App Password** and, for SMS, the
+Twilio details to `.env` (see `.env.example`), then check with `npm run test:email -- you@example.com` and switch
+each channel on under **Admin > Settings > Email and SMS notifications** (a successful test comes first).
+The same page shows a log of every message with its status and any error, and can retry a failed one.
+Details: [docs/ENHANCEMENTS.md](docs/ENHANCEMENTS.md).
+
 ## Checks
 
 ```bash
 npm test                    # backend tests
 npm run e2e                 # whole flow over HTTP, on a temporary database
+npm run test:email -- you@example.com   # one real test email with the settings in .env
 npm run verify:questions    # original questions unchanged
 npm run validate:resources  # every training video still exists (needs internet)
 ```
@@ -100,4 +111,4 @@ npm run validate:resources  # every training video still exists (needs internet)
   proof of malpractice. Browser-side checks can be bypassed by a determined student.
 - This runs Flask's development server bound to `127.0.0.1`. Before exposing it to a network, put it
   behind a production server with HTTPS. Camera access also needs HTTPS on any host other than localhost.
-- Email is sent only if `SMTP_HOST` is set in `.env`; in-app notifications always work.
+- Email (Gmail SMTP) and SMS (Twilio) are optional and set only in `.env`. In-app notifications always work.

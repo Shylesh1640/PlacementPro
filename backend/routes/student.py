@@ -6,7 +6,8 @@ from flask import Blueprint, g, request, send_file
 
 from ..auth import roles
 from ..db import execute, get_db, get_setting, one, query
-from ..services import exam, pipeline, reports
+from ..services import delivery, exam, pipeline, reports
+from ..services import students as student_svc
 from ..services.notify import notify_admin
 from ..services.resume import save_resume
 from ..util import ApiError, body, loads, number, require, string_list
@@ -114,11 +115,44 @@ def upload_resume():
     return {"resume_name": original, "characters_read": len(text)}
 
 
+ACADEMIC = ("register_no", "department", "semester", "cgpa", "tenth_pct", "twelfth_pct")
+
+
+@bp.put("/details")
+@student()
+def save_details():
+    """Mobile number (always) and, for a student who registered themselves, the academic details.
+    Details entered by the placement office can only be changed by the placement office."""
+    data = body()
+    profile, onboarding = pipeline.student_record(g.user["id"])
+    updates = {}
+    if "phone" in data:
+        updates["phone"] = delivery.valid_phone_input(data["phone"])
+    if any(k in data for k in (*ACADEMIC, "backlogs")):
+        if not profile["self_registered"] or onboarding["completed"]:
+            raise ApiError("These details were entered by the placement office. Ask them to change them.", 403)
+        merged = {**{k: profile[k] for k in (*ACADEMIC, "backlogs", "age")}, **data, "name": g.user["name"],
+                  "phone": updates.get("phone", profile["phone"])}
+        values, problems = student_svc.check(merged, creating=False, own_id=g.user["id"])
+        if problems:
+            raise ApiError(" ".join(problems))
+        values.pop("name")
+        updates.update(values)
+    if updates:
+        execute(f"UPDATE student_profiles SET {', '.join(f'{k}=?' for k in updates)} WHERE user_id=?",
+                (*updates.values(), g.user["id"]))
+    return onboarding_payload(g.user["id"])
+
+
 @bp.post("/onboarding/complete")
 @student()
 def complete_onboarding():
-    _, onboarding = pipeline.student_record(g.user["id"])
+    profile, onboarding = pipeline.student_record(g.user["id"])
     missing = []
+    if any(profile[k] in (None, "") for k in ACADEMIC):
+        missing.append("your academic details")
+    if not profile["phone"]:
+        missing.append("a mobile number")
     if not onboarding.get("resume_path"):
         missing.append("resume")
     if not onboarding.get("skills"):
@@ -360,7 +394,8 @@ def jobs():
         "ORDER BY m.eligible DESC, m.match_score DESC", (g.user["id"],))
     for row in rows:
         loads(row, "eligibility_reasons", "matched_skills", "missing_skills")
-        row.pop("reviewed_by")
+        for private in ("reviewed_by", "interview_status_by", "connection_note"):
+            row.pop(private, None)
     return {"matches": rows}
 
 

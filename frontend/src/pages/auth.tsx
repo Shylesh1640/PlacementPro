@@ -7,7 +7,7 @@ import { cn } from '../lib/utils'
 import { Button, Card, Input } from '../components/ui'
 import { Notice, useAction } from '../components/common'
 
-function Shell({ title, subtitle, children }: { title: string; subtitle: string; children: ReactNode }) {
+export function Shell({ title, subtitle, children }: { title: string; subtitle: string; children: ReactNode }) {
   return (
     <div className="flex min-h-screen items-center justify-center p-4">
       <Card className="w-full max-w-md">
@@ -62,10 +62,17 @@ export function Login() {
         <Input label="Password" type="password" autoComplete="current-password" required {...field('password')} />
         <Button type="submit" loading={busy} className="w-full">Sign in</Button>
       </form>
+      {role === 'student' && (
+        <div className="mt-4 flex flex-wrap justify-between gap-2 text-xs">
+          <Link to="/forgot-email" className="font-medium text-primary">Forgot email ID?</Link>
+          <Link to="/forgot-password" className="font-medium text-primary">Forgot password?</Link>
+        </div>
+      )}
       <p className="mt-4 text-center text-xs text-muted">
         {role === 'recruiter'
           ? <>New recruiter? <Link to="/register" className="font-medium text-primary">Register your company</Link></>
-          : role === 'student' ? 'Student accounts are created by the placement office.' : 'Administrator access only.'}
+          : role === 'student' ? <>New student? <Link to="/signup" className="font-medium text-primary">Create account</Link></>
+            : 'Administrator access only.'}
       </p>
     </Shell>
   )

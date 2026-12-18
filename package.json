@@ -9,6 +9,7 @@
     "build": "npm --prefix frontend run build",
     "test": "node scripts/py.mjs -m pytest -q backend/tests",
     "e2e": "node scripts/py.mjs scripts/e2e.py",
+    "test:email": "node scripts/py.mjs scripts/test_email.py",
     "verify:questions": "node scripts/py.mjs backend/seed/verify_questions.py",
     "validate:resources": "node scripts/py.mjs backend/seed/validate_resources.py"
   },

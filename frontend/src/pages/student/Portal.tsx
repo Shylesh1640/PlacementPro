@@ -108,6 +108,15 @@ export function Training() {
   )
 }
 
+/** Where a job is in the process: review, then the company's answer, then the connection. */
+function StageBadge({ match: m }: { match: any }) {
+  if (m.approval_status === 'pending') return <Badge variant="warning">Awaiting review</Badge>
+  if (m.approval_status === 'rejected') return <Badge variant="danger">Not approved</Badge>
+  if (m.connection_status === 'accepted') return <Badge variant="success">Connected</Badge>
+  if (m.connection_status === 'rejected') return <Badge variant="danger">Declined by company</Badge>
+  return <Badge variant="warning">Approved, awaiting company</Badge>
+}
+
 export function Jobs() {
   const state = useLoad('/student/jobs')
   return (
@@ -124,9 +133,8 @@ export function Jobs() {
               <div className="flex items-center gap-2">
                 {m.match_score !== null && <span className="text-2xl font-bold text-primary">{m.match_score}%</span>}
                 <Badge variant={m.eligible ? 'success' : 'danger'}>{m.eligible ? 'Eligible' : 'Not eligible'}</Badge>
-                {m.eligible ? <Badge variant={m.approval_status === 'approved' ? 'success' : m.approval_status === 'rejected' ? 'danger' : 'warning'}>
-                  {m.approval_status === 'pending' ? 'Awaiting review' : m.approval_status === 'approved' ? 'Connected' : 'Not approved'}
-                </Badge> : null}
+                {m.eligible ? <StageBadge match={m} /> : null}
+                {m.interview_status && <Badge variant={m.interview_status === 'Selected' ? 'success' : 'danger'}>Interview {m.interview_status}</Badge>}
               </div>
             </div>
             <p className="my-2 whitespace-pre-wrap text-sm text-body">{m.description}</p>
@@ -152,10 +160,10 @@ export function Interviews() {
   return (
     <Page title="Interviews">
       <Loaded {...state}>{(data) => (
-        <Table head={['Company', 'Role', 'Round', 'Date and time', 'Mode', 'Venue / link', 'Status', 'Outcome note']}
+        <Table head={['Company', 'Role', 'Round', 'Date and time', 'Mode', 'Venue / link', 'Instructions', 'Status', 'Outcome note']}
           empty="No interviews scheduled yet."
           rows={data.interviews.map((i: any) => [i.company_name, i.role, i.round, formatDateTime(`${i.date}T${i.time}`), i.mode,
-            i.venue || '-', <Badge variant="primary">{i.status}</Badge>, i.outcome || '-'])} />
+            i.venue || '-', i.instructions || '-', <Badge variant={i.status === 'Selected' ? 'success' : i.status === 'Rejected' ? 'danger' : 'primary'}>{i.status}</Badge>, i.outcome || '-'])} />
       )}</Loaded>
     </Page>
   )

@@ -18,6 +18,9 @@ from ..db import one, query
 from ..util import loads
 from . import pipeline
 
+# A student counts as placed once the recruiter or the placement office has recorded "Selected".
+PLACED = ("(m.interview_status='Selected' OR EXISTS(SELECT 1 FROM interviews i "
+          "WHERE i.match_id=m.id AND i.status='Selected'))")
 STYLES = getSampleStyleSheet()
 CATEGORIES = ["Ready", "Needs Improvement", "At Risk", "Not assessed"]
 PALETTE = ["#16A34A", "#F59E0B", "#EF4444", "#9CA3AF"]
@@ -120,15 +123,18 @@ def student_pdf(user_id) -> bytes:
             "SELECT i.*, j.title, c.name AS company_name FROM interviews i JOIN job_matches m ON m.id=i.match_id "
             "JOIN job_descriptions j ON j.id=m.job_id JOIN companies c ON c.id=j.company_id WHERE m.user_id=? "
             "ORDER BY i.date", (user_id,))], "No interviews yet.")
-    placed = one("SELECT 1 FROM interviews i JOIN job_matches m ON m.id=i.match_id WHERE m.user_id=? "
-                 "AND i.status='Selected'", (user_id,))
+    placed = one(f"SELECT 1 FROM job_matches m WHERE m.user_id=? AND {PLACED}", (user_id,))
     story += [p("Placement outcome", "Heading2"), p("Placed (selected)" if placed else "Not yet placed")]
     return build("Student Placement Report", story)
 
 
 def department_data(department=None) -> dict:
-    where, args = ("WHERE p.department=?", (department,)) if department else ("", ())
-    students = query(f"SELECT p.user_id, p.department FROM student_profiles p {where}", args)
+    if department == "Unassigned":
+        where, args = "WHERE (p.department IS NULL OR p.department='')", ()
+    else:
+        where, args = ("WHERE p.department=?", (department,)) if department else ("", ())
+    students = query("SELECT p.user_id, COALESCE(NULLIF(p.department,''),'Unassigned') AS department "
+                     f"FROM student_profiles p {where}", args)
     departments = {}
     for s in students:
         d = departments.setdefault(s["department"], {
@@ -152,8 +158,7 @@ def department_data(department=None) -> dict:
                          "WHERE m.user_id=? GROUP BY i.status", (uid,)):
             d["interviews"][row["status"]] += row["n"]
         d["approved"] += bool(one("SELECT 1 FROM job_matches WHERE user_id=? AND approval_status='approved'", (uid,)))
-        d["placed"] += bool(one("SELECT 1 FROM interviews i JOIN job_matches m ON m.id=i.match_id "
-                                "WHERE m.user_id=? AND i.status='Selected'", (uid,)))
+        d["placed"] += bool(one(f"SELECT 1 FROM job_matches m WHERE m.user_id=? AND {PLACED}", (uid,)))
     out = []
     for d in sorted(departments.values(), key=lambda x: x["department"]):
         d["assessment"] = {c: (round(sum(v) / len(v), 1) if v else None) for c, v in d["assessment"].items()}
@@ -163,7 +168,8 @@ def department_data(department=None) -> dict:
         out.append(d)
     return {"departments": out,
             "all_departments": [r["department"] for r in
-                                query("SELECT DISTINCT department FROM student_profiles ORDER BY 1")]}
+                                query("SELECT DISTINCT COALESCE(NULLIF(department,''),'Unassigned') AS department "
+                                  "FROM student_profiles ORDER BY 1")]}
 
 
 def summary_rows(data):

@@ -38,7 +38,8 @@ def sign_in(client, email, password):
 
 
 STUDENT = {"name": "Asha R", "email": "asha@example.test", "register_no": "R001", "department": "Computer",
-           "semester": 5, "cgpa": 8.2, "tenth_pct": 82, "twelfth_pct": 79, "password": "Temp@1234"}
+           "semester": 5, "cgpa": 8.2, "tenth_pct": 82, "twelfth_pct": 79, "phone": "9876543210",
+           "password": "Temp@1234"}
 
 
 @pytest.fixture
@@ -74,3 +75,44 @@ def take(session, category, correct=True):
     result = session.post(f"/api/student/attempts/{attempt_id}/submit", json={"answers": answers})
     assert result.status_code == 200, result.json
     return result.json
+
+
+# ── Email and SMS stand-ins ──────────────────────────────────────────────────
+
+from .fakes import SmsGateway, SmtpSink  # noqa: E402
+
+SENDER = "sender@example.test"
+
+
+@pytest.fixture
+def smtp(monkeypatch):
+    sink = SmtpSink((SENDER, "apppassword1234"))
+    for key, value in {"SMTP_HOST": "127.0.0.1", "SMTP_PORT": str(sink.port), "SMTP_SECURITY": "none",
+                       "SMTP_USER": SENDER, "SMTP_PASSWORD": "apppa ssword 1234",   # spaces are ignored
+                       "SMTP_FROM_NAME": "Student Placement Management System"}.items():
+        monkeypatch.setenv(key, value)
+    yield sink
+    sink.close()
+
+
+@pytest.fixture
+def sms(monkeypatch):
+    gateway = SmsGateway()
+    for key, value in {"TWILIO_ACCOUNT_SID": "ACtest", "TWILIO_AUTH_TOKEN": "secret", "TWILIO_FROM": "+15005550006",
+                       "TWILIO_API_BASE": gateway.url}.items():
+        monkeypatch.setenv(key, value)
+    yield gateway
+    gateway.close()
+
+
+@pytest.fixture(autouse=True)
+def clean_state(monkeypatch):
+    """No real credentials leak in from .env, and rate limits start fresh."""
+    from backend import util
+    from backend.services import delivery
+    for key in ("SMTP_HOST", "SMTP_USER", "SMTP_PASSWORD", "TWILIO_ACCOUNT_SID", "TWILIO_AUTH_TOKEN", "TWILIO_FROM",
+                "TWILIO_MESSAGING_SERVICE_SID"):
+        monkeypatch.delenv(key, raising=False)
+    util._hits.clear()
+    yield
+    delivery.drain()

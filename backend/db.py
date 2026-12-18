@@ -6,7 +6,7 @@ import sqlite3
 from flask import g, has_app_context
 from werkzeug.security import generate_password_hash
 
-from . import config
+from . import config, migrations
 
 DEFAULT_SETTINGS = {
     "profile_weights": {"academics": 35, "skills": 20, "projects": 15,
@@ -33,6 +33,8 @@ DEFAULT_SETTINGS = {
     },
     "matching": {"similarity_weight": 50, "skill_weight": 50,
                  "eligible_categories": ["Ready", "Needs Improvement"]},
+    # Email and SMS stay off until the admin has sent a successful test message.
+    "delivery": {"email_enabled": False, "email_tested": False, "sms_enabled": False, "sms_tested": False},
 }
 
 ASSESSMENTS = [
@@ -68,12 +70,17 @@ def get_db() -> sqlite3.Connection:
 
 def close_db(exc=None):
     conn = g.pop("db", None)
+    pending = g.pop("deliveries", [])
     if conn is not None:
         if exc is None:
             conn.commit()
         else:
             conn.rollback()
+            pending = []
         conn.close()
+    if pending:
+        from .services import delivery
+        delivery.dispatch_async(pending)
 
 
 def query(sql, args=()):
@@ -120,10 +127,14 @@ def init_db(verbose=True) -> bool:
     """Create the database if needed and seed it. Returns True when the admin was created."""
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
     config.UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+    existing = config.DB_PATH.exists() and config.DB_PATH.stat().st_size > 0
+    if existing:
+        migrations.migrate(config.DB_PATH)          # upgrade an older database before the schema runs
     conn = connect()
     created_admin = False
     try:
         conn.executescript((config.BACKEND / "schema.sql").read_text(encoding="utf-8"))
+        conn.execute(f"PRAGMA user_version = {migrations.LATEST}")
         if not conn.execute("SELECT 1 FROM users WHERE role='admin'").fetchone():
             conn.execute(
                 "INSERT INTO users(role,status,name,email,password_hash) VALUES('admin','active',?,?,?)",

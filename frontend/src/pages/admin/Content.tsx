@@ -117,37 +117,75 @@ export function Questions() {
   )
 }
 
+const SECTIONS = [
+  { key: 'not_reviewed', title: 'Not Reviewed Alerts', empty: 'No alerts are waiting for review.' },
+  { key: 'reviewed', title: 'Reviewed Alerts', empty: 'No alerts have been reviewed yet.' },
+]
+
 export function Proctoring() {
   const [params, setParams] = useSearchParams()
-  const [filter, setFilter] = useState({ type: '', severity: '', reviewed: '0' })
-  const state = useLoad(`/admin/proctoring/events?${new URLSearchParams(filter)}`)
+  const section = ['reviewed', 'not_reviewed', 'deleted'].includes(params.get('section') ?? '') ? params.get('section')! : 'not_reviewed'
+  const [filter, setFilter] = useState({ type: '', severity: '' })
+  const state = useLoad(`/admin/proctoring/events?${new URLSearchParams({ ...filter, section })}`)
   const attempt = params.get('attempt')
   const [notes, setNotes] = useState<Record<number, string>>({})
   const action = useAction()
   const types = ['tab_switch', 'fullscreen_exit', 'copy_paste', 'no_face', 'multiple_faces', 'camera_denied']
+  const go = (next: string) => setParams((p) => { const q = new URLSearchParams(p); q.set('section', next); q.delete('attempt'); return q })
+  const act = (id: number, verb: string, body: object = {}) =>
+    action.run(async () => { await api.post(`/admin/proctoring/events/${id}/${verb}`, body); await state.reload() })
+  const counts = state.data?.counts ?? { reviewed: 0, not_reviewed: 0, deleted: 0 }
+  const current = SECTIONS.find((x) => x.key === section)
+
   return (
     <Page title="Proctoring alerts review" subtitle="Alerts are indicators for review, not proof of malpractice.">
-      <div className="grid gap-2 md:grid-cols-3">
+      <div role="tablist" className="flex flex-wrap gap-2">
+        {SECTIONS.map((x) => (
+          <button key={x.key} role="tab" aria-selected={section === x.key} onClick={() => go(x.key)}
+            className={`rounded-btn border px-4 py-2 text-sm font-medium ${section === x.key ? 'border-primary bg-primary-tint text-primary' : 'border-border bg-white text-body'}`}>
+            {x.title} <span className="ml-1 rounded-full bg-white px-2 text-xs">{counts[x.key as keyof typeof counts]}</span>
+          </button>
+        ))}
+        <button role="tab" aria-selected={section === 'deleted'} onClick={() => go('deleted')}
+          className={`ml-auto rounded-btn px-3 py-2 text-xs ${section === 'deleted' ? 'bg-gray-200 text-heading' : 'text-muted hover:text-body'}`}>
+          Deleted ({counts.deleted})
+        </button>
+      </div>
+      <div className="grid gap-2 md:grid-cols-2">
         <Select value={filter.type} onChange={(e) => setFilter({ ...filter, type: e.target.value })} options={options(types, 'All event types')} />
         <Select value={filter.severity} onChange={(e) => setFilter({ ...filter, severity: e.target.value })} options={options(['high', 'medium', 'low'], 'All severities')} />
-        <Select value={filter.reviewed} onChange={(e) => setFilter({ ...filter, reviewed: e.target.value })}
-          options={[{ value: '0', label: 'Not reviewed' }, { value: '1', label: 'Reviewed' }, { value: '', label: 'All' }]} />
       </div>
       <Notice error={action.error} />
+      <h2 className="text-base font-semibold text-heading">{current?.title ?? 'Deleted alerts'}</h2>
+      {section === 'deleted' && <p className="text-xs text-muted">Deleted alerts are archived, not erased. Choose Keep to bring one back.</p>}
       <Loaded {...state}>{(d) => (
-        <Table head={['Time', 'Student', 'Assessment', 'Event', 'Severity', 'Review']} empty="No events match."
-          rows={d.events.map((e: any) => [formatDateTime(e.timestamp), <span>{e.name}<br /><span className="text-xs text-muted">{e.register_no} · {e.department}</span></span>,
-            e.attempt_id ? <button className="text-primary underline" onClick={() => setParams({ attempt: e.attempt_id })}>{e.assessment} #{e.attempt_no}</button>
+        <Table head={['Time', 'Student', 'Assessment', 'Event', 'Severity', section === 'reviewed' ? 'Review' : section === 'deleted' ? 'Status' : 'Review', 'Keep / Delete']}
+          empty={current?.empty ?? 'No deleted alerts.'}
+          rows={d.events.map((e: any) => [formatDateTime(e.timestamp), <span>{e.name}<br /><span className="text-xs text-muted">{e.register_no ?? '-'} · {e.department ?? '-'}</span></span>,
+            e.attempt_id ? <button className="text-primary underline" onClick={() => setParams({ section, attempt: e.attempt_id })}>{e.assessment} #{e.attempt_no}</button>
               : `${e.assessment} (blocked before start)`,
             label(e.type), <Badge variant={e.severity === 'high' ? 'danger' : e.severity === 'medium' ? 'warning' : 'default'}>{e.severity}</Badge>,
-            e.reviewed ? <span className="text-xs">Reviewed. {e.reviewer_note}</span> : (
-              <span className="flex min-w-64 gap-1">
-                <Input placeholder="Note" value={notes[e.id] ?? ''} onChange={(ev) => setNotes({ ...notes, [e.id]: ev.target.value })} />
-                <Button size="sm" onClick={() => action.run(async () => { await api.post(`/admin/proctoring/events/${e.id}/review`, { note: notes[e.id] ?? '' }); await state.reload() })}>Mark reviewed</Button>
-              </span>
-            )])} />
+            section === 'deleted' ? <Badge>Deleted</Badge>
+              : e.reviewed ? (
+                <span className="flex flex-col gap-1">
+                  <span className="text-xs">{e.reviewer_note || 'Reviewed'}</span>
+                  <Button size="sm" variant="secondary" onClick={() => act(e.id, 'unreview')}>Mark as Not Reviewed</Button>
+                </span>
+              ) : (
+                <span className="flex min-w-60 gap-1">
+                  <Input placeholder="Note (optional)" value={notes[e.id] ?? ''} onChange={(ev) => setNotes({ ...notes, [e.id]: ev.target.value })} />
+                  <Button size="sm" onClick={() => act(e.id, 'review', { note: notes[e.id] ?? '' })}>Mark as Reviewed</Button>
+                </span>
+              ),
+            <span className="inline-flex overflow-hidden rounded-btn border border-border" role="group" aria-label="Keep or delete">
+              <button className={`px-3 py-1 text-xs ${section !== 'deleted' ? 'bg-success-light font-semibold text-success' : 'bg-white text-body hover:bg-gray-50'}`}
+                aria-pressed={section !== 'deleted'} onClick={() => section === 'deleted' && act(e.id, 'keep')}>Keep</button>
+              <button className={`border-l border-border px-3 py-1 text-xs ${section === 'deleted' ? 'bg-red-100 font-semibold text-danger' : 'bg-white text-body hover:bg-red-50'}`}
+                aria-pressed={section === 'deleted'}
+                onClick={() => section !== 'deleted' && window.confirm('Delete this alert? It is archived and can be restored from Deleted.') && act(e.id, 'delete')}>Delete</button>
+            </span>])} />
       )}</Loaded>
-      <Modal open={!!attempt} onClose={() => setParams({})} title="Attempt timeline" size="lg">
+      <Modal open={!!attempt} onClose={() => setParams({ section })} title="Attempt timeline" size="lg">
         {attempt && <Timeline id={attempt} />}
       </Modal>
     </Page>

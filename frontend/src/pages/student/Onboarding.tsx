@@ -8,6 +8,16 @@ import { ReadinessCard } from './ReadinessCard'
 
 type Item = Record<string, string>
 
+/** Details a student who registered themselves must enter: [key, label, input props]. */
+const SELF_FIELDS: [string, string, Record<string, any>][] = [
+  ['register_no', 'Register number', {}], ['department', 'Department', {}],
+  ['semester', 'Semester', { type: 'number', min: 1, max: 10 }],
+  ['cgpa', 'CGPA (out of 10)', { type: 'number', min: 0, max: 10, step: '0.01' }],
+  ['tenth_pct', '10th %', { type: 'number', min: 0, max: 100, step: '0.01' }],
+  ['twelfth_pct', '12th / Diploma %', { type: 'number', min: 0, max: 100, step: '0.01' }],
+  ['backlogs', 'Active backlogs', { type: 'number', min: 0 }],
+]
+
 const ADMIN_FIELDS: [string, string][] = [
   ['name', 'Name'], ['email', 'Email'], ['register_no', 'Register number'], ['department', 'Department'],
   ['semester', 'Semester'], ['cgpa', 'CGPA'], ['tenth_pct', '10th %'], ['twelfth_pct', '12th / Diploma %'],
@@ -59,13 +69,24 @@ function Editor({ initial, wizard }: { initial: any; wizard: boolean }) {
   const [linkedin, setLinkedin] = useState<string>(o.linkedin ?? '')
   const [rating, setRating] = useState<number>(o.communication_rating ?? 0)
   const { busy, error, message, run } = useAction()
+  const mine = initial.admin_fields
+  // A student who registered themselves enters their academic details; others are filled in by the placement office.
+  const selfEntry = !!mine.self_registered && !o.completed
+  const [details, setDetails] = useState<Record<string, any>>({
+    ...Object.fromEntries(SELF_FIELDS.map(([k]) => [k, mine[k] ?? ''])), backlogs: mine.backlogs ?? 0, phone: mine.phone ?? '',
+  })
+  const saveDetails = () => api.put('/student/details', selfEntry ? details : { phone: details.phone })
 
   const save = (next: number) => api.put('/student/onboarding', {
     skills: splitList(skills), preferred_roles: splitList(roles), ...lists, github, linkedin,
     communication_rating: rating || null, step: next,
   })
 
-  const move = (next: number) => run(async () => { await save(next); setStep(next) })
+  const move = (next: number) => run(async () => {
+    if (step === 0 && next > 0) await saveDetails()
+    await save(next)
+    setStep(next)
+  })
   const finish = () => run(async () => {
     await save(step)
     await api.post('/student/onboarding/complete')
@@ -73,16 +94,29 @@ function Editor({ initial, wizard }: { initial: any; wizard: boolean }) {
   })
 
   const body = [
-    <div key="details">
-      <p className="mb-3 text-sm text-body">The placement office entered these. Contact them if anything is wrong.</p>
+    <div key="details" className="space-y-4">
+      <p className="text-sm text-body">
+        {selfEntry ? 'Enter your academic details exactly as on your marksheets. The placement office can correct them later.'
+          : 'The placement office entered these. Contact them if anything is wrong.'}
+      </p>
       <dl className="grid gap-3 sm:grid-cols-3">
-        {ADMIN_FIELDS.map(([key, text]) => (
+        {ADMIN_FIELDS.filter(([key]) => !(selfEntry && key !== 'name' && key !== 'email')).map(([key, text]) => (
           <div key={key} className="rounded-btn bg-gray-50 px-3 py-2">
             <dt className="text-xs text-muted">{text}</dt>
-            <dd className="break-words text-sm font-medium text-heading">{initial.admin_fields[key]}</dd>
+            <dd className="break-words text-sm font-medium text-heading">{mine[key]}</dd>
           </div>
         ))}
       </dl>
+      {selfEntry && (
+        <div className="grid gap-3 sm:grid-cols-2">
+          {SELF_FIELDS.map(([key, text, props]) => (
+            <Input key={key} label={text} required={key !== 'backlogs'} {...props} value={details[key]}
+              onChange={(e) => setDetails({ ...details, [key]: e.target.value })} />
+          ))}
+        </div>
+      )}
+      <Input label="Mobile number (interview alerts are sent here by SMS)" required inputMode="tel" placeholder="9876543210"
+        value={details.phone} onChange={(e) => setDetails({ ...details, phone: e.target.value })} />
     </div>,
     <div key="resume" className="space-y-2">
       <label className="block text-sm font-medium text-heading" htmlFor="resume">Resume (PDF or DOCX, up to 5 MB) *</label>
@@ -167,6 +201,29 @@ export function ScoreCard({ score }: { score: { score: number; breakdown: any[] 
   )
 }
 
+function ContactCard() {
+  const state = useLoad('/student/onboarding')
+  const [phone, setPhone] = useState<string | null>(null)
+  const { busy, error, message, run } = useAction()
+  return (
+    <Loaded {...state}>{(data) => (
+      <Card>
+        <CardTitle className="mb-2">Mobile number</CardTitle>
+        <p className="mb-3 text-sm text-body">Interview details are sent to this number by SMS, and to your email.</p>
+        <Notice error={error} message={message} />
+        <div className="flex flex-wrap items-end gap-3">
+          <div className="w-64"><Input label="Mobile number" inputMode="tel" value={phone ?? data.admin_fields.phone ?? ''}
+            onChange={(e) => setPhone(e.target.value)} /></div>
+          <Button variant="secondary" loading={busy} disabled={phone === null}
+            onClick={() => run(async () => { await api.put('/student/details', { phone }); await state.reload(); setPhone(null) }, 'Saved.')}>
+            Save number
+          </Button>
+        </div>
+      </Card>
+    )}</Loaded>
+  )
+}
+
 export function Profile() {
   const state = useLoad('/student/onboarding')
   const score = useLoad('/student/profile-score')
@@ -178,6 +235,7 @@ export function Profile() {
   return (
     <Page title="My profile">
       <Loaded {...summary}>{(data) => <ReadinessCard data={data} />}</Loaded>
+      <ContactCard />
       <Loaded {...score}>{(data) => <ScoreCard score={data} />}</Loaded>
       <Loaded {...state}>{(data) => <Editor initial={data} wizard={false} />}</Loaded>
     </Page>

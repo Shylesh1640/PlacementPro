@@ -21,6 +21,7 @@ def create_app() -> Flask:
     def api_error(exc):
         if "db" in g:
             g.db.rollback()  # a refused request must not half-save
+            g.pop("deliveries", None)
         return {"error": exc.message, "code": exc.code}, exc.status
 
     @app.errorhandler(HTTPException)

@@ -2,8 +2,22 @@
 import json
 import math
 import re
+import time
 
 from flask import request
+
+
+_hits: dict[str, list[float]] = {}
+
+
+def rate_limit(key: str, limit: int, seconds: int, message="Too many attempts. Please try again later."):
+    """Allow `limit` calls per `seconds` for `key` (in memory: enough for one server process)."""
+    now = time.time()
+    recent = [t for t in _hits.get(key, []) if now - t < seconds]
+    if len(recent) >= limit:
+        _hits[key] = recent
+        raise ApiError(message, 429)
+    _hits[key] = recent + [now]
 
 
 class ApiError(Exception):
@@ -19,19 +33,27 @@ def body() -> dict:
     return data
 
 
+FIELD_NAMES = {"cgpa": "CGPA", "tenth_pct": "10th percentage", "twelfth_pct": "12th percentage",
+               "register_no": "Register number", "confirm_password": "Confirm Password"}
+
+
+def nice(key: str) -> str:
+    return FIELD_NAMES.get(key) or key.replace("_", " ").capitalize()
+
+
 def require(data, key, max_len=500, strip=True) -> str:
     value = data.get(key)
     if not isinstance(value, str) or not value.strip():
-        raise ApiError(f"{key.replace('_', ' ').capitalize()} is required.")
+        raise ApiError(f"{nice(key)} is required.")
     value = value.strip() if strip else value
     if len(value) > max_len:
-        raise ApiError(f"{key.replace('_', ' ').capitalize()} is too long.")
+        raise ApiError(f"{nice(key)} is too long.")
     return value
 
 
 def number(data, key, lo, hi, integer=False, default=None):
     value = data.get(key, default)
-    label = key.replace("_", " ").capitalize()
+    label = nice(key)
     if value is None or value == "":
         if default is None:
             raise ApiError(f"{label} is required.")

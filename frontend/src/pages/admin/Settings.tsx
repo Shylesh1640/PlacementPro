@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { api } from '../../lib/api'
-import { label, splitList } from '../../lib/utils'
+import { formatDateTime, label, splitList } from '../../lib/utils'
 import { Badge, Button, Card, CardTitle, Input, Select } from '../../components/ui'
 import { Loaded, Notice, Page, Table, useAction, useLoad } from '../../components/common'
 
@@ -130,6 +130,71 @@ function EraseData() {
   )
 }
 
+/** Email (Gmail) and SMS status, a test for each, the on/off switches, and the log of every message. */
+function DeliverySettings() {
+  const state = useLoad('/admin/delivery')
+  const action = useAction()
+  const [to, setTo] = useState<Record<string, string>>({ email: '', sms: '' })
+  const [sent, setSent] = useState('')
+  const refresh = async () => { await state.reload() }
+  const test = (channel: string) => action.run(async () => {
+    setSent('')
+    await api.post('/admin/delivery/test', { channel, to: to[channel] })
+    setSent(`${channel === 'email' ? 'Test email' : 'Test SMS'} sent. Check the ${channel === 'email' ? 'inbox' : 'phone'}.`)
+    await refresh()
+  }).then(async (ok) => { if (!ok) await refresh() })
+  const toggle = (channel: string, enabled: boolean) => action.run(async () => { await api.post('/admin/delivery/enable', { channel, enabled }); await refresh() })
+  const color = (s: string) => s === 'sent' ? 'success' : s === 'failed' ? 'danger' : s === 'skipped' ? 'warning' : 'default'
+  return (
+    <Card>
+      <CardTitle className="mb-2">Email and SMS notifications</CardTitle>
+      <p className="mb-3 text-sm text-body">
+        Interview details go to students by email and SMS. Passwords and keys are set in the server's .env file, never here.
+        Send a test first: a channel can only be switched on after its test succeeds.
+      </p>
+      <Notice error={action.error} message={sent} />
+      <Loaded {...state}>{(d) => (
+        <>
+          <div className="grid gap-4 md:grid-cols-2">
+            {(['email', 'sms'] as const).map((channel) => {
+              const c = d.status[channel]
+              return (
+                <div key={channel} className="space-y-2 rounded-btn border border-border p-3">
+                  <div className="flex items-center justify-between">
+                    <b className="text-sm text-heading">{channel === 'email' ? 'Email (Gmail SMTP)' : 'SMS (Twilio)'}</b>
+                    <Badge variant={c.configured ? 'success' : 'danger'}>{c.configured ? 'Configured' : 'Not configured'}</Badge>
+                  </div>
+                  {channel === 'email' && <p className="text-xs text-muted">Sender: {c.sender ?? 'not set'}{c.from_name && ` (${c.from_name})`}</p>}
+                  {!c.configured && <p className="text-xs text-danger">
+                    {channel === 'email' ? 'Set SMTP_HOST, SMTP_USER and SMTP_PASSWORD (a Gmail App Password) in .env, then restart.'
+                      : 'Set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN and TWILIO_FROM in .env, then restart.'}</p>}
+                  <div className="flex items-end gap-2">
+                    <Input label={channel === 'email' ? 'Send test to (email)' : 'Send test to (mobile)'} disabled={!c.configured}
+                      value={to[channel]} onChange={(e) => setTo({ ...to, [channel]: e.target.value })} />
+                    <Button variant="secondary" disabled={!c.configured || !to[channel]} loading={action.busy} onClick={() => test(channel)}>Send test</Button>
+                  </div>
+                  <label className="flex items-center gap-2 text-sm">
+                    <input type="checkbox" checked={c.enabled} disabled={!c.tested && !c.enabled} onChange={(e) => toggle(channel, e.target.checked)} />
+                    Send {channel === 'email' ? 'emails' : 'SMS'} to students and recruiters
+                    {!c.tested && <span className="text-xs text-muted">(test first)</span>}
+                  </label>
+                </div>
+              )
+            })}
+          </div>
+          <h3 className="mb-2 mt-4 text-sm font-semibold text-heading">Recent messages</h3>
+          <Table head={['When', 'Type', 'To', 'Channel', 'Status', 'Details', '']} empty="No messages yet."
+            rows={d.log.map((m: any) => [formatDateTime(m.created_at), label(m.kind), <span>{m.name ?? ''}<br /><span className="text-xs text-muted">{m.recipient ?? '-'}</span></span>,
+              m.channel.toUpperCase(), <Badge variant={color(m.status)}>{m.status}</Badge>,
+              <span className="text-xs">{m.error ?? (m.sent_at ? `Sent ${formatDateTime(m.sent_at)}` : '')}</span>,
+              (m.status === 'failed' || m.status === 'skipped') && m.kind !== 'password_reset'
+                ? <Button size="sm" variant="secondary" onClick={() => action.run(async () => { await api.post(`/admin/delivery/${m.id}/retry`); await new Promise((r) => setTimeout(r, 1500)); await refresh() })}>Retry</Button> : ''])} />
+        </>
+      )}</Loaded>
+    </Card>
+  )
+}
+
 function DataTools() {
   const sample = useAction()
   const [added, setAdded] = useState('')
@@ -154,6 +219,7 @@ export function Settings() {
   return (
     <Page title="Settings" subtitle="Criteria, weightings and thresholds">
       <Loaded {...state}>{(d) => Object.keys(TITLES).map((name) => <Section key={name} name={name} initial={d[name]} />)}</Loaded>
+      <DeliverySettings />
       <DataTools />
     </Page>
   )

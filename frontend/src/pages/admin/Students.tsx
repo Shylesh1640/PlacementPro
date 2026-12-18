@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api, download } from '../../lib/api'
 import { label, readinessVariant } from '../../lib/utils'
@@ -11,7 +11,8 @@ const FIELDS: [string, string, Record<string, any>][] = [
   ['semester', 'Semester', { type: 'number', min: 1, max: 10 }], ['cgpa', 'CGPA (out of 10)', { type: 'number', min: 0, max: 10, step: '0.01' }],
   ['tenth_pct', '10th %', { type: 'number', min: 0, max: 100, step: '0.01' }],
   ['twelfth_pct', '12th / Diploma %', { type: 'number', min: 0, max: 100, step: '0.01' }],
-  ['backlogs', 'Active backlogs', { type: 'number', min: 0 }], ['phone', 'Phone', {}],
+  ['backlogs', 'Active backlogs', { type: 'number', min: 0 }], ['phone', 'Mobile number (for SMS alerts)', {}],
+  ['age', 'Age (optional)', { type: 'number', min: 15, max: 60 }],
 ]
 
 function StudentForm({ initial, onDone }: { initial?: any; onDone: () => void }) {
@@ -29,7 +30,7 @@ function StudentForm({ initial, onDone }: { initial?: any; onDone: () => void })
       <Notice error={error} />
       <div className="grid gap-3 sm:grid-cols-2">
         {FIELDS.map(([key, text, props]) => (
-          <Input key={key} label={text} required={key !== 'phone'} {...props} {...field(key)} />
+          <Input key={key} label={text} required={key !== 'phone' && key !== 'age'} {...props} {...field(key)} />
         ))}
         {!initial && <>
           <Input label="Email" type="email" required {...field('email')} />
@@ -41,39 +42,99 @@ function StudentForm({ initial, onDone }: { initial?: any; onDone: () => void })
   )
 }
 
+interface ImportResult {
+  total: number
+  created: number
+  failed: { row: number; name: string; email: string; errors: string[] }[]
+  warnings: string[]
+}
+
+/** CSV import: a real button opens the file dialog, then the server's validation is shown row by row. */
+function CsvImport({ onDone }: { onDone: () => void }) {
+  const input = useRef<HTMLInputElement>(null)
+  const { busy, error, run } = useAction()
+  const [fileName, setFileName] = useState('')
+  const [result, setResult] = useState<ImportResult | null>(null)
+  const template = useAction()
+
+  const choose = (file?: File) => {
+    if (!file) return
+    setFileName(file.name)
+    setResult(null)
+    if (!file.name.toLowerCase().endsWith('.csv')) return run(async () => { throw new Error('The file must be a .csv file.') })
+    if (file.size > 1024 * 1024) return run(async () => { throw new Error('The CSV is larger than 1 MB.') })
+    run(async () => { setResult(await api.upload('/admin/students/csv', file)); onDone() })
+  }
+
+  return (
+    <>
+      {/* Not display:none: that blocks keyboard use in some browsers. The input is kept off-screen instead. */}
+      <input ref={input} type="file" accept=".csv,text/csv" className="sr-only" tabIndex={-1} aria-label="Choose CSV file"
+        onChange={(e) => { const file = e.target.files?.[0]; e.target.value = ''; choose(file) }} />
+      <Button variant="secondary" loading={busy} onClick={() => input.current?.click()}>Import CSV</Button>
+      <Modal open={!!(result || error)} onClose={() => { setResult(null); run(async () => undefined) }} title={`Import summary${fileName ? `: ${fileName}` : ''}`} size="xl">
+        <div className="max-h-[70vh] space-y-3 overflow-y-auto pr-1">
+          <Notice error={error} />
+          {result && (
+            <>
+              <div className="grid grid-cols-3 gap-3 text-center">
+                <div className="rounded-btn bg-gray-50 p-3"><p className="text-2xl font-bold text-heading">{result.total}</p><p className="text-xs text-muted">Rows read</p></div>
+                <div className="rounded-btn bg-success-light p-3"><p className="text-2xl font-bold text-success">{result.created}</p><p className="text-xs text-muted">Imported</p></div>
+                <div className="rounded-btn bg-red-50 p-3"><p className="text-2xl font-bold text-danger">{result.failed.length}</p><p className="text-xs text-muted">Failed</p></div>
+              </div>
+              {result.warnings.map((w) => <p key={w} className="text-sm text-amber-700">{w}</p>)}
+              {result.failed.length > 0 && (
+                <Table head={['Row', 'Student', 'Why it failed']} empty=""
+                  rows={result.failed.map((f) => [f.row, <span>{f.name || '-'}<br /><span className="text-xs text-muted">{f.email}</span></span>,
+                    <ul className="list-disc pl-4 text-danger">{f.errors.map((m) => <li key={m}>{m}</li>)}</ul>])} />
+              )}
+              {result.failed.length > 0 && <p className="text-xs text-muted">Fix the failed rows and import the file again. Students already imported are skipped as duplicates.</p>}
+            </>
+          )}
+          <div className="flex justify-end"><Button onClick={() => { setResult(null); run(async () => undefined) }}>Close</Button></div>
+        </div>
+      </Modal>
+      <Button variant="ghost" loading={template.busy} onClick={() => template.run(() => download('/admin/students/csv-template', 'students-template.csv'))}>
+        Download template
+      </Button>
+    </>
+  )
+}
+
 export function Students() {
   const state = useLoad('/admin/students')
   const [adding, setAdding] = useState(false)
   const [search, setSearch] = useState('')
-  const csv = useAction()
-  const [csvResult, setCsvResult] = useState<any>(null)
+  const report = useAction()
+  const [downloading, setDownloading] = useState<number | null>(null)
   return (
     <Page title="Students" actions={<>
-      <label className="cursor-pointer rounded-btn border border-border bg-white px-4 py-2 text-sm text-body">
-        Import CSV
-        <input type="file" accept=".csv" className="hidden" onChange={(e) => {
-          const file = e.target.files?.[0]
-          e.target.value = ''
-          if (file) csv.run(async () => { setCsvResult(await api.upload('/admin/students/csv', file)); await state.reload() })
-        }} />
-      </label>
+      <CsvImport onDone={state.reload} />
       <Button onClick={() => setAdding(true)}>Add student</Button>
     </>}>
       <p className="text-xs text-muted">
-        CSV columns: name, email, register_no, department, semester, cgpa, tenth_pct, twelfth_pct, backlogs, phone, password
+        CSV columns: name, email, register_no, department, semester, cgpa, tenth_pct, twelfth_pct, password (required);
+        backlogs, phone, age (optional). Use Download template for an example.
       </p>
-      <Notice error={csv.error} />
-      {csvResult && <Notice message={`Created ${csvResult.created} student(s).`} />}
-      {csvResult?.errors.length > 0 && <Notice error={csvResult.errors.slice(0, 10).join(' · ')} />}
+      <Notice error={report.error} />
       <Input placeholder="Search by name, register number or department" value={search} onChange={(e) => setSearch(e.target.value)} />
       <Loaded {...state}>{(d) => (
-        <Table head={['Register no', 'Name', 'Department', 'CGPA', 'Onboarding', 'Readiness', 'Status']}
-          empty="No students yet. Add one or import a CSV."
-          rows={d.students.filter((s: any) => `${s.name} ${s.register_no} ${s.department}`.toLowerCase().includes(search.toLowerCase()))
-            .map((s: any) => [s.register_no,
-              <Link className="font-medium text-primary" to={`/admin/students/${s.id}`}>{s.name}</Link>, s.department, s.cgpa,
+        <Table head={['Register no', 'Name', 'Department', 'CGPA', 'Onboarding', 'Readiness', 'Status', 'Report']}
+          empty="No students yet. Add one, import a CSV, or students can create their own account."
+          rows={d.students.filter((s: any) => `${s.name} ${s.register_no ?? ''} ${s.department ?? ''}`.toLowerCase().includes(search.toLowerCase()))
+            .map((s: any) => [s.register_no ?? <span className="text-muted">Not entered</span>,
+              <span><Link className="font-medium text-primary" to={`/admin/students/${s.id}`}>{s.name}</Link>
+                {s.self_registered ? <Badge variant="info" className="ml-2">Self-registered</Badge> : null}</span>,
+              s.department ?? '-', s.cgpa ?? '-',
               <Badge variant={s.onboarding_completed ? 'success' : 'warning'}>{s.onboarding_completed ? 'Done' : 'Pending'}</Badge>,
-              s.category ? <Badge variant={readinessVariant(s.category)}>{s.score} · {s.category}</Badge> : '-', s.status])} />
+              s.category ? <Badge variant={readinessVariant(s.category)}>{s.score} · {s.category}</Badge> : '-', s.status,
+              <Button size="sm" variant="secondary" loading={downloading === s.id}
+                aria-label={`Download report for ${s.name}`}
+                onClick={async () => {
+                  setDownloading(s.id)
+                  await report.run(() => download(`/admin/students/${s.id}/report.pdf`, `report-${s.register_no ?? `student-${s.id}`}.pdf`))
+                  setDownloading(null)
+                }}>Download PDF</Button>])} />
       )}</Loaded>
       <Modal open={adding} onClose={() => setAdding(false)} title="Add student" size="xl">
         <StudentForm onDone={() => { setAdding(false); state.reload() }} />

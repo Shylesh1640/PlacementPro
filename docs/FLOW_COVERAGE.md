@@ -9,7 +9,7 @@ API paths omit the `/api` prefix.
 
 | Diagram item | Page/route | API endpoint | DB tables | Status |
 |---|---|---|---|---|
-| Start, user login / register | `/login`, `/register` | `POST auth/login`, `auth/register-recruiter`, `auth/change-password` | users | Done (E2E, T, UI). Students are created by the admin, not self-registered |
+| Start, user login / register | `/login`, `/register` | `POST auth/login`, `auth/register-recruiter`, `auth/change-password` | users | Done (E2E, T, UI). Students can also create their own account, recover a password by emailed code and look up a masked email ID |
 | Select role | `/login` role selector | `POST auth/login` | users | Done (E2E, UI) |
 | AI System (automated processing) | no page: runs on submit, save and job activation | `services/pipeline.py` | skill_gaps, recommendations, readiness_scores, job_matches, notifications | Done (E2E) |
 | Database (SQLite) | | `schema.sql` | all | Done (T: fresh database holds only admin, questions, resources, settings) |
@@ -29,14 +29,14 @@ API paths omit the `/api` prefix.
 | 9. Training recommendations | `/student/training` | `GET student/recommendations`, `POST .../:id/watched` | learning_resources, recommendations | Done (E2E, T, UI: embedded players and Reattempt button) |
 | 10. Eligibility check | `/student/jobs`, `/admin/approvals` | `scoring/eligibility.py` | job_matches, job_descriptions | Done (E2E, T, UI) |
 | 11. AI job matching | `/student/jobs` | `GET student/jobs`, `POST admin/matching/run` | job_matches | Done (E2E, T, UI) |
-| 12. Placement review and approval | `/admin/approvals` | `GET admin/matches`, `POST admin/matches/:id/approve or reject` | job_matches, proctor_events | Done (E2E, UI approve) |
+| 12. Placement review and approval | `/admin/approvals` | `GET admin/matches`, `POST admin/matches/:id/approve or reject or resend` | job_matches | Done (E2E, UI). Proctoring alerts were taken off this page at the owner's request; they are reviewed only under Proctoring alerts |
 | Not approved: retrain and re-assess (to steps 3 and 9) | dashboard banner, `/student/training` | `POST admin/matches/:id/reject` | job_matches, recommendations, notifications | Done (E2E) |
-| 13. Company connection | `/recruiter/candidates` | set by approval; `GET recruiter/candidates` | job_matches.connected_at | Done (E2E) |
-| 14. Interview scheduling | `/admin/interviews` | `POST/PUT admin/interviews` | interviews | Done (E2E, UI) |
-| Interview notification | bell, `/student/interviews` | `GET notifications`, `student/interviews` | notifications | Done in-app (E2E). Email path not tested: no SMTP server |
-| 15. Interview and placement tracking | `/admin/interviews` | `POST admin/interviews/:id/status` | interviews | Done (E2E, UI) |
+| 13. Company connection | `/recruiter/candidates` | approval sends a request; `GET recruiter/requests`, `POST recruiter/requests/:id/accept or reject` | job_matches.connection_status, status_history | Done (E2E, T, UI). Connected only after the recruiter accepts |
+| 14. Interview scheduling | `/admin/interviews`, `/recruiter/candidates` | `POST/PUT admin/interviews`, `recruiter/interviews` | interviews | Done (E2E, UI) |
+| Interview notification | bell, `/student/interviews`, email, SMS | `GET notifications`, `services/delivery.py`; `GET admin/delivery` | notifications, notification_deliveries | Done (E2E, T, UI) against fake Gmail and SMS servers. Not tried with real Gmail or a real SMS account |
+| 15. Interview and placement tracking | `/admin/interviews`, `/recruiter/candidates` | `POST admin/interviews/:id/status`, `POST recruiter/candidates/:id/status` | interviews, job_matches.interview_status, status_history | Done (E2E, T, UI). Recruiter results notify the admin |
 | 16. Reports and analytics | `/admin/reports`, student pages | `GET admin/reports/departments[.csv,.pdf]`, `.../students/:id/report.pdf`, `student/report.pdf` | all of the above | Done (E2E; UI student report) |
-| Proctoring alerts review | `/admin/proctoring` | `GET admin/proctoring/events`, `.../attempts/:id`, `POST .../review` | proctor_events | Done (E2E, T, UI) |
+| Proctoring alerts review | `/admin/proctoring` | `GET admin/proctoring/events?section=`, `.../attempts/:id`, `POST .../review, unreview, delete, keep` | proctor_events | Done (E2E, T, UI): Reviewed and Not Reviewed sections; Delete archives, Keep restores |
 | End | | | | |
 
 ## Administrator functions

@@ -24,8 +24,8 @@ LABELS = {"academics": "Academics", "skills": "Skills", "projects": "Projects",
 
 
 def profile_score(profile: dict, onboarding: dict, weights: dict) -> dict:
-    academics = (0.6 * profile["cgpa"] / 10 + 0.2 * profile["tenth_pct"] / 100
-                 + 0.2 * profile["twelfth_pct"] / 100 - 0.05 * profile["backlogs"])
+    academics = (0.6 * (profile["cgpa"] or 0) / 10 + 0.2 * (profile["tenth_pct"] or 0) / 100
+                 + 0.2 * (profile["twelfth_pct"] or 0) / 100 - 0.05 * profile["backlogs"])
     ratios = {
         "academics": max(0.0, min(1.0, academics)),
         "skills": min(len(onboarding.get("skills") or []), 8) / 8,

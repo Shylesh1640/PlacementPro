@@ -7,6 +7,7 @@ import { AuthProvider, useAuth } from './lib/auth'
 import { Layout, type NavItem } from './components/Layout'
 import { Spinner } from './components/common'
 import { ChangePassword, Login, RegisterRecruiter } from './pages/auth'
+import { ForgotEmail, ForgotPassword, StudentSignup } from './pages/recover'
 import { OnboardingWizard, Profile } from './pages/student/Onboarding'
 import { Assessments, TakeAssessment } from './pages/student/Assessments'
 import { Interviews as MyInterviews, Jobs as MyJobs, StudentDashboard, Training } from './pages/student/Portal'
@@ -47,6 +48,9 @@ function AppRoutes() {
       <Routes>
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<RegisterRecruiter />} />
+        <Route path="/signup" element={<StudentSignup />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/forgot-email" element={<ForgotEmail />} />
         <Route path="*" element={<Navigate to="/login" replace />} />
       </Routes>
     )

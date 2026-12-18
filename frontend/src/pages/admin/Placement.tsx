@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { api } from '../../lib/api'
-import { formatDateTime, label, readinessVariant } from '../../lib/utils'
-import { Badge, Button, Card, CardTitle, Input, Modal, Select } from '../../components/ui'
+import { formatDateTime, readinessVariant } from '../../lib/utils'
+import { Badge, Button, Card, CardTitle, Input, Modal, Select, Textarea } from '../../components/ui'
 import { Chips, Empty, Loaded, Notice, Page, Table, useAction, useLoad } from '../../components/common'
 import { CompanyForm, JobForm } from '../../components/forms'
 import { useForm } from '../auth'
@@ -83,6 +83,18 @@ export function Jobs() {
   )
 }
 
+const CONNECTION: Record<string, { text: string; variant: 'success' | 'warning' | 'danger' | 'default' }> = {
+  requested: { text: 'Awaiting recruiter', variant: 'warning' },
+  accepted: { text: 'Accepted by recruiter', variant: 'success' },
+  rejected: { text: 'Rejected by recruiter', variant: 'danger' },
+  none: { text: 'Not sent', variant: 'default' },
+}
+
+function ConnectionBadge({ status }: { status: string }) {
+  const c = CONNECTION[status] ?? CONNECTION.none
+  return <Badge variant={c.variant}>{c.text}</Badge>
+}
+
 export function Approvals() {
   const [status, setStatus] = useState('pending')
   const state = useLoad(`/admin/matches?status=${status}`)
@@ -93,7 +105,7 @@ export function Approvals() {
     await state.reload()
   })
   return (
-    <Page title="Placement review and approval" subtitle="Readiness, proctoring alerts, eligibility and match evidence"
+    <Page title="Placement review and approval" subtitle="Readiness, eligibility and match evidence"
       actions={<>
         <div className="w-40"><Select value={status} onChange={(e) => setStatus(e.target.value)}
           options={[{ value: 'pending', label: 'Awaiting review' }, { value: 'approved', label: 'Approved' }, { value: 'rejected', label: 'Not approved' }]} /></div>
@@ -107,19 +119,16 @@ export function Approvals() {
               <CardTitle>{m.name} → {m.title}, {m.company_name}</CardTitle>
               <p className="text-sm text-muted">{m.register_no} · {m.department} · CGPA {m.cgpa}</p>
             </div>
-            <span className="text-2xl font-bold text-primary">{m.match_score ?? '-'}%</span>
+            <div className="flex items-center gap-2">
+              {m.approval_status === 'approved' && <ConnectionBadge status={m.connection_status} />}
+              <span className="text-2xl font-bold text-primary">{m.match_score ?? '-'}%</span>
+            </div>
           </div>
-          <div className="mt-3 grid gap-3 text-sm md:grid-cols-4">
+          <div className="mt-3 grid gap-3 text-sm md:grid-cols-3">
             <div>
               <p className="mb-1 text-xs font-medium text-muted">Readiness</p>
               {m.readiness ? <Badge variant={readinessVariant(m.readiness.category)}>{m.readiness.final_score} · {m.readiness.category}</Badge> : 'Not available'}
               <p className="mt-1 text-xs text-muted">Text similarity {m.similarity ?? '-'}% · skill overlap {m.skill_overlap ?? '-'}%</p>
-            </div>
-            <div>
-              <p className="mb-1 text-xs font-medium text-muted">Proctoring alerts</p>
-              {m.alerts.length === 0 ? <span className="text-success">None</span> : m.alerts.map((a: any) => (
-                <p key={a.type + a.severity} className={a.severity === 'high' ? 'text-danger' : 'text-body'}>{label(a.type)} × {a.n} ({a.reviewed} reviewed)</p>
-              ))}
             </div>
             <div>
               <p className="mb-1 text-xs font-medium text-muted">Eligibility</p>
@@ -136,7 +145,22 @@ export function Approvals() {
               <Button onClick={() => decide(m.id, 'approve')}>Approve</Button>
               <Button variant="danger" onClick={() => decide(m.id, 'reject')}>Not approved</Button>
             </div>
-          ) : <p className="mt-3 text-xs text-muted">Reviewed {m.reviewed_at && formatDateTime(m.reviewed_at)}. {m.review_note}</p>}
+          ) : (
+            <div className="mt-3 space-y-2">
+              <p className="text-xs text-muted">Reviewed {m.reviewed_at && formatDateTime(m.reviewed_at)}. {m.review_note}</p>
+              {m.approval_status === 'approved' && (
+                <div className="flex flex-wrap items-center gap-2 text-sm">
+                  <span>Recruiter response: <b>{CONNECTION[m.connection_status]?.text ?? m.connection_status}</b></span>
+                  {m.connection_note && <span className="text-muted">“{m.connection_note}”</span>}
+                  {(m.connection_status === 'rejected' || m.connection_status === 'requested') && (
+                    <Button size="sm" variant="secondary" onClick={() => action.run(async () => { await api.post(`/admin/matches/${m.id}/resend`); await state.reload() }, 'Request sent again.')}>
+                      Send request again
+                    </Button>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
         </Card>
       ))}</Loaded>
     </Page>
@@ -147,6 +171,7 @@ function ScheduleForm({ interview, connected, onDone }: { interview?: any; conne
   const { values, field } = useForm({
     match_id: interview?.match_id ?? connected[0]?.match_id ?? '', round: interview?.round ?? 'Technical round',
     date: interview?.date ?? '', time: interview?.time ?? '', mode: interview?.mode ?? 'Online', venue: interview?.venue ?? '',
+    instructions: interview?.instructions ?? '',
   })
   const { busy, error, run } = useAction()
   return (
@@ -168,6 +193,8 @@ function ScheduleForm({ interview, connected, onDone }: { interview?: any; conne
       </div>
       <Select label="Mode" {...field('mode')} options={['Online', 'Offline', 'Telephonic'].map((m) => ({ value: m, label: m }))} />
       <Input label="Venue or meeting link" {...field('venue')} />
+      <Textarea label="Instructions for the student (optional)" rows={3} {...field('instructions')} />
+      <p className="text-xs text-muted">The student is sent these details automatically by email and SMS.</p>
       <Button type="submit" loading={busy}>{interview ? 'Reschedule' : 'Schedule and notify'}</Button>
     </form>
   )
